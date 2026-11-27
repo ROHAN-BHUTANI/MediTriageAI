@@ -1,0 +1,1134 @@
+{
+  "model": "fusion_lgbm_sqrtw",
+  "n_calibration": 30612,
+  "mode": "dev",
+  "operating_points": [
+    {
+      "alpha": 0.01,
+      "lam_critical": 0.054330827067669174,
+      "lam_per_class": [
+        0.14321428571428568,
+        0.054330827067669174
+      ],
+      "lam_marginal": 0.06309398496240598,
+      "critical": {
+        "s1_recall_as_critical": 0.9988425925925926,
+        "s2_recall_as_critical": 0.9902836392187654,
+        "critical_miss": 0.008475287404548124,
+        "flag_rate": 0.8854370834966679,
+        "flag_ppv": 0.43593432945950933,
+        "expected_under_levels": 0.008330066640533124,
+        "accuracy": 0.35469750424670066,
+        "macro_f1": 0.22630494271794518,
+        "balanced_accuracy": 0.3547427240722564,
+        "over_triage_rate": 0.6370377629687705,
+        "qwk": 0.3136544037106238
+      },
+      "marginal": {
+        "s1_recall_as_critical": 0.9988425925925926,
+        "s2_recall_as_critical": 0.9872411424084797,
+        "critical_miss": 0.011076613241587648,
+        "flag_rate": 0.8647589180713445,
+        "flag_ppv": 0.44518736778482926,
+        "expected_under_levels": 0.009832745328629296,
+        "accuracy": 0.3783483601202143,
+        "macro_f1": 0.2433899105239889,
+        "balanced_accuracy": 0.36408721587423754,
+        "over_triage_rate": 0.6118842284071606,
+        "qwk": 0.33610058265144505
+      },
+      "mondrian_transport": {
+        "lams": {
+          "AMBULANCE": 0.12693984962406013,
+          "HELICOPTER": 0.054330827067669174,
+          "OTHER": 0.054330827067669174,
+          "UNKNOWN": 0.054330827067669174,
+          "WALK IN": 0.04056015037593985
+        },
+        "critical_miss": 0.008223546194512042,
+        "flag_rate": 0.8958578335293349,
+        "flag_ppv": 0.4309728704784131,
+        "accuracy": 0.36799294394355153,
+        "critical_miss_by_group": {
+          "AMBULANCE": 0.008604690399865025,
+          "UNKNOWN": 0.004081632653061225,
+          "WALK IN": 0.008287292817679558
+        }
+      },
+      "subgroup_audit_critical_miss": {
+        "race": {
+          "BLACK/AFRICAN AMERICAN": {
+            "n_critical": 1741,
+            "critical_miss": 0.009764503159103963
+          },
+          "HISPANIC/LATINO - DOMINICAN": {
+            "n_critical": 216,
+            "critical_miss": 0.004629629629629629
+          },
+          "HISPANIC/LATINO - PUERTO RICAN": {
+            "n_critical": 371,
+            "critical_miss": 0.0026954177897574125
+          },
+          "OTHER": {
+            "n_critical": 464,
+            "critical_miss": 0.01293103448275862
+          },
+          "UNKNOWN": {
+            "n_critical": 238,
+            "critical_miss": 0.004201680672268907
+          },
+          "WHITE": {
+            "n_critical": 7195,
+            "critical_miss": 0.008895066018068103
+          },
+          "WHITE - OTHER EUROPEAN": {
+            "n_critical": 281,
+            "critical_miss": 0.010676156583629894
+          }
+        },
+        "gender": {
+          "F": {
+            "n_critical": 5986,
+            "critical_miss": 0.008853992649515537
+          },
+          "M": {
+            "n_critical": 5931,
+            "critical_miss": 0.008093070308548306
+          }
+        },
+        "arrival_transport": {
+          "AMBULANCE": {
+            "n_critical": 5927,
+            "critical_miss": 0.00016871941960519654
+          },
+          "UNKNOWN": {
+            "n_critical": 490,
+            "critical_miss": 0.004081632653061225
+          },
+          "WALK IN": {
+            "n_critical": 5430,
+            "critical_miss": 0.018047882136279926
+          }
+        }
+      }
+    },
+    {
+      "alpha": 0.02,
+      "lam_critical": 0.0768646616541353,
+      "lam_per_class": [
+        0.23334962406015036,
+        0.0768646616541353
+      ],
+      "lam_marginal": 0.11191729323308269,
+      "critical": {
+        "s1_recall_as_critical": 0.9982638888888888,
+        "s2_recall_as_critical": 0.9803709883207381,
+        "critical_miss": 0.017034488545774943,
+        "flag_rate": 0.8350973474454463,
+        "flag_ppv": 0.45822250039117507,
+        "expected_under_levels": 0.012576767280804913,
+        "accuracy": 0.40810793153011893,
+        "macro_f1": 0.26477789702786036,
+        "balanced_accuracy": 0.3757381424100838,
+        "over_triage_rate": 0.5794459689010846,
+        "qwk": 0.364241041967708
+      },
+      "marginal": {
+        "s1_recall_as_critical": 0.9953703703703703,
+        "s2_recall_as_critical": 0.9637844734517617,
+        "critical_miss": 0.031635478727867754,
+        "flag_rate": 0.7647001176009408,
+        "flag_ppv": 0.49297278824383783,
+        "expected_under_levels": 0.01960015680125441,
+        "accuracy": 0.47693714883052396,
+        "macro_f1": 0.315311348308004,
+        "balanced_accuracy": 0.4031879187147395,
+        "over_triage_rate": 0.5037566967202405,
+        "qwk": 0.42666872708334813
+      },
+      "mondrian_transport": {
+        "lams": {
+          "AMBULANCE": 0.1557330827067669,
+          "HELICOPTER": 0.0768646616541353,
+          "OTHER": 0.0768646616541353,
+          "UNKNOWN": 0.06935338345864661,
+          "WALK IN": 0.05307894736842106
+        },
+        "critical_miss": 0.01737014349248972,
+        "flag_rate": 0.8545995034626944,
+        "flag_ppv": 0.4476128588356714,
+        "accuracy": 0.4062459166339997,
+        "critical_miss_by_group": {
+          "AMBULANCE": 0.01754681963894044,
+          "UNKNOWN": 0.01020408163265306,
+          "WALK IN": 0.017863720073664824
+        }
+      },
+      "subgroup_audit_critical_miss": {
+        "race": {
+          "BLACK/AFRICAN AMERICAN": {
+            "n_critical": 1741,
+            "critical_miss": 0.01665709362435382
+          },
+          "HISPANIC/LATINO - DOMINICAN": {
+            "n_critical": 216,
+            "critical_miss": 0.009259259259259259
+          },
+          "HISPANIC/LATINO - PUERTO RICAN": {
+            "n_critical": 371,
+            "critical_miss": 0.0215633423180593
+          },
+          "OTHER": {
+            "n_critical": 464,
+            "critical_miss": 0.021551724137931036
+          },
+          "UNKNOWN": {
+            "n_critical": 238,
+            "critical_miss": 0.008403361344537815
+          },
+          "WHITE": {
+            "n_critical": 7195,
+            "critical_miss": 0.01695621959694232
+          },
+          "WHITE - OTHER EUROPEAN": {
+            "n_critical": 281,
+            "critical_miss": 0.021352313167259787
+          }
+        },
+        "gender": {
+          "F": {
+            "n_critical": 5986,
+            "critical_miss": 0.018209154694286668
+          },
+          "M": {
+            "n_critical": 5931,
+            "critical_miss": 0.015848929354240433
+          }
+        },
+        "arrival_transport": {
+          "AMBULANCE": {
+            "n_critical": 5927,
+            "critical_miss": 0.0013497553568415724
+          },
+          "UNKNOWN": {
+            "n_critical": 490,
+            "critical_miss": 0.0163265306122449
+          },
+          "WALK IN": {
+            "n_critical": 5430,
+            "critical_miss": 0.03425414364640884
+          }
+        }
+      }
+    },
+    {
+      "alpha": 0.05,
+      "lam_critical": 0.13445112781954888,
+      "lam_per_class": [
+        0.4624436090225564,
+        0.13445112781954888
+      ],
+      "lam_marginal": 0.2170751879699248,
+      "critical": {
+        "s1_recall_as_critical": 0.9907407407407407,
+        "s2_recall_as_critical": 0.950240455393071,
+        "critical_miss": 0.04388688428295712,
+        "flag_rate": 0.7248464654383902,
+        "flag_ppv": 0.5134976790301501,
+        "expected_under_levels": 0.026002874689664186,
+        "accuracy": 0.5115967594407422,
+        "macro_f1": 0.3428943347195804,
+        "balanced_accuracy": 0.41670218078407795,
+        "over_triage_rate": 0.46295570364562916,
+        "qwk": 0.46134175923029563
+      },
+      "marginal": {
+        "s1_recall_as_critical": 0.9832175925925926,
+        "s2_recall_as_critical": 0.901462361370105,
+        "critical_miss": 0.08668288998909121,
+        "flag_rate": 0.6122435646151836,
+        "flag_ppv": 0.5807277771849323,
+        "expected_under_levels": 0.04955572977917157,
+        "accuracy": 0.6049915065987195,
+        "macro_f1": 0.4282679049255476,
+        "balanced_accuracy": 0.46352879036751854,
+        "over_triage_rate": 0.34656343917418003,
+        "qwk": 0.5579157697105951
+      },
+      "mondrian_transport": {
+        "lams": {
+          "AMBULANCE": 0.23209774436090225,
+          "HELICOPTER": 0.13445112781954888,
+          "OTHER": 0.13445112781954888,
+          "UNKNOWN": 0.11442105263157892,
+          "WALK IN": 0.09063533834586462
+        },
+        "critical_miss": 0.04346731559956365,
+        "flag_rate": 0.7477786488958579,
+        "flag_ppv": 0.4979686339609454,
+        "accuracy": 0.4995753299359728,
+        "critical_miss_by_group": {
+          "AMBULANCE": 0.04369832967774591,
+          "UNKNOWN": 0.02857142857142857,
+          "WALK IN": 0.044751381215469614
+        }
+      },
+      "subgroup_audit_critical_miss": {
+        "race": {
+          "BLACK/AFRICAN AMERICAN": {
+            "n_critical": 1741,
+            "critical_miss": 0.039058012636415854
+          },
+          "HISPANIC/LATINO - DOMINICAN": {
+            "n_critical": 216,
+            "critical_miss": 0.037037037037037035
+          },
+          "HISPANIC/LATINO - PUERTO RICAN": {
+            "n_critical": 371,
+            "critical_miss": 0.04851752021563342
+          },
+          "OTHER": {
+            "n_critical": 464,
+            "critical_miss": 0.04741379310344827
+          },
+          "UNKNOWN": {
+            "n_critical": 238,
+            "critical_miss": 0.02100840336134454
+          },
+          "WHITE": {
+            "n_critical": 7195,
+            "critical_miss": 0.04419735927727589
+          },
+          "WHITE - OTHER EUROPEAN": {
+            "n_critical": 281,
+            "critical_miss": 0.05338078291814947
+          }
+        },
+        "gender": {
+          "F": {
+            "n_critical": 5986,
+            "critical_miss": 0.04878048780487805
+          },
+          "M": {
+            "n_critical": 5931,
+            "critical_miss": 0.03894790085988872
+          }
+        },
+        "arrival_transport": {
+          "AMBULANCE": {
+            "n_critical": 5927,
+            "critical_miss": 0.011641639952758562
+          },
+          "UNKNOWN": {
+            "n_critical": 490,
+            "critical_miss": 0.04081632653061224
+          },
+          "WALK IN": {
+            "n_critical": 5430,
+            "critical_miss": 0.07955801104972375
+          }
+        }
+      }
+    },
+    {
+      "alpha": 0.1,
+      "lam_critical": 0.21957894736842104,
+      "lam_per_class": [
+        0.632,
+        0.21957894736842104
+      ],
+      "lam_marginal": 0.35603383458646615,
+      "critical": {
+        "s1_recall_as_critical": 0.9826388888888888,
+        "s2_recall_as_critical": 0.9003827657277456,
+        "critical_miss": 0.08768985482923554,
+        "flag_rate": 0.6094668757350059,
+        "flag_ppv": 0.582730342498794,
+        "expected_under_levels": 0.05027440219521756,
+        "accuracy": 0.6069515222788449,
+        "macro_f1": 0.4301866656818475,
+        "balanced_accuracy": 0.4648507693414404,
+        "over_triage_rate": 0.3439174180060107,
+        "qwk": 0.5603344476670805
+      },
+      "marginal": {
+        "s1_recall_as_critical": 0.9652777777777778,
+        "s2_recall_as_critical": 0.8173520463244676,
+        "critical_miss": 0.16119828815977175,
+        "flag_rate": 0.4940546191036195,
+        "flag_ppv": 0.6609362602486115,
+        "expected_under_levels": 0.09986279890239122,
+        "accuracy": 0.6718933751470012,
+        "macro_f1": 0.5238604525958391,
+        "balanced_accuracy": 0.5225902977174721,
+        "over_triage_rate": 0.23118384947079576,
+        "qwk": 0.6395633410795883
+      },
+      "mondrian_transport": {
+        "lams": {
+          "AMBULANCE": 0.3485225563909774,
+          "HELICOPTER": 0.21957894736842104,
+          "OTHER": 0.21957894736842104,
+          "UNKNOWN": 0.24461654135338345,
+          "WALK IN": 0.1482218045112782
+        },
+        "critical_miss": 0.08727028614584208,
+        "flag_rate": 0.6281523585522018,
+        "flag_ppv": 0.5656560403557127,
+        "accuracy": 0.5908467267738142,
+        "critical_miss_by_group": {
+          "AMBULANCE": 0.08655306225746584,
+          "UNKNOWN": 0.061224489795918366,
+          "WALK IN": 0.09097605893186003
+        }
+      },
+      "subgroup_audit_critical_miss": {
+        "race": {
+          "BLACK/AFRICAN AMERICAN": {
+            "n_critical": 1741,
+            "critical_miss": 0.07869040781160253
+          },
+          "HISPANIC/LATINO - DOMINICAN": {
+            "n_critical": 216,
+            "critical_miss": 0.06481481481481481
+          },
+          "HISPANIC/LATINO - PUERTO RICAN": {
+            "n_critical": 371,
+            "critical_miss": 0.10512129380053908
+          },
+          "OTHER": {
+            "n_critical": 464,
+            "critical_miss": 0.09482758620689655
+          },
+          "UNKNOWN": {
+            "n_critical": 238,
+            "critical_miss": 0.04201680672268908
+          },
+          "WHITE": {
+            "n_critical": 7195,
+            "critical_miss": 0.0886726893676164
+          },
+          "WHITE - OTHER EUROPEAN": {
+            "n_critical": 281,
+            "critical_miss": 0.08540925266903915
+          }
+        },
+        "gender": {
+          "F": {
+            "n_critical": 5986,
+            "critical_miss": 0.0967256932843301
+          },
+          "M": {
+            "n_critical": 5931,
+            "critical_miss": 0.0785702242454898
+          }
+        },
+        "arrival_transport": {
+          "AMBULANCE": {
+            "n_critical": 5927,
+            "critical_miss": 0.03948034418761599
+          },
+          "UNKNOWN": {
+            "n_critical": 490,
+            "critical_miss": 0.053061224489795916
+          },
+          "WALK IN": {
+            "n_critical": 5430,
+            "critical_miss": 0.14401473296500922
+          }
+        }
+      }
+    }
+  ],
+  "coverage_check": [
+    {
+      "alpha": 0.01,
+      "mean_critical_miss": 0.00845227088500876,
+      "p95_critical_miss": 0.011760686447743755,
+      "max_critical_miss": 0.013863370636378821,
+      "frac_reps_above_alpha": 0.18,
+      "mean_flag_rate": 0.8873160725350854
+    },
+    {
+      "alpha": 0.02,
+      "mean_critical_miss": 0.01703057575941399,
+      "p95_critical_miss": 0.020852196725569996,
+      "max_critical_miss": 0.023046092184368736,
+      "frac_reps_above_alpha": 0.15,
+      "mean_flag_rate": 0.8352780241526742
+    },
+    {
+      "alpha": 0.05,
+      "mean_critical_miss": 0.043342762450653494,
+      "p95_critical_miss": 0.050440628723710926,
+      "max_critical_miss": 0.05656599365926915,
+      "frac_reps_above_alpha": 0.055,
+      "mean_flag_rate": 0.7257205899431244
+    },
+    {
+      "alpha": 0.1,
+      "mean_critical_miss": 0.0872680690326413,
+      "p95_critical_miss": 0.09650657536577067,
+      "max_critical_miss": 0.10070257611241218,
+      "frac_reps_above_alpha": 0.015,
+      "mean_flag_rate": 0.6101766518078308
+    }
+  ],
+  "argmax": {
+    "n": 30612,
+    "accuracy": 0.6843721416437998,
+    "macro_f1": 0.5554744530627898,
+    "weighted_f1": 0.6873743046407145,
+    "balanced_accuracy": 0.5686548405168906,
+    "qwk": 0.6581862667820799,
+    "within_one_acc": 0.9858552201750947,
+    "per_class_precision": [
+      0.6557,
+      0.6597,
+      0.7542,
+      0.4238,
+      0.2826
+    ],
+    "per_class_recall": [
+      0.7153,
+      0.6481,
+      0.717,
+      0.5983,
+      0.1646
+    ],
+    "per_class_f1": [
+      0.6842,
+      0.6539,
+      0.7351,
+      0.4962,
+      0.208
+    ],
+    "support": [
+      1728,
+      10189,
+      16505,
+      2111,
+      79
+    ],
+    "under_triage_rate": 0.16767934143473148,
+    "over_triage_rate": 0.1479485169214687,
+    "severe_under_triage_rate": 0.008134065072520581,
+    "critical_under_triage_rate": 0.2665939414282118,
+    "critical_flag_rate": 0.3886057755128708,
+    "confusion": [
+      [
+        1236,
+        375,
+        112,
+        5,
+        0
+      ],
+      [
+        525,
+        6604,
+        2937,
+        122,
+        1
+      ],
+      [
+        118,
+        2995,
+        11834,
+        1549,
+        9
+      ],
+      [
+        4,
+        37,
+        784,
+        1263,
+        23
+      ],
+      [
+        2,
+        0,
+        23,
+        41,
+        13
+      ]
+    ],
+    "ece": 0.014452401624074187,
+    "brier": 0.42377799508116676
+  },
+  "tradeoff_curve": [
+    {
+      "lam": 1.0,
+      "critical_miss": 1.0,
+      "flag_rate": 0.0,
+      "under_triage_loss": 0.592904743237946,
+      "exact_acc": 0.002580687312165164
+    },
+    {
+      "lam": 0.984,
+      "critical_miss": 0.8742133087186372,
+      "flag_rate": 0.049523062851169475,
+      "under_triage_loss": 0.2237439566183196,
+      "exact_acc": 0.27884489742584606
+    },
+    {
+      "lam": 0.968,
+      "critical_miss": 0.8275572711252832,
+      "flag_rate": 0.06794721024434862,
+      "under_triage_loss": 0.18772866849601463,
+      "exact_acc": 0.36051221743107276
+    },
+    {
+      "lam": 0.952,
+      "critical_miss": 0.7973483259209533,
+      "flag_rate": 0.08068731216516399,
+      "under_triage_loss": 0.1690186854828172,
+      "exact_acc": 0.40506990722592445
+    },
+    {
+      "lam": 0.9359999999999999,
+      "critical_miss": 0.7715868087605942,
+      "flag_rate": 0.09146739840585391,
+      "under_triage_loss": 0.15599274794198353,
+      "exact_acc": 0.4394028485561218
+    },
+    {
+      "lam": 0.92,
+      "critical_miss": 0.7489300998573466,
+      "flag_rate": 0.10100614138246439,
+      "under_triage_loss": 0.14553933098131452,
+      "exact_acc": 0.46821507905396575
+    },
+    {
+      "lam": 0.904,
+      "critical_miss": 0.73072081899807,
+      "flag_rate": 0.10907487259898078,
+      "under_triage_loss": 0.13816477198484253,
+      "exact_acc": 0.4884359074872599
+    },
+    {
+      "lam": 0.888,
+      "critical_miss": 0.7075606276747504,
+      "flag_rate": 0.11926695413563308,
+      "under_triage_loss": 0.13084738011237423,
+      "exact_acc": 0.5080033973605123
+    },
+    {
+      "lam": 0.872,
+      "critical_miss": 0.6880087270286146,
+      "flag_rate": 0.12864236247223312,
+      "under_triage_loss": 0.1241016594799425,
+      "exact_acc": 0.5269502156017248
+    },
+    {
+      "lam": 0.856,
+      "critical_miss": 0.6640933120751867,
+      "flag_rate": 0.13938978178492095,
+      "under_triage_loss": 0.11787860969554423,
+      "exact_acc": 0.5447210244348621
+    },
+    {
+      "lam": 0.84,
+      "critical_miss": 0.6412687756985819,
+      "flag_rate": 0.15039853652162552,
+      "under_triage_loss": 0.11225173134718411,
+      "exact_acc": 0.5600091467398406
+    },
+    {
+      "lam": 0.8240000000000001,
+      "critical_miss": 0.621213392632374,
+      "flag_rate": 0.16065595191428197,
+      "under_triage_loss": 0.10758036064288515,
+      "exact_acc": 0.57203057624461
+    },
+    {
+      "lam": 0.808,
+      "critical_miss": 0.5967105815221951,
+      "flag_rate": 0.1728733829870639,
+      "under_triage_loss": 0.10280282242257938,
+      "exact_acc": 0.5848360120214295
+    },
+    {
+      "lam": 0.792,
+      "critical_miss": 0.5743056138289838,
+      "flag_rate": 0.18463347706781655,
+      "under_triage_loss": 0.09822945250228668,
+      "exact_acc": 0.5961714360381549
+    },
+    {
+      "lam": 0.776,
+      "critical_miss": 0.5516489049257364,
+      "flag_rate": 0.19645890500457336,
+      "under_triage_loss": 0.09381125049000393,
+      "exact_acc": 0.6074415261988763
+    },
+    {
+      "lam": 0.76,
+      "critical_miss": 0.5289921960224889,
+      "flag_rate": 0.20825166601332812,
+      "under_triage_loss": 0.08967071736573892,
+      "exact_acc": 0.6176336077355286
+    },
+    {
+      "lam": 0.744,
+      "critical_miss": 0.5088528992196022,
+      "flag_rate": 0.2201750947340912,
+      "under_triage_loss": 0.08574251927348753,
+      "exact_acc": 0.625735005880047
+    },
+    {
+      "lam": 0.728,
+      "critical_miss": 0.48997230846689604,
+      "flag_rate": 0.23151051875081669,
+      "under_triage_loss": 0.08222265778126225,
+      "exact_acc": 0.6334444008885405
+    },
+    {
+      "lam": 0.712,
+      "critical_miss": 0.4708399765041537,
+      "flag_rate": 0.24287860969554423,
+      "under_triage_loss": 0.07871912975303802,
+      "exact_acc": 0.6404351234809879
+    },
+    {
+      "lam": 0.696,
+      "critical_miss": 0.4516237308047327,
+      "flag_rate": 0.2549653730563178,
+      "under_triage_loss": 0.07522376845681432,
+      "exact_acc": 0.6473605122174311
+    },
+    {
+      "lam": 0.6799999999999999,
+      "critical_miss": 0.4345053285222791,
+      "flag_rate": 0.2658761270090161,
+      "under_triage_loss": 0.07198974258460734,
+      "exact_acc": 0.6537958970338429
+    },
+    {
+      "lam": 0.6639999999999999,
+      "critical_miss": 0.4168834438197533,
+      "flag_rate": 0.27724421795374365,
+      "under_triage_loss": 0.06897621847641448,
+      "exact_acc": 0.6590226055141775
+    },
+    {
+      "lam": 0.648,
+      "critical_miss": 0.399681127800621,
+      "flag_rate": 0.2882529726904482,
+      "under_triage_loss": 0.0659953612962237,
+      "exact_acc": 0.6642166470665098
+    },
+    {
+      "lam": 0.632,
+      "critical_miss": 0.3830662079382395,
+      "flag_rate": 0.2996863974911799,
+      "under_triage_loss": 0.0631860054880439,
+      "exact_acc": 0.6682673461387691
+    },
+    {
+      "lam": 0.616,
+      "critical_miss": 0.3663673743391793,
+      "flag_rate": 0.31089115379589705,
+      "under_triage_loss": 0.060352149483862534,
+      "exact_acc": 0.6727753822030577
+    },
+    {
+      "lam": 0.6,
+      "critical_miss": 0.35025593689687,
+      "flag_rate": 0.3222265778126225,
+      "under_triage_loss": 0.05755912713968379,
+      "exact_acc": 0.6766954135633085
+    },
+    {
+      "lam": 0.584,
+      "critical_miss": 0.33557103297809854,
+      "flag_rate": 0.33307199790931663,
+      "under_triage_loss": 0.05487227231151182,
+      "exact_acc": 0.6800927740755259
+    },
+    {
+      "lam": 0.5680000000000001,
+      "critical_miss": 0.31912394058907445,
+      "flag_rate": 0.3446034234940546,
+      "under_triage_loss": 0.05213641709133673,
+      "exact_acc": 0.6837841369397621
+    },
+    {
+      "lam": 0.552,
+      "critical_miss": 0.3044390366703029,
+      "flag_rate": 0.355906180582778,
+      "under_triage_loss": 0.049702730955180977,
+      "exact_acc": 0.6856134849078792
+    },
+    {
+      "lam": 0.536,
+      "critical_miss": 0.2906771838549971,
+      "flag_rate": 0.3676009408075265,
+      "under_triage_loss": 0.04717921076701947,
+      "exact_acc": 0.6868548281719588
+    },
+    {
+      "lam": 0.52,
+      "critical_miss": 0.2769992447763699,
+      "flag_rate": 0.3790670325362603,
+      "under_triage_loss": 0.044859858878871034,
+      "exact_acc": 0.6874101659479942
+    },
+    {
+      "lam": 0.504,
+      "critical_miss": 0.2637408743811362,
+      "flag_rate": 0.3908271266170129,
+      "under_triage_loss": 0.04254050699072259,
+      "exact_acc": 0.687704168300013
+    },
+    {
+      "lam": 0.49248872180451125,
+      "critical_miss": 0.25400688092640766,
+      "flag_rate": 0.39951652946556904,
+      "under_triage_loss": 0.04091532732261858,
+      "exact_acc": 0.6875735005880047
+    },
+    {
+      "lam": 0.48247368421052633,
+      "critical_miss": 0.24695812704539732,
+      "flag_rate": 0.4063765843460081,
+      "under_triage_loss": 0.03959231673853391,
+      "exact_acc": 0.687312165163988
+    },
+    {
+      "lam": 0.47245864661654136,
+      "critical_miss": 0.24032894184778048,
+      "flag_rate": 0.4134326407944597,
+      "under_triage_loss": 0.03834280674245394,
+      "exact_acc": 0.6862994903959232
+    },
+    {
+      "lam": 0.4624436090225564,
+      "critical_miss": 0.23176974070655365,
+      "flag_rate": 0.42114203580295306,
+      "under_triage_loss": 0.0369952959623677,
+      "exact_acc": 0.6860054880439044
+    },
+    {
+      "lam": 0.4524285714285714,
+      "critical_miss": 0.22488881429890073,
+      "flag_rate": 0.4274794198353587,
+      "under_triage_loss": 0.035843786750294,
+      "exact_acc": 0.6857768195478897
+    },
+    {
+      "lam": 0.4424135338345865,
+      "critical_miss": 0.21742049173449693,
+      "flag_rate": 0.43391480465177057,
+      "under_triage_loss": 0.03453710963021037,
+      "exact_acc": 0.6858094864758918
+    },
+    {
+      "lam": 0.4323984962406015,
+      "critical_miss": 0.2107073928002014,
+      "flag_rate": 0.44021952175617407,
+      "under_triage_loss": 0.03324676597412779,
+      "exact_acc": 0.6852868156278583
+    },
+    {
+      "lam": 0.4223834586466165,
+      "critical_miss": 0.20416212133926323,
+      "flag_rate": 0.44727557820462566,
+      "under_triage_loss": 0.03204625637005096,
+      "exact_acc": 0.6839801385077747
+    },
+    {
+      "lam": 0.4123684210526316,
+      "critical_miss": 0.19686162624821682,
+      "flag_rate": 0.4548216385731086,
+      "under_triage_loss": 0.030829413301973082,
+      "exact_acc": 0.6825754606036848
+    },
+    {
+      "lam": 0.40235338345864663,
+      "critical_miss": 0.18922547621045566,
+      "flag_rate": 0.4629230367176271,
+      "under_triage_loss": 0.029645237161897296,
+      "exact_acc": 0.6805827779955573
+    },
+    {
+      "lam": 0.39233834586466165,
+      "critical_miss": 0.18368716958966183,
+      "flag_rate": 0.4695217561740494,
+      "under_triage_loss": 0.02858356200182935,
+      "exact_acc": 0.6788840977394486
+    },
+    {
+      "lam": 0.3823233082706767,
+      "critical_miss": 0.17638667449861542,
+      "flag_rate": 0.47638181105448846,
+      "under_triage_loss": 0.027415719325754605,
+      "exact_acc": 0.6781654253234026
+    },
+    {
+      "lam": 0.3723082706766917,
+      "critical_miss": 0.1705127129311068,
+      "flag_rate": 0.48366653599895465,
+      "under_triage_loss": 0.026501045341696068,
+      "exact_acc": 0.6752580687312165
+    },
+    {
+      "lam": 0.3622932330827068,
+      "critical_miss": 0.16438701015356214,
+      "flag_rate": 0.49029792238337905,
+      "under_triage_loss": 0.025512870769632823,
+      "exact_acc": 0.6734613876911015
+    },
+    {
+      "lam": 0.3522781954887218,
+      "critical_miss": 0.15876478979608963,
+      "flag_rate": 0.49660263948778255,
+      "under_triage_loss": 0.02458186332157324,
+      "exact_acc": 0.6709133673069384
+    },
+    {
+      "lam": 0.3422631578947368,
+      "critical_miss": 0.15364605185868926,
+      "flag_rate": 0.5030380243041944,
+      "under_triage_loss": 0.023765190121520972,
+      "exact_acc": 0.6676793414347315
+    },
+    {
+      "lam": 0.3322481203007519,
+      "critical_miss": 0.14777209029118066,
+      "flag_rate": 0.5098000784006272,
+      "under_triage_loss": 0.022826015941460866,
+      "exact_acc": 0.665327322618581
+    },
+    {
+      "lam": 0.32223308270676687,
+      "critical_miss": 0.1431568347738525,
+      "flag_rate": 0.5174114726251143,
+      "under_triage_loss": 0.021903175225401802,
+      "exact_acc": 0.6619626290343656
+    },
+    {
+      "lam": 0.31221804511278195,
+      "critical_miss": 0.1369472182596291,
+      "flag_rate": 0.5258395400496537,
+      "under_triage_loss": 0.020808833137331766,
+      "exact_acc": 0.6582712661701293
+    },
+    {
+      "lam": 0.302203007518797,
+      "critical_miss": 0.13149282537551396,
+      "flag_rate": 0.5334509342741408,
+      "under_triage_loss": 0.019861492225271137,
+      "exact_acc": 0.6547759048739057
+    },
+    {
+      "lam": 0.292187969924812,
+      "critical_miss": 0.12553495007132667,
+      "flag_rate": 0.5417156670586698,
+      "under_triage_loss": 0.018938651509212073,
+      "exact_acc": 0.6506272050176402
+    },
+    {
+      "lam": 0.2821729323308271,
+      "critical_miss": 0.11999664345053285,
+      "flag_rate": 0.5506664053312427,
+      "under_triage_loss": 0.017966810401149877,
+      "exact_acc": 0.6451064941852868
+    },
+    {
+      "lam": 0.2721578947368421,
+      "critical_miss": 0.11437442309306034,
+      "flag_rate": 0.5588984711877695,
+      "under_triage_loss": 0.01708480334509343,
+      "exact_acc": 0.6405331242649941
+    },
+    {
+      "lam": 0.2621428571428571,
+      "critical_miss": 0.10917177141898128,
+      "flag_rate": 0.5678492094603423,
+      "under_triage_loss": 0.016186462825035934,
+      "exact_acc": 0.6348164118646282
+    },
+    {
+      "lam": 0.2521278195488722,
+      "critical_miss": 0.1044726021649744,
+      "flag_rate": 0.5771266170129361,
+      "under_triage_loss": 0.015345289428982098,
+      "exact_acc": 0.6289036978962499
+    },
+    {
+      "lam": 0.24211278195488722,
+      "critical_miss": 0.1000251741210036,
+      "flag_rate": 0.5867633607735528,
+      "under_triage_loss": 0.014626617012936103,
+      "exact_acc": 0.6214229713837711
+    },
+    {
+      "lam": 0.23209774436090225,
+      "critical_miss": 0.09398338508013762,
+      "flag_rate": 0.5960081013981445,
+      "under_triage_loss": 0.013687442832875997,
+      "exact_acc": 0.6160329282634261
+    },
+    {
+      "lam": 0.22208270676691727,
+      "critical_miss": 0.08878073340605858,
+      "flag_rate": 0.6067228537828303,
+      "under_triage_loss": 0.01274826865281589,
+      "exact_acc": 0.6090422056709787
+    },
+    {
+      "lam": 0.2120676691729323,
+      "critical_miss": 0.08315851304858606,
+      "flag_rate": 0.6179276100875474,
+      "under_triage_loss": 0.011964262380765712,
+      "exact_acc": 0.6010061413824644
+    },
+    {
+      "lam": 0.20205263157894737,
+      "critical_miss": 0.07854325753125786,
+      "flag_rate": 0.6299163726643147,
+      "under_triage_loss": 0.011204756304717104,
+      "exact_acc": 0.5919247353978832
+    },
+    {
+      "lam": 0.1920375939849624,
+      "critical_miss": 0.0735923470672149,
+      "flag_rate": 0.6410231281850255,
+      "under_triage_loss": 0.0105187508166732,
+      "exact_acc": 0.5835620018293479
+    },
+    {
+      "lam": 0.18202255639097742,
+      "critical_miss": 0.06880926407652933,
+      "flag_rate": 0.6539265647458513,
+      "under_triage_loss": 0.009800078400627205,
+      "exact_acc": 0.5729125833006664
+    },
+    {
+      "lam": 0.17200751879699244,
+      "critical_miss": 0.06310312998237812,
+      "flag_rate": 0.6669606690186854,
+      "under_triage_loss": 0.009040572324578597,
+      "exact_acc": 0.562687834836012
+    },
+    {
+      "lam": 0.16199248120300752,
+      "critical_miss": 0.05722916841486951,
+      "flag_rate": 0.6809747811315824,
+      "under_triage_loss": 0.008354566836534693,
+      "exact_acc": 0.5512870769632824
+    },
+    {
+      "lam": 0.15197744360902254,
+      "critical_miss": 0.05252999916086264,
+      "flag_rate": 0.6963609042205671,
+      "under_triage_loss": 0.007660394616490265,
+      "exact_acc": 0.5372076309943813
+    },
+    {
+      "lam": 0.14196240601503757,
+      "critical_miss": 0.047914743643534444,
+      "flag_rate": 0.7122370312295832,
+      "under_triage_loss": 0.006998889324447929,
+      "exact_acc": 0.5229648503854698
+    },
+    {
+      "lam": 0.1319473684210526,
+      "critical_miss": 0.042208609549383234,
+      "flag_rate": 0.7299425062067163,
+      "under_triage_loss": 0.006304717104403502,
+      "exact_acc": 0.5072847249444662
+    },
+    {
+      "lam": 0.12193233082706767,
+      "critical_miss": 0.0368381304019468,
+      "flag_rate": 0.7465046387037763,
+      "under_triage_loss": 0.005610544884359075,
+      "exact_acc": 0.49271527505553375
+    },
+    {
+      "lam": 0.11191729323308269,
+      "critical_miss": 0.031635478727867754,
+      "flag_rate": 0.7647001176009408,
+      "under_triage_loss": 0.004900039200313603,
+      "exact_acc": 0.47693714883052396
+    },
+    {
+      "lam": 0.10190225563909772,
+      "critical_miss": 0.027523705630611732,
+      "flag_rate": 0.7836469358421534,
+      "under_triage_loss": 0.004385535084280674,
+      "exact_acc": 0.45883967071736576
+    },
+    {
+      "lam": 0.09188721804511274,
+      "critical_miss": 0.022908450113283546,
+      "flag_rate": 0.8039984319874559,
+      "under_triage_loss": 0.00382203057624461,
+      "exact_acc": 0.4406115248921991
+    },
+    {
+      "lam": 0.08187218045112782,
+      "critical_miss": 0.018796677016027524,
+      "flag_rate": 0.8256892721808441,
+      "under_triage_loss": 0.0033401933882137723,
+      "exact_acc": 0.41839801385077746
+    },
+    {
+      "lam": 0.07185714285714284,
+      "critical_miss": 0.015104472602164975,
+      "flag_rate": 0.8454200966941069,
+      "under_triage_loss": 0.002931856788187639,
+      "exact_acc": 0.3978831830654645
+    },
+    {
+      "lam": 0.061842105263157865,
+      "critical_miss": 0.010657044558194176,
+      "flag_rate": 0.8680256108715536,
+      "under_triage_loss": 0.002401019208153665,
+      "exact_acc": 0.37468966418398014
+    },
+    {
+      "lam": 0.05182706766917289,
+      "critical_miss": 0.007971804984475958,
+      "flag_rate": 0.8913497974650464,
+      "under_triage_loss": 0.001992682608127532,
+      "exact_acc": 0.34764144779824907
+    },
+    {
+      "lam": 0.04181203007518797,
+      "critical_miss": 0.0045313417806494925,
+      "flag_rate": 0.9137593100744806,
+      "under_triage_loss": 0.0014781784920946035,
+      "exact_acc": 0.3187638834444009
+    },
+    {
+      "lam": 0.03179699248120299,
+      "critical_miss": 0.001930015943609969,
+      "flag_rate": 0.936952828955965,
+      "under_triage_loss": 0.0009800078400627205,
+      "exact_acc": 0.28315693192212205
+    },
+    {
+      "lam": 0.021781954887218014,
+      "critical_miss": 0.0013426197868591089,
+      "flag_rate": 0.9573043251012675,
+      "under_triage_loss": 0.0006615052920423363,
+      "exact_acc": 0.238109238207239
+    },
+    {
+      "lam": 0.011766917293233037,
+      "critical_miss": 0.0005034824200721658,
+      "flag_rate": 0.978407160590618,
+      "under_triage_loss": 0.00026950215601724813,
+      "exact_acc": 0.17568273879524368
+    },
+    {
+      "lam": 0.0017518796992481156,
+      "critical_miss": 0.0,
+      "flag_rate": 0.9998039984319874,
+      "under_triage_loss": 8.16673200052267e-06,
+      "exact_acc": 0.065921860708219
+    }
+  ]
+}

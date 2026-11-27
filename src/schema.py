@@ -29,9 +29,12 @@ def validate_and_translate_schema(df: pd.DataFrame) -> pd.DataFrame:
     # Create a copy to avoid mutating the original dataframe
     df = df.copy()
 
-    # Translate legacy 'text' -> 'raw_text'
-    if "text" in df.columns and "raw_text" not in df.columns:
-        df = df.rename(columns={"text": "raw_text"})
+    # Translate legacy 'text' or MIMIC 'chiefcomplaint' -> 'raw_text'
+    if "raw_text" not in df.columns:
+        if "chiefcomplaint" in df.columns:
+            df = df.rename(columns={"chiefcomplaint": "raw_text"})
+        elif "text" in df.columns:
+            df = df.rename(columns={"text": "raw_text"})
 
     # Translate legacy 'department_code' or 'specialist_label' -> 'department'
     if "department" not in df.columns:

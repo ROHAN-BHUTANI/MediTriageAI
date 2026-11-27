@@ -112,3 +112,34 @@ meditriage/data/build_temp/
 # Generated paper artifacts
 paper_artifacts/*
 !paper_artifacts/README.md
+
+# MIMIC-III derived artifacts — credentialed restricted data
+# NEVER commit or push MIMIC-derived data
+data/mimic_derived/filtered/
+data/mimic_derived/splits/
+data/mimic_derived/**/*.parquet
+data/mimic_derived/**/*.csv
+data/mimic_derived/**/*.csv.gz
+
+# MIMIC-IV-ED derived artifacts — credentialed restricted data
+# NEVER commit or push MIMIC-derived data
+data/mimic_iv_ed/master/
+data/mimic_iv_ed/clean/
+data/mimic_iv_ed/splits/
+data/mimic_iv_ed/statistics/
+data/mimic_iv_ed/manifests/
+data/mimic_iv_ed/**/*.parquet
+data/mimic_iv_ed/**/*.csv
+data/mimic_iv_ed/**/*.csv.gz
+data/mimic_iv_ed/
+
+# TriageSafe derived probabilities (patient-level, derived from credentialed data)
+results/triagesafe/*.npy
+
+# Track aggregate TriageSafe results only (no per-patient arrays, no checkpoints)
+!results/
+results/*
+!results/triagesafe/
+results/triagesafe/*
+!results/triagesafe/*.json
+!results/triagesafe/*.md

@@ -24,6 +24,84 @@
     </section>
 
     <section id="status-banner" class="status hidden" aria-live="polite"></section>
+
+    <!-- Interactive Clinical Triage Prototype Section -->
+    <section class="panel prototype-panel" style="margin-bottom: 20px; border-top: 4px solid var(--blue);">
+      <div class="panel-head" style="align-items: center; flex-wrap: wrap;">
+        <div>
+          <span class="eyebrow" style="color: var(--teal);">Live Demonstration</span>
+          <h2 class="section-title" style="font-size: 22px; margin-top: 4px;">🩺 Interactive Clinical Triage Simulator</h2>
+          <p class="subtle" style="font-size: 13px; margin-top: 2px;">
+            Test patient presentations live across multilingual code-mixed inputs, deterministic red-flag heuristics, and multi-task routing.
+          </p>
+        </div>
+        <div style="display: flex; gap: 8px;">
+          <span class="pill" style="background: #eef9f2; color: #1c7a48; border-color: #bbf0cf; font-weight: 700;">🟢 Dual-Head Model Ready</span>
+          <span class="pill" style="background: #f0f7ff; color: #1566b3; border-color: #cbe2fb; font-weight: 700;">Port: 8505</span>
+        </div>
+      </div>
+
+      <!-- Quick Preset Buttons -->
+      <div style="margin: 14px 0 10px;">
+        <span style="font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 8px;">
+          Interview Quick Presets (Click to Test):
+        </span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px;" id="preset-buttons">
+          <button type="button" class="preset-btn" data-text="58-year-old male presenting with acute crushing substernal chest pain radiating to left jaw, diaphoresis, and shortness of breath for 45 minutes." style="border: 1px solid #f1ccd5; background: #fff5f7; color: #8e2435; font-size: 13px; padding: 7px 12px; border-radius: 999px; cursor: pointer; font-weight: 600;">
+            🚨 Case 1: Critical STEMI (Cardio / S1)
+          </button>
+          <button type="button" class="preset-btn" data-text="Mere pet ke lower right side me 2 din se bahut tez dard ho raha hai aur ulti (vomiting) ho rahi hai, bukhar bhi hai." style="border: 1px solid #cbe2fb; background: #f0f7ff; color: #1566b3; font-size: 13px; padding: 7px 12px; border-radius: 999px; cursor: pointer; font-weight: 600;">
+            🌐 Case 2: Hinglish Acute Abdomen (GI / Surgery)
+          </button>
+          <button type="button" class="preset-btn" data-text="72-year-old female found by family with sudden onset slurred speech, acute right facial droop, and left arm weakness." style="border: 1px solid #fee8cd; background: #fff9f0; color: #b45309; font-size: 13px; padding: 7px 12px; border-radius: 999px; cursor: pointer; font-weight: 600;">
+            ⚡ Case 3: Stroke Emergency (Neuro / S1)
+          </button>
+          <button type="button" class="preset-btn" data-text="3-year-old child presenting with severe inspiratory stridor, high fever 103F, and persistent barking seal-like cough." style="border: 1px solid #d2e9db; background: #effaf5; color: #1c7a48; font-size: 13px; padding: 7px 12px; border-radius: 999px; cursor: pointer; font-weight: 600;">
+            🧒 Case 4: Pediatric Croup (Peds / S3)
+          </button>
+          <button type="button" class="preset-btn" data-text="35-year-old male with mild nonspecific fatigue and slight malaise for 3 weeks, normal vital signs." style="border: 1px solid var(--line); background: var(--panel-2); color: var(--muted); font-size: 13px; padding: 7px 12px; border-radius: 999px; cursor: pointer; font-weight: 600;">
+            ⚠️ Case 5: Ambiguous / Low-Confidence Review
+          </button>
+        </div>
+      </div>
+
+      <!-- Triage Input Form -->
+      <div style="display: flex; gap: 12px; margin-top: 12px;">
+        <textarea id="triage-input" rows="3" placeholder="Enter patient symptom transcription or clinical presentation..." style="flex: 1; padding: 12px; border: 1px solid var(--line); border-radius: 12px; font-family: inherit; font-size: 14px; line-height: 1.5; resize: vertical; outline: none; transition: border-color 0.2s;"></textarea>
+        <button id="triage-submit-btn" style="background: linear-gradient(135deg, var(--blue), var(--teal)); color: white; border: none; padding: 0 24px; border-radius: 12px; font-size: 15px; font-weight: 700; cursor: pointer; white-space: nowrap; box-shadow: 0 4px 14px rgba(21,102,179,0.3); transition: transform 0.1s, opacity 0.2s;">
+          ⚡ Run Triage
+        </button>
+      </div>
+
+      <!-- Live Triage Output Results -->
+      <div id="triage-output" class="hidden" style="margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line);">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px;">
+          
+          <!-- Severity Card -->
+          <div style="background: var(--panel-2); border: 1px solid var(--line); border-radius: 14px; padding: 16px;">
+            <div style="font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em;">ESI Severity Assessment</div>
+            <div id="out-severity-badge" style="display: inline-block; margin-top: 8px; padding: 6px 14px; border-radius: 999px; font-weight: 800; font-size: 15px;">--</div>
+            <p id="out-severity-desc" style="font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.4;"></p>
+          </div>
+
+          <!-- Specialist Routing Card -->
+          <div style="background: var(--panel-2); border: 1px solid var(--line); border-radius: 14px; padding: 16px;">
+            <div style="font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em;">Top-3 Specialist Shortlist</div>
+            <div id="out-specialist-list" style="margin-top: 8px; display: flex; flex-direction: column; gap: 8px;"></div>
+          </div>
+
+          <!-- Hybrid Safety & Escalation Card -->
+          <div style="background: var(--panel-2); border: 1px solid var(--line); border-radius: 14px; padding: 16px;">
+            <div style="font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em;">Hybrid Safety Layer</div>
+            <div id="out-safety-badge" style="margin-top: 8px; font-weight: 700; font-size: 13px;">--</div>
+            <div id="out-red-flags" style="margin-top: 6px; font-size: 12px; color: var(--danger); font-weight: 600;"></div>
+            <div id="out-language-tag" style="margin-top: 6px; font-size: 12px; color: var(--muted);"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
     <section class="stats-grid" id="stats-grid"></section>
 
     <section class="layout">

@@ -89,9 +89,12 @@ def load_tokenizer_or_fallback(model_name: str) -> PreTrainedTokenizerBase:
     from transformers import AutoTokenizer
 
     try:
-        return AutoTokenizer.from_pretrained(model_name, local_files_only=False)
+        return AutoTokenizer.from_pretrained(model_name, local_files_only=True)
     except Exception:
-        return SimpleClinicalTokenizer()
+        try:
+            return AutoTokenizer.from_pretrained(model_name, local_files_only=False)
+        except Exception:
+            return SimpleClinicalTokenizer()
 
 
 def build_transformer_config(

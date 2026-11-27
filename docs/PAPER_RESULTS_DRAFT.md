@@ -1,3 +1,5 @@
+> **SUPERSEDED / DO NOT CITE.** This draft is built on heuristic (regex) labels from MTSamples and contains simulated placeholder ablation numbers. It is replaced by `paper/triagesafe.tex`.
+
 # MediTriageAI: Multilingual Clinical Triage via Dual-Head Transformer with Hinglish Phonetic Robustness
 
 ## Abstract

@@ -1,0 +1,63 @@
+\documentclass[10pt,conference]{IEEEtran}
+\usepackage{booktabs,amsmath,amssymb,graphicx,hyperref,array}
+\begin{document}
+\title{TriageSafe: Distribution-Free Under-Triage Control and Language-Robust Emergency Severity Prediction on MIMIC-IV-ED}
+\author{\IEEEauthorblockN{Rohan Bhutani}\IEEEauthorblockA{Graphic Era (Deemed to be University)}}
+\maketitle
+
+\begin{abstract}
+Machine-learning triage models are usually judged by accuracy or macro-F1, yet the clinically dangerous error is \emph{under-triage}: assigning a critical patient (ESI 1--2) a less urgent level. On MIMIC-IV-ED ($N{=}418{,}084$ stays) a text-only model trained naively collapses to the majority class (S3), and even strong text+vitals models miss a substantial share of critical patients at their default operating point. We present \textbf{TriageSafe}, a pipeline that (i) trains a text+vitals model with a logit-adjusted ordinal loss for the extreme class imbalance, (ii) wraps any probabilistic triage model in an ordinal-quantile decision rule calibrated with \emph{Conformal Risk Control} so that the rate at which critical patients are \emph{not} flagged is bounded by a user-chosen $\alpha$ with a finite-sample guarantee, including a group-conditional (Mondrian) variant that closes a measured walk-in vs.\ ambulance disparity, and (iii) evaluates language robustness with a synthetic Hindi/Hinglish benchmark with held-out vocabulary. All numbers are produced from frozen, patient-grouped splits with a sealed test set.
+\end{abstract}
+
+\section{Introduction}
+Emergency departments assign an Emergency Severity Index (ESI, levels 1--5) at triage. Nurse-assigned ESI is itself noisy, so model quality must be judged by safety-relevant errors rather than raw accuracy. The MIMIC-IV-ED label distribution is extremely skewed (S3 $\approx$ 54\%, S5 $\approx$ 0.26\%), which makes unweighted training collapse to the majority class: our initial text-only baseline on a 1{,}000-row CPU run predicted S3 for every patient (macro-F1 0.14). We therefore treat the project as a \emph{system}: an imbalance-aware model, a statistically guaranteed safety layer, and a multilingual stress test. The contribution is the combination and its evaluation protocol; the individual components (logit adjustment, conformal risk control, Mondrian calibration) are established tools applied here to ordinal ED triage.
+
+\section{Related Work}
+Public ED triage benchmarks on MIMIC-IV-ED exist for outcome prediction~\cite{xie2022}. Recent preprints combine vitals and chief-complaint text for acuity prediction~\cite{latefusion} and study LLM bias in ED triage~\cite{llmbias}; conformal abstention has been applied to ED disposition prediction rather than ESI~\cite{abdulai}. Conformal risk control~\cite{crc} provides finite-sample control of monotone losses; logit-adjusted losses~\cite{menon} address long-tailed classification. For Indian-language triage, work exists on LLM triage of native vs.\ romanised scripts~\cite{scriptgap}, but we found no public Hindi/Hinglish ED corpus with ESI labels. In a limited literature search we found no prior work that controls the \emph{ESI under-triage rate} with conformal risk control; this claim must be re-verified by a systematic search before submission.
+
+\section{Data}
+We use MIMIC-IV-ED v2.2~\cite{mimicED} (PhysioNet credentialed licence). After removing stays with missing acuity or empty complaint we keep 418{,}084 stays of 201{,}245 patients, split by patient (70/15/15) with zero patient overlap. Inputs are triage-time only: chief complaint (median 2 words), seven vitals with missingness flags, arrival mode and gender. Race is excluded from the model and used only for subgroup audit. Post-triage variables (disposition, diagnosis, medications) are absent, verified programmatically before every run. The validation set is split by patient into VAL-A (early stopping, prior-correction strength) and VAL-B (conformal calibration and development reporting); the test set is scored once.
+
+\section{Method}
+\paragraph{Imbalance-aware ordinal model.} A multimodal network concatenates the mean-pooled XLM-R representation of the complaint with an MLP embedding of the tabular features. The loss is a logit-adjusted cross-entropy~\cite{menon} plus an expected ordinal distance that weights predictions less urgent than truth by $w_u{>}1$.
+
+\paragraph{Ordinal-quantile rule and CRC.} For probabilities $p(x)$ define $F_k(x)=\sum_{j\le k}p_j(x)$ and $\hat y_\lambda(x)=\min\{k:F_k(x)\ge\lambda\}$. Lowering $\lambda$ can only move predictions towards higher urgency, so the under-triage loss $(\hat y_\lambda-y)_+/4$ is non-increasing as $\lambda$ decreases. Choosing the largest $\lambda$ with $\frac{n}{n+1}\hat R_n(\lambda)+\frac{1}{n+1}\le\alpha$ bounds the expected loss by $\alpha$~\cite{crc}. For critical patients we calibrate class-conditionally so that $\Pr(\hat y>\text{S2}\mid Y=\text{S1})\le\alpha$ and $\Pr(\hat y>\text{S2}\mid Y=\text{S2})\le\alpha$. A Mondrian variant calibrates one $\lambda$ per arrival mode. Guarantees are marginal over calibration draws and assume exchangeability between calibration and test data.
+
+\paragraph{Multilingual benchmark.} Same patients and gold labels, with the complaint rendered to Hinglish or Hindi by a hand-written clinical lexicon (100 entries). 30\% of lexicon entries are held out from training augmentation to test unseen vocabulary. This is a synthetic robustness benchmark, not real code-mixed speech, and the lexicon requires native-speaker review.
+
+\section{Results}
+\paragraph{Imbalance and modality (Table~\ref{tab:base}).} Text+vitals models outperform either modality alone and the naive baseline. ``+LA'' denotes post-hoc prior correction tuned on VAL-A.
+\begin{table}[h]\centering\scriptsize\caption{Baselines on the evaluation split (S1/S2 rec.: per-class recall; Crit.\,under: share of S1/S2 predicted less urgent than S2).}\label{tab:base}
+\resizebox{\columnwidth}{!}{\input{tab_baselines.tex}}\end{table}
+
+\paragraph{Safety layer (Tables~\ref{tab:crc},\ref{tab:cov}).} Tightening $\alpha$ buys a guaranteed critical recall at the price of flagging more patients; the tables report that price explicitly rather than hiding it.
+\begin{table}[h]\centering\scriptsize\caption{CRC operating points (critical-class calibration).}\label{tab:crc}
+\resizebox{\columnwidth}{!}{\input{tab_crc_fusion_lgbm_sqrtw.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{Empirical validity: repeated patient-grouped calibration/test splits. The guarantee holds in expectation (mean miss $\le\alpha$); individual splits may exceed $\alpha$.}\label{tab:cov}
+\input{tab_cov_fusion_lgbm_sqrtw.tex}\end{table}
+
+\paragraph{Language robustness (Table~\ref{tab:ml}).} English-only training loses substantial macro-F1 on Hinglish and Hindi renderings; lexicon-augmented training recovers much of it while preserving English performance, including on held-out vocabulary.
+\begin{table}[h]\centering\scriptsize\caption{Macro-F1 under language shift (TF-IDF char-n-gram LR, CPU study).}\label{tab:ml}
+\resizebox{\columnwidth}{!}{\input{tab_multilingual_local.tex}}\end{table}
+
+\paragraph{Transformer results.} XLM-R fusion and its ablations (no vitals, plain CE, no language augmentation, three seeds) are reported in Table~\ref{tab:pod}.
+\begin{table}[h]\centering\scriptsize\caption{XLM-R runs, macro-F1 per language condition.}\label{tab:pod}
+\resizebox{\columnwidth}{!}{\input{tab_pod.tex}}\end{table}
+
+\section{Limitations}
+(1) ESI labels are nurse-assigned and noisy; guarantees are with respect to these labels, not true acuity. (2) Chief complaints are very short, capping text-only performance. (3) CRC guarantees are marginal and require exchangeability; they may not hold under temporal or site shift (single centre). (4) Meeting a strict $\alpha$ requires flagging a large share of patients; the workload cost must be weighed clinically. (5) The multilingual benchmark is synthetic and lexicon-limited. (6) Not a medical device; no prospective or clinician validation.
+
+\section{Ethics and Reproducibility}
+MIMIC-IV-ED is used under the PhysioNet credentialed licence; no patient-level data or predictions are released. Code, split-building script, seeds, SHA-256 manifests and the sealed-test protocol are in the repository (\texttt{docs/EXPERIMENTS.md}).
+
+\begin{thebibliography}{9}\footnotesize
+\bibitem{mimicED} Johnson, A. et al., MIMIC-IV-ED v2.2, PhysioNet, doi:10.13026/5ntk-km72.
+\bibitem{xie2022} Xie, F. et al., Benchmarking emergency department prediction models with machine learning and public electronic health records, arXiv:2111.11017.
+\bibitem{crc} Angelopoulos, A. N. et al., Conformal Risk Control, arXiv:2208.02814.
+\bibitem{menon} Menon, A. K. et al., Long-tail learning via logit adjustment, ICLR 2021.
+\bibitem{latefusion} Late-fusion vitals + chief-complaint triage preprint, arXiv:2604.09905 [verify authors/title].
+\bibitem{llmbias} LLM bias in emergency department triage, arXiv:2504.16273 [verify authors/title].
+\bibitem{abdulai} Abdulai, Storm, Ehrlich, conformalised ``don't know'' ED disposition model, 2025 [verify venue].
+\bibitem{scriptgap} Script Gap: LLM triage on Indian languages in native vs.\ Roman scripts, arXiv:2512.10780.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,93 @@
+{
+  "lexicon_reviewed": false,
+  "results": {
+    "english_only_train": {
+      "english": {
+        "macro_f1": 0.49573097722472614,
+        "balanced_accuracy": 0.4965595667890879,
+        "accuracy": 0.6552985757219391,
+        "critical_under_triage_rate": 0.3166065284887136,
+        "qwk": 0.5645467478483681
+      },
+      "hinglish": {
+        "macro_f1": 0.2999681744691514,
+        "balanced_accuracy": 0.3471848336711163,
+        "accuracy": 0.40967594407421926,
+        "critical_under_triage_rate": 0.1342619786859109,
+        "qwk": 0.13586226729263806
+      },
+      "hindi": {
+        "macro_f1": 0.38315828108118766,
+        "balanced_accuracy": 0.3802689096105124,
+        "accuracy": 0.5535084280674245,
+        "critical_under_triage_rate": 0.4635394814131073,
+        "qwk": 0.32581785996581025
+      },
+      "mixed": {
+        "macro_f1": 0.37841508486319975,
+        "balanced_accuracy": 0.4072075619388662,
+        "accuracy": 0.49320527897556515,
+        "critical_under_triage_rate": 0.1859528404799866,
+        "qwk": 0.3040936485778579
+      },
+      "heldout_hinglish": {
+        "macro_f1": 0.35687385909891406,
+        "balanced_accuracy": 0.39179960477883197,
+        "accuracy": 0.47984450542271007,
+        "critical_under_triage_rate": 0.16405135520684735,
+        "qwk": 0.23438435817590397
+      },
+      "heldout_hindi": {
+        "macro_f1": 0.44971036382805585,
+        "balanced_accuracy": 0.4492726788412587,
+        "accuracy": 0.6182216124395662,
+        "critical_under_triage_rate": 0.36208777376856593,
+        "qwk": 0.4806101647452441
+      }
+    },
+    "lexicon_augmented_train": {
+      "english": {
+        "macro_f1": 0.49155913781791033,
+        "balanced_accuracy": 0.4943457949511817,
+        "accuracy": 0.6534038938978178,
+        "critical_under_triage_rate": 0.3192917680624318,
+        "qwk": 0.5652569810612895
+      },
+      "hinglish": {
+        "macro_f1": 0.4273097432684083,
+        "balanced_accuracy": 0.4132544407611916,
+        "accuracy": 0.6248856657519927,
+        "critical_under_triage_rate": 0.3575564319879164,
+        "qwk": 0.4582347695953941
+      },
+      "hindi": {
+        "macro_f1": 0.4350762505338526,
+        "balanced_accuracy": 0.4168778302597979,
+        "accuracy": 0.6400104534169607,
+        "critical_under_triage_rate": 0.41352689435260553,
+        "qwk": 0.48204824070452434
+      },
+      "mixed": {
+        "macro_f1": 0.46076357064324985,
+        "balanced_accuracy": 0.450988311810631,
+        "accuracy": 0.6376257676728081,
+        "critical_under_triage_rate": 0.33632625660820675,
+        "qwk": 0.510981473068468
+      },
+      "heldout_hinglish": {
+        "macro_f1": 0.415419160214478,
+        "balanced_accuracy": 0.4043240271933491,
+        "accuracy": 0.6212596367437606,
+        "critical_under_triage_rate": 0.3553746748342704,
+        "qwk": 0.4397485842001444
+      },
+      "heldout_hindi": {
+        "macro_f1": 0.4156955889922888,
+        "balanced_accuracy": 0.40237985343580307,
+        "accuracy": 0.6399451195609565,
+        "critical_under_triage_rate": 0.42158261307376016,
+        "qwk": 0.4662302436282928
+      }
+    }
+  }
+}

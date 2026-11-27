@@ -178,3 +178,16 @@ def predict(
 @app.get("/health", summary="Health Check")
 def health() -> dict[str, str]:
     return {"status": "healthy"}
+
+
+if __name__ == "__main__":
+    import argparse
+    import uvicorn
+
+    parser = argparse.ArgumentParser(description="Run MediTriageAI Inference Service")
+    parser.add_argument("--host", default="127.0.0.1", help="Host to bind")
+    parser.add_argument("--port", type=int, default=8888, help="Port to bind (default: 8888)")
+    args = parser.parse_args()
+
+    print(f"Starting MediTriageAI Inference API on http://{args.host}:{args.port}")
+    uvicorn.run(app, host=args.host, port=args.port)
