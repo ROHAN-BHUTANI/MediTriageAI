@@ -146,3 +146,6 @@ results/triagesafe/*
 
 # Upload bundles for the pod (contain MIMIC splits) - never commit
 pod_upload/
+
+# MC-MED (PhysioNet credentialed) - never commit
+data/mc_med/
