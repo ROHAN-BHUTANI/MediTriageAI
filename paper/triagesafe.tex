@@ -31,18 +31,20 @@ We use MIMIC-IV-ED v2.2~\cite{mimicED} (PhysioNet credentialed licence). After r
 \resizebox{\columnwidth}{!}{\input{tab_baselines.tex}}\end{table}
 
 \paragraph{Safety layer (Tables~\ref{tab:crc},\ref{tab:cov}).} Tightening $\alpha$ buys a guaranteed critical recall at the price of flagging more patients; the tables report that price explicitly rather than hiding it.
-\begin{table}[h]\centering\scriptsize\caption{CRC operating points (critical-class calibration).}\label{tab:crc}
-\resizebox{\columnwidth}{!}{\input{tab_crc_fusion_lgbm_sqrtw.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{CRC operating points on the sealed TEST split (XLM-R text+vitals model, English; calibrated on VAL-B).}\label{tab:crc}
+\resizebox{\columnwidth}{!}{\input{tab_crc_fusion_la_full_probs_english.tex}}\end{table}
 \begin{table}[h]\centering\scriptsize\caption{Empirical validity: repeated patient-grouped calibration/test splits. The guarantee holds in expectation (mean miss $\le\alpha$); individual splits may exceed $\alpha$.}\label{tab:cov}
-\input{tab_cov_fusion_lgbm_sqrtw.tex}\end{table}
+\input{tab_cov_fusion_la_full_probs_english.tex}\end{table}
 
 \paragraph{Language robustness (Table~\ref{tab:ml}).} English-only training loses substantial macro-F1 on Hinglish and Hindi renderings; lexicon-augmented training recovers much of it while preserving English performance, including on held-out vocabulary.
 \begin{table}[h]\centering\scriptsize\caption{Macro-F1 under language shift (TF-IDF char-n-gram LR, CPU study).}\label{tab:ml}
 \resizebox{\columnwidth}{!}{\input{tab_multilingual_local.tex}}\end{table}
 
 \paragraph{Transformer results.} XLM-R fusion and its ablations (no vitals, plain CE, no language augmentation, three seeds) are reported in Table~\ref{tab:pod}.
-\begin{table}[h]\centering\scriptsize\caption{XLM-R runs, macro-F1 per language condition.}\label{tab:pod}
+\begin{table}[h]\centering\scriptsize\caption{XLM-R runs, macro-F1 on the sealed TEST split (ablation runs scored for English/mixed only). \texttt{fusion\_la\_full}: full training data; \texttt{sub\_*}: same 100k-row subsample.}\label{tab:pod}
 \resizebox{\columnwidth}{!}{\input{tab_pod.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{XLM-R runs, macro-F1 on the validation half (VAL-B) for every language condition; multilingual ablation (\texttt{sub\_no\_langaug} vs.\ \texttt{sub\_fusion\_la}).}\label{tab:podv}
+\resizebox{\columnwidth}{!}{\input{tab_pod_valB.tex}}\end{table}
 
 \section{Limitations}
 (1) ESI labels are nurse-assigned and noisy; guarantees are with respect to these labels, not true acuity. (2) Chief complaints are very short, capping text-only performance. (3) CRC guarantees are marginal and require exchangeability; they may not hold under temporal or site shift (single centre). (4) Meeting a strict $\alpha$ requires flagging a large share of patients; the workload cost must be weighed clinically. (5) The multilingual benchmark is synthetic and lexicon-limited. (6) Not a medical device; no prospective or clinician validation.

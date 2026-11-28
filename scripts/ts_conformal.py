@@ -40,7 +40,7 @@ def main():
 
     va, te = D.load_split("val"), D.load_split("test")
     yva, yte = D.labels(va), D.labels(te)
-    ib = np.load(OUT / "val_b_idx.npy")
+    _, ib = D.grouped_halves(va, seed=0)  # deterministic; identical to the baselines run
     Pva, Pte = load_probs(a.probs, "val"), load_probs(a.probs, "test")
     Pc, yc, gc = Pva[ib], yva[ib], va.subject_id.to_numpy()[ib]
 

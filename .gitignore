@@ -143,3 +143,6 @@ results/*
 results/triagesafe/*
 !results/triagesafe/*.json
 !results/triagesafe/*.md
+
+# Upload bundles for the pod (contain MIMIC splits) - never commit
+pod_upload/

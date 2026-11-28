@@ -1,0 +1,12 @@
+R|sub_fusion_la|english|0.5369|0.5282#fe57eb
+R|sub_fusion_la|mixed|0.5290|0.5193#594b24
+R|sub_fusion_s43|english|0.5283|0.5230#f9ae9b
+R|sub_fusion_s43|mixed|0.5276|0.5157#ce1acb
+R|sub_fusion_s44|english|0.5308|0.5263#4e46ba
+R|sub_fusion_s44|mixed|0.5275|0.5164#829909
+R|sub_no_langaug|english|0.5358|0.5304#933c6a
+R|sub_no_langaug|mixed|0.5030|0.4918#9a5313
+R|sub_plain_ce|english|0.4726|0.4817#b1c288
+R|sub_plain_ce|mixed|0.4603|0.4519#31964e
+R|sub_text_only|english|0.4680|0.4663#07c8e6
+R|sub_text_only|mixed|0.4605|0.4485#e2990d

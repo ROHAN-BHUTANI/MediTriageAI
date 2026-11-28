@@ -107,6 +107,9 @@ def main():
     ap.add_argument("--max-train", type=int, default=0)
     ap.add_argument("--preflight", action="store_true")
     ap.add_argument("--final", action="store_true")
+    ap.add_argument("--test-conds", default="english,mixed",
+                    help="comma list of language conditions to score on TEST ('all' for every condition)")
+    ap.add_argument("--eval-limit", type=int, default=0, help="SMOKE TEST ONLY: truncate val-B / test rows")
     ap.add_argument("--out", default="results/triagesafe")
     a = ap.parse_args()
 
@@ -115,10 +118,15 @@ def main():
         d0 = D.ROOT / a.out / a.name
         te_, va_ = D.load_split("test"), D.load_split("val")
         yte_, yva_ = D.labels(te_), D.labels(va_)
-        ib_ = np.load(D.ROOT / a.out / "val_b_idx.npy")
+        _, ib_ = D.grouped_halves(va_, seed=0)
+        if a.eval_limit:
+            te_, yte_, ib_ = te_.iloc[:a.eval_limit], yte_[:a.eval_limit], ib_[:a.eval_limit]
         res = {"args": vars(a), "conditions": {}}
         for c in CONDITIONS:
-            pt_, pv_ = np.load(d0 / f"probs_{c}_test.npy"), np.load(d0 / f"probs_{c}_val.npy")
+            tf_ = d0 / f"probs_{c}_test.npy"
+            if not tf_.exists():
+                continue
+            pt_, pv_ = np.load(tf_), np.load(d0 / f"probs_{c}_val.npy")
             res["conditions"][c] = {"valB": triage_metrics(yva_[ib_], pv_[ib_].argmax(1), pv_[ib_]),
                                     "test": triage_metrics(yte_, pt_.argmax(1), pt_)}
             print(c, "TEST macro-F1 =", round(res["conditions"][c]["test"]["macro_f1"], 4))
@@ -143,6 +151,9 @@ def main():
     Xte, _ = D.neural_tabular(te, stats)
     assert np.isfinite(Xtr).all() and np.isfinite(Xva).all() and np.isfinite(Xte).all(), "NaN/Inf in tabular features"
     ia, ib = D.grouped_halves(va, seed=0)
+    if a.eval_limit:  # smoke test only
+        te, yte, Xte = te.iloc[:a.eval_limit].reset_index(drop=True), yte[:a.eval_limit], Xte[:a.eval_limit]
+        ia, ib = ia[:a.eval_limit], ib[:a.eval_limit]
 
     n_tr = a.max_train or (512 if a.preflight else len(tr))
     sel = np.random.default_rng(a.seed).permutation(len(tr))[:n_tr]
@@ -160,7 +171,7 @@ def main():
     opt = torch.optim.AdamW([{"params": enc_params, "lr": a.lr}, {"params": head_params, "lr": a.head_lr}], weight_decay=0.01)
     steps = (a.epochs if not a.preflight else 1) * len(dl_tr)
     if a.preflight:
-        steps = min(steps, 12)
+        steps = min(steps, int(__import__("os").environ.get("PF_STEPS", 12)))
     sched = get_cosine_schedule_with_warmup(opt, int(0.06 * steps), steps)
     scaler = torch.cuda.amp.GradScaler(enabled=(device.type == "cuda" and amp_dtype == torch.float16))
 
@@ -224,12 +235,17 @@ def main():
 
     model.load_state_dict(torch.load(out / "best.pt")); model.to(device)
     result = {"args": vars(a), "prior": prior.tolist(), "train_minutes": elapsed / 60, "log": log, "conditions": {}}
+    test_conds = set(CONDITIONS) if a.test_conds == "all" else set(a.test_conds.split(","))
     for c in CONDITIONS:
-        pv, pt = eval_cond(va, Xva, c), eval_cond(te, Xte, c)
-        np.save(out / f"probs_{c}_val.npy", pv.astype(np.float32)); np.save(out / f"probs_{c}_test.npy", pt.astype(np.float32))
+        pv = np.full((len(va), 5), np.nan, dtype=np.float32)   # only VAL-B rows are scored (VAL-A drove early stopping)
+        pv[ib] = eval_cond(va, Xva, c, ib)
+        np.save(out / f"probs_{c}_val.npy", pv)
         entry = {"valB": triage_metrics(yva[ib], pv[ib].argmax(1), pv[ib])}
-        if a.final:
-            entry["test"] = triage_metrics(yte, pt.argmax(1), pt)
+        if c in test_conds:
+            pt = eval_cond(te, Xte, c)
+            np.save(out / f"probs_{c}_test.npy", pt.astype(np.float32))
+            if a.final:
+                entry["test"] = triage_metrics(yte, pt.argmax(1), pt)
         result["conditions"][c] = entry
         print(c, "valB macro-F1 =", round(entry["valB"]["macro_f1"], 4))
     (out / ("metrics_final.json" if a.final else "metrics_dev.json")).write_text(json.dumps(result, indent=2))

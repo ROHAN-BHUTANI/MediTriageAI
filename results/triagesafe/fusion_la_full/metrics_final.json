@@ -1,0 +1,67 @@
+{
+ "conditions": {
+  "english": {
+   "valB": {
+    "macro_f1": 0.5502
+   },
+   "test": {
+    "macro_f1": 0.5402,
+    "accuracy": 0.6527,
+    "balanced_accuracy": 0.6069,
+    "qwk": 0.6502,
+    "critical_under_triage_rate": 0.2072,
+    "under_triage_rate": 0.1627,
+    "over_triage_rate": 0.1847,
+    "ece": 0.0831,
+    "per_class_recall": [
+     0.7703,
+     0.6681,
+     0.6294,
+     0.6758,
+     0.2909
+    ]
+   }
+  },
+  "hinglish": {
+   "valB": {
+    "macro_f1": 0.5253
+   },
+   "test": {
+    "macro_f1": 0.5099
+   }
+  },
+  "hindi": {
+   "valB": {
+    "macro_f1": 0.5467
+   },
+   "test": {
+    "macro_f1": 0.533
+   }
+  },
+  "mixed": {
+   "valB": {
+    "macro_f1": 0.536
+   },
+   "test": {
+    "macro_f1": 0.5241
+   }
+  },
+  "heldout_hinglish": {
+   "valB": {
+    "macro_f1": 0.5232
+   },
+   "test": {
+    "macro_f1": 0.5101
+   }
+  },
+  "heldout_hindi": {
+   "valB": {
+    "macro_f1": 0.5472
+   },
+   "test": {
+    "macro_f1": 0.5333
+   }
+  }
+ },
+ "source": "transcribed from GPU notebook report (CRC-verified)"
+}

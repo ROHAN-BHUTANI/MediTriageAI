@@ -40,13 +40,14 @@ def tabular(colspec, header, rows):
 md = []
 
 # ---- baselines -------------------------------------------------------------------------
-b = json.loads((R / f"baselines_{mode}.json").read_text())["results"]
+bj = R / f"baselines_{mode}.json"
+b = json.loads(bj.read_text())["results"] if bj.exists() else {}
 rows = []
 md.append("| model | decision | acc | macro-F1 | bAcc | QWK | S1 rec | S2 rec | crit under |")
 md.append("|---|---|---|---|---|---|---|---|---|")
 for k, nm in NAMES.items():
     for tag, lab in (("argmax", "argmax"), ("logit_adjusted", "+LA")):
-        m = b[k].get(f"{split_key}_{tag}")
+        m = b.get(k, {}).get(f"{split_key}_{tag}")
         if m is None:
             continue
         cells = [f(m["accuracy"]), f(m["macro_f1"]), f(m["balanced_accuracy"]), f(m["qwk"]),
@@ -92,8 +93,16 @@ if pod:
     for pth in pod:
         d = json.loads(pth.read_text())["conditions"]
         name = pth.parent.name.replace("_", r"\_")
-        rows.append(" & ".join([name, *[f(d[c][split_key]["macro_f1"]) if c in d else "--" for c in CONDS]]) + ROW_END)
+        rows.append(" & ".join([name, *[f(d[c][split_key]["macro_f1"]) if c in d and split_key in d[c] else "--" for c in CONDS]]) + ROW_END)
     (P / "tab_pod.tex").write_text(tabular(
+        "lcccccc", r"Run & En & Hinglish & Hindi & Mixed & Held-out Hing. & Held-out Hindi", rows))
+    # validation-half table: every run x every language condition (TEST was only scored for English/mixed on ablation runs)
+    rows = []
+    for pth in pod:
+        d = json.loads(pth.read_text())["conditions"]
+        name = pth.parent.name.replace("_", r"\_")
+        rows.append(" & ".join([name, *[f(d[c]["valB"]["macro_f1"]) if c in d else "--" for c in CONDS]]) + ROW_END)
+    (P / "tab_pod_valB.tex").write_text(tabular(
         "lcccccc", r"Run & En & Hinglish & Hindi & Mixed & Held-out Hing. & Held-out Hindi", rows))
 
 (R / f"SUMMARY_{mode}.md").write_text("\n".join(md) + "\n")

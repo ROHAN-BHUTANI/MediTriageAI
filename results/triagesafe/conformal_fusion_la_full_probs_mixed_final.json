@@ -1,0 +1,88 @@
+{
+ "model": "fusion_la_full_probs_mixed",
+ "mode": "final",
+ "operating_points": [
+  {
+   "alpha": 0.01,
+   "lam_critical": 0.028,
+   "critical": {
+    "s1_recall_as_critical": 0.9992,
+    "s2_recall_as_critical": 0.9915,
+    "critical_miss": 0.0074,
+    "flag_rate": 0.9093,
+    "flag_ppv": 0.4267,
+    "accuracy": 0.2958
+   }
+  },
+  {
+   "alpha": 0.02,
+   "lam_critical": 0.0406,
+   "critical": {
+    "s1_recall_as_critical": 0.9978,
+    "s2_recall_as_critical": 0.9821,
+    "critical_miss": 0.0156,
+    "flag_rate": 0.8738,
+    "flag_ppv": 0.4404,
+    "accuracy": 0.3409
+   }
+  },
+  {
+   "alpha": 0.05,
+   "lam_critical": 0.0844,
+   "critical": {
+    "s1_recall_as_critical": 0.9945,
+    "s2_recall_as_critical": 0.9489,
+    "critical_miss": 0.0444,
+    "flag_rate": 0.7676,
+    "flag_ppv": 0.4867,
+    "accuracy": 0.4483
+   }
+  },
+  {
+   "alpha": 0.1,
+   "lam_critical": 0.1632,
+   "critical": {
+    "s1_recall_as_critical": 0.9839,
+    "s2_recall_as_critical": 0.8988,
+    "critical_miss": 0.0887,
+    "flag_rate": 0.6496,
+    "flag_ppv": 0.5483,
+    "accuracy": 0.545
+   }
+  }
+ ],
+ "coverage_check": [
+  {
+   "alpha": 0.01,
+   "mean_critical_miss": 0.0084,
+   "p95_critical_miss": 0.0111,
+   "max_critical_miss": 0.0113,
+   "frac_reps_above_alpha": 0.16,
+   "mean_flag_rate": 0.9052
+  },
+  {
+   "alpha": 0.02,
+   "mean_critical_miss": 0.0167,
+   "p95_critical_miss": 0.0197,
+   "max_critical_miss": 0.0208,
+   "frac_reps_above_alpha": 0.02,
+   "mean_flag_rate": 0.8714
+  },
+  {
+   "alpha": 0.05,
+   "mean_critical_miss": 0.0422,
+   "p95_critical_miss": 0.0491,
+   "max_critical_miss": 0.0508,
+   "frac_reps_above_alpha": 0.04,
+   "mean_flag_rate": 0.7669
+  },
+  {
+   "alpha": 0.1,
+   "mean_critical_miss": 0.0867,
+   "p95_critical_miss": 0.0961,
+   "max_critical_miss": 0.1039,
+   "frac_reps_above_alpha": 0.04,
+   "mean_flag_rate": 0.6495
+  }
+ ]
+}

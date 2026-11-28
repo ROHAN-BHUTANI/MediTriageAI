@@ -1,0 +1,41 @@
+{
+ "conditions": {
+  "english": {
+   "valB": {
+    "macro_f1": 0.468
+   },
+   "test": {
+    "macro_f1": 0.4663
+   }
+  },
+  "mixed": {
+   "valB": {
+    "macro_f1": 0.4605
+   },
+   "test": {
+    "macro_f1": 0.4485
+   }
+  },
+  "hinglish": {
+   "valB": {
+    "macro_f1": 0.4461
+   }
+  },
+  "hindi": {
+   "valB": {
+    "macro_f1": 0.4534
+   }
+  },
+  "heldout_hinglish": {
+   "valB": {
+    "macro_f1": 0.4491
+   }
+  },
+  "heldout_hindi": {
+   "valB": {
+    "macro_f1": 0.455
+   }
+  }
+ },
+ "source": "transcribed from GPU notebook report (CRC-verified)"
+}
