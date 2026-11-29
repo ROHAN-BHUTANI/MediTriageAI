@@ -28,3 +28,11 @@ No paper found that (a) targets the ESI label, (b) controls the critical (ESI 1-
 
 ## Not claimable
 New loss, new conformal method, clinical validity, "Hindi triage", accuracy beyond the label-noise ceiling.
+
+## Update 2026-11-29: YILA AI gap validation (screening-grade, abstracts/metadata only; DOIs verified via Crossref)
+Closer prior work than the first search found:
+- **Bora et al., Zendal, Appl. Sci. 16(14):7263, 2026 (doi:10.3390/app16147263)**: within-dataset federated simulation on 558,029 public ED encounters, ESI 1-2 escalation, leave-one-site-out transfer (held-out AUROC 0.846-0.876; low-prevalence site PPV 0.107, negative net benefit). No conformal guarantee; no independently collected hospitals.
+- **Lee et al., J. Healthc. Inform. Res. 10(3):689-709, 2026 (doi:10.1007/s41666-026-00241-z)** (journal version of arXiv:2504.16273): best LLM methods selected similar prior cases (retrieval precedent for in-context prompting).
+- Kansal et al., Sci. Data 12:1094, 2025: MC-MED dataset paper (118,385 adult visits, one academic centre).
+Remaining open (not proven absent): CRC on the ESI 1-2 miss rate across two independent hospitals with a local-label budget; explicit complaint-embedding features vs translation/direct embeddings. YILA's advice adopted: report escalation (flag) rate and compare with escalate-everyone baselines; state ESI 1-2 counts at the target site.
+Caveat: YILA's own claims (e.g. "verified") were not independently audited beyond DOI/metadata checks; full texts of Bora and Lee were not read.
