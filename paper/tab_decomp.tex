@@ -1,0 +1,15 @@
+\begin{tabular}{lccccc}
+\toprule
+Model (5-class GBM) & AUROC VAL-B & AUROC MC-MED & $\Delta$ AUROC & QWK VAL-B & QWK MC-MED \\
+\midrule
+Vitals + arrival only & 0.713 & 0.720 & 0.007 & 0.428 & 0.320 \\
+Complaint TF-IDF only & 0.840 & 0.687 & -0.153 & 0.559 & 0.338 \\
+Retrieval features only & 0.833 & 0.724 & -0.109 & 0.554 & 0.367 \\
+Vitals + retrieval & 0.863 & 0.785 & -0.078 & 0.649 & 0.431 \\
+Vitals + embedding PCA (no retrieval) & 0.868 & 0.782 & -0.086 & 0.652 & 0.443 \\
+Vitals + TF-IDF nearest neighbours & 0.862 & 0.757 & -0.106 & 0.646 & 0.401 \\
+Vitals + complaint target encoding & 0.857 & 0.767 & -0.090 & 0.637 & 0.416 \\
+A: vitals + TF-IDF (3 seeds) & 0.869 & 0.765 & -0.104 & 0.655 & 0.418 \\
+C: A + retrieval (3 seeds) & 0.872 & 0.782 & -0.090 & 0.662 & 0.446 \\
+\bottomrule
+\end{tabular}

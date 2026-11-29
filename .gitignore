@@ -149,3 +149,6 @@ pod_upload/
 
 # MC-MED (PhysioNet credentialed) - never commit
 data/mc_med/
+
+# retrieval embedding cache (derived from credentialed text)
+data/retrieval/

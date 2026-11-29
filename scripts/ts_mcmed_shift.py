@@ -92,6 +92,10 @@ def main():
                     callbacks=[lgb.early_stopping(50, verbose=False)])
     Pva, Pm = bst.predict(Fva, num_iteration=bst.best_iteration), bst.predict(Fm, num_iteration=bst.best_iteration)
     print(f"trained iters={bst.best_iteration} ({time.time()-t0:.0f}s)", flush=True)
+    # de-identified arrays for bootstrap CIs (patient ids replaced by integer codes; gitignored)
+    np.savez_compressed(D.ROOT / "data" / "mc_med" / "shift_probs.npz", Pm=Pm.astype(np.float32), ym=ym,
+                        gm=np.unique(gm, return_inverse=True)[1], Pb=Pva[ib].astype(np.float32), yb=yva[ib],
+                        gb=np.unique(dva_.subject_id.to_numpy()[ib], return_inverse=True)[1])
     res = {"n_mcmed": int(len(ym)), "n_patients_mcmed": int(len(np.unique(gm))), "features": V6 + ["transport", "gender", "cc_tfidf"],
            "mimic_class_dist": np.bincount(yva[ib], minlength=5).tolist(), "mcmed_class_dist": np.bincount(ym, minlength=5).tolist(),
            "best_iter": int(bst.best_iteration)}

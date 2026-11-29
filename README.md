@@ -1,41 +1,37 @@
-# TriageSafe — Safe, Multilingual Emergency Triage on MIMIC-IV-ED
+# TriageSafe: Retrieval-Augmented ESI Prediction with Conformal Under-Triage Control Across Hospitals
 
 > **Research prototype. Not a medical device. Not clinically validated.**
 
-Most triage models are scored on accuracy. The dangerous error is **under-triage** — telling a
-critical patient (ESI 1–2) they are less urgent. TriageSafe is a pipeline that makes that error
-*measurable, controllable and auditable*.
+Most triage models are scored on accuracy. The dangerous error is **under-triage**: telling a critical patient
+(ESI 1-2) they are less urgent. TriageSafe makes that error measurable and controllable, and asks the practical question
+a deployment faces: **what happens at a different hospital, and how much local data helps?**
 
 ## What is in the box
 
 | Part | What it does | Where |
 |---|---|---|
-| **Foundation dataset** | 418,084 real ED stays (MIMIC-IV-ED v2.2), patient-grouped split, zero leakage, triage-time features only | `scripts/build_mimic_iv_ed.py`, `docs/MIMIC_IV_ED_*.md` |
-| **Imbalance-aware model** | XLM-R + vitals MLP, logit-adjusted ordinal loss (S3 = 54 %, S5 = 0.26 %) | `triagesafe/model.py`, `scripts/ts_train.py` |
-| **Safety layer (core idea)** | Ordinal-quantile rule + *Conformal Risk Control*: bounds the share of critical patients **not** flagged by a chosen α, finite-sample, distribution-free. Mondrian variant per arrival mode | `triagesafe/crc.py`, `scripts/ts_conformal.py` |
-| **Multilingual stress test** | Same patients/labels rendered to Hinglish & Hindi, with **held-out vocabulary** | `triagesafe/multilingual.py` |
-| **Fair audits** | Critical-miss rate by race / gender / arrival mode (race never used as a feature) | `scripts/ts_conformal.py` |
-| **Paper** | LaTeX draft; every table is generated from result JSONs | `paper/` , `scripts/ts_make_tables.py` |
+| **Data** | MIMIC-IV-ED (418,084 stays, patient-grouped splits, triage-time features only) + MC-MED (Stanford, external site) | `scripts/build_mimic_iv_ed.py`, `scripts/ts_mcmed_shift.py` |
+| **Retrieval-augmented model** | Multilingual sentence embeddings of the chief complaint; the ESI distribution of the k most similar past cases is a feature; the index can be extended with a new hospital's labels **without retraining** | `scripts/ts_retrieval.py` |
+| **Safety layer** | Threshold on P(ESI 1-2) calibrated with Conformal Risk Control (finite-sample); compared with naive and baseline flaggers | `triagesafe/crc.py`, `scripts/ts_shift_final.py` |
+| **Statistics** | Patient-grouped bootstrap 95% CIs, paired model comparison | `scripts/ts_bootstrap.py`, `scripts/ts_bootstrap_ret.py` |
+| **Multilingual stress test** | Synthetic Hinglish/Hindi renderings (lexicon-based, partly circular, not native-reviewed) | `triagesafe/multilingual.py` |
+| **Paper** | IEEE draft; every number is generated from result JSONs | `paper/`, `scripts/ts_make_tables.py` |
+| **Review trail** | Gap analysis and simulated reviewer rounds | `docs/GAP_ANALYSIS.md`, `docs/REVIEW_ROUND*.md` |
 
-## Results so far (CPU, full data, validation-B — test set still sealed)
+## Headline results (sealed MIMIC test and MC-MED, bootstrap CIs in the paper)
 
-| Model | Macro-F1 | Balanced acc | Accuracy |
-|---|---|---|---|
-| Majority class | 0.140 | 0.200 | 0.539 |
-| Vitals only (LightGBM) | 0.366 | 0.365 | 0.611 |
-| Text only (TF-IDF + LR) | 0.400 | 0.368 | 0.668 |
-| **Text + vitals (LightGBM, √-weights)** | **0.555** | **0.569** | **0.684** |
+| | MIMIC test | MC-MED (zero-shot) |
+|---|---|---|
+| Retrieval model: macro-F1 / QWK / critical AUROC | 0.545 / 0.665 / 0.873 | 0.350 / 0.448 / 0.782 |
+| Gain from retrieval (critical AUROC, paired 95% CI) | +0.004 [0.003, 0.004] | +0.017 [0.015, 0.018] |
 
-Safety layer on the best model (guarantee on critical patients, α = target miss rate):
+- A MIMIC-calibrated 5% miss threshold gives **6.3%** at MC-MED (critical share falls from 39% to 24%).
+- With very few local labels the naive threshold misses far more than intended; the finite-sample correction fixes that at the cost of flagging almost everyone. They coincide for large calibration sets.
+- At a matched 5% miss rate a random flagger flags 95% of patients, a vitals-only GBM 89%, the retrieval model 78%: useful, not magic.
+- Label-free reweighting of the calibration set did not help (negative result). Index extension matches fine-tuning on the same local labels at 5,000 visits and beats it at 1,000.
+- Macro-F1 stays near 0.55 on MIMIC: nurse-assigned ESI labels are noisy, and heavy tuning did not move it.
 
-| α | observed critical miss | patients flagged critical | flag precision |
-|---|---|---|---|
-| 0.10 | 0.088 | 60.9 % | 58.3 % |
-| 0.05 | 0.044 | 72.5 % | 51.3 % |
-| 0.02 | 0.017 | 83.5 % | 45.8 % |
-
-The price of safety is visible: stricter α ⇒ more flagged patients. XLM-R results come from the GPU pod
-(`notebooks/pod_runner.ipynb`) and fill `paper/tab_pod.tex`. See [docs/EXPERIMENTS.md](docs/EXPERIMENTS.md).
+See the paper for tables, limitations and the full protocol.
 
 ## Quick start
 
@@ -47,12 +43,14 @@ python scripts/build_mimic_iv_ed.py
 python scripts/ts_baselines.py
 # 3. safety layer on any saved probabilities
 python scripts/ts_conformal.py --probs fusion_lgbm_sqrtw
-# 4. multilingual CPU study
-python scripts/ts_multilingual_local.py
+# 4. retrieval model (needs sentence-transformers; first run embeds ~150k strings on CPU)
+FINAL=1 SEEDS=3 python scripts/ts_retrieval.py
+# 4b. external site (needs your PhysioNet MC-MED visits.csv in data/mc_med/)
+python scripts/ts_mcmed_shift.py && python scripts/ts_bootstrap_ret.py && python scripts/ts_shift_final.py
 # 5. GPU pod: preflight first, then run notebooks/pod_runner.ipynb
 python scripts/ts_train.py --preflight
 # 6. tables for the paper
-python scripts/ts_make_tables.py
+python scripts/ts_make_tables.py --final   # use --final: default mode would overwrite sealed-test tables with validation ones
 pytest tests/test_triagesafe.py
 ```
 
