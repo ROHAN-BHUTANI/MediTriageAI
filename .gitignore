@@ -159,3 +159,6 @@ data/dashboard/
 # frontend build artefacts
 frontend/node_modules/
 frontend/dist/
+
+# NHAMCS documentation PDFs (public domain, local copies)
+data/nhamcs_docs/

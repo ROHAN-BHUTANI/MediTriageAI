@@ -31,7 +31,9 @@ a deployment faces: **what happens at a different hospital, and how much local d
 - Label-free reweighting of the calibration set did not help (negative result). Index extension matches fine-tuning on the same local labels at 5,000 visits and beats it at 1,000.
 - Macro-F1 stays near 0.55 on MIMIC: nurse-assigned ESI labels are noisy, and heavy tuning did not move it.
 
-See the paper for tables, limitations and the full protocol.
+- **Third setting, NHAMCS** (CDC national ED survey 2019-2021, 25,072 adult visits, 442 hospital-year groups; label = ESI-like "immediacy", complaint = coded reason-for-visit title): critical AUROC of the retrieval model 0.749, embedding gain over TF-IDF +0.015 [0.010, 0.020] (hospital-grouped bootstrap); a MIMIC-calibrated 5% threshold misses 7.5% (TF-IDF model, overshoot) or 2.5% (retrieval model, conservative): threshold transfer is unreliable in both directions.
+
+See the paper (main text plus `paper/supplement.tex`) for tables, limitations and the full protocol.
 
 ## Quick start
 
@@ -47,6 +49,8 @@ python scripts/ts_conformal.py --probs fusion_lgbm_sqrtw
 FINAL=1 SEEDS=3 python scripts/ts_retrieval.py
 # 4b. external site (needs your PhysioNet MC-MED visits.csv in data/mc_med/)
 python scripts/ts_mcmed_shift.py && python scripts/ts_bootstrap_ret.py && python scripts/ts_shift_final.py
+# 4c. third setting: NHAMCS (needs the CDC files in datasets/raw/nhamcs_ed and the CDC documentation PDFs in data/nhamcs_docs)
+python scripts/ts_nhamcs_rfv.py && python scripts/ts_nhamcs_shift.py
 # 5. GPU pod: preflight first, then run notebooks/pod_runner.ipynb
 python scripts/ts_train.py --preflight
 # 6. tables for the paper

@@ -1,0 +1,58 @@
+% TriageSafe - supplementary material (all numbers generated; see paper/numbers.tex and paper/tab_*.tex).
+\documentclass[10pt,conference]{IEEEtran}
+\usepackage{booktabs,amsmath,amssymb,graphicx,hyperref,array}
+\IfFileExists{numbers.tex}{\input{numbers.tex}}{}
+\begin{document}
+\title{TriageSafe: Supplementary Material}
+\author{\IEEEauthorblockN{Rohan Bhutani}\IEEEauthorblockA{Graphic Era (Deemed to be University), India}}
+\maketitle
+
+\section*{S1. In-domain accuracy}
+The tuned history-aware GBM (MIMIC only; not usable at the external settings because it uses prior-visit history and the pain score) is reported on the sealed MIMIC test split with patient-grouped bootstrap 95\% CIs. Against an earlier untuned GBM the paired differences are macro-F1 \numDMacroF{}, AUROC \numDAuroc{} and QWK \numDQwk{}: tuning changed accuracy very little, plausibly because of noisy labels, two-word complaints and triage-time features (label noise was not measured).
+\begin{table}[h]\centering\scriptsize\caption{History GBM (MIMIC only), sealed test split.}
+\input{tab_ci.tex}\end{table}
+
+\section*{S2. Retrieval gain: all metrics, MIMIC test and MC-MED}
+\begin{table}[h]\centering\scriptsize\caption{Models A and C (common features): MIMIC sealed test and MC-MED zero-shot, bootstrap 95\% CI and paired gain.}
+\resizebox{\columnwidth}{!}{\input{tab_ret_paired.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{Models A and C on MIMIC VAL-B, three seeds.}
+\input{tab_ret_indomain.tex}\end{table}
+
+\section*{S3. Shift diagnostics, decomposition and ablations}
+\begin{table}[h]\centering\scriptsize\caption{Shift diagnostics between MIMIC VAL-B and MC-MED.}
+\input{tab_diag.tex}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{Cross-site decomposition and ablations (MIMIC VAL-B and MC-MED zero-shot; critical AUROC and QWK).}
+\resizebox{\columnwidth}{!}{\input{tab_decomp.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{Sensitivity of the retrieval features to $k$ and $\tau$.}
+\input{tab_ktau.tex}\end{table}
+
+\section*{S4. Safety-layer rules and adaptation}
+\begin{table}[h]\centering\scriptsize\caption{Decision rules for model C (calibrated on MIMIC VAL-B; bootstrap CIs).}
+\resizebox{\columnwidth}{!}{\input{tab_safety.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{NHAMCS: local calibration on $n$ visits, model C, $\alpha=0.05$ (300 hospital-grouped repetitions; ``$>\alpha$'': share of draws above target).}
+\resizebox{\columnwidth}{!}{\input{tab_nhamcs_naive.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{MC-MED test patients: local labels added to the retrieval index (separate patients calibrate $\lambda$; $\alpha=0.05$; mean of 10 repetitions).}
+\resizebox{\columnwidth}{!}{\input{tab_ret_adapt.tex}}\end{table}
+
+\section*{S5. Synthetic language stress test}
+The same hand-written 100-entry lexicon builds the index augmentation and the test (30\% of entries held out), so this is circular and is not evidence of real code-mixed robustness; the lexicon awaits native-speaker review.
+\begin{table}[h]\centering\scriptsize\caption{Macro-F1 on MIMIC VAL-B under synthetic language shift (EN idx: English-only index; aug idx: index extended with renderings).}
+\resizebox{\columnwidth}{!}{\input{tab_ret_lang.tex}}\end{table}
+
+\section*{S6. Earlier baselines and the XLM-R network (single-run point estimates)}
+\begin{table}[h]\centering\scriptsize\caption{Baselines on the MIMIC sealed test split.}
+\resizebox{\columnwidth}{!}{\input{tab_baselines.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{CRC operating points on the MIMIC sealed test split (XLM-R, English; calibrated on VAL-B).}
+\resizebox{\columnwidth}{!}{\input{tab_crc_fusion_la_full_probs_english.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{Empirical validity inside MIMIC: repeated patient-grouped splits.}
+\input{tab_cov_fusion_la_full_probs_english.tex}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{XLM-R runs, macro-F1 on the sealed test split (n/a: ablation runs were not scored on that language condition).}
+\resizebox{\columnwidth}{!}{\input{tab_pod.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{XLM-R runs, macro-F1 on MIMIC VAL-B for every language condition.}
+\resizebox{\columnwidth}{!}{\input{tab_pod_valB.tex}}\end{table}
+
+\section*{S7. Research demonstration}
+A browser demo (FastAPI backend, React front end) runs locally. It shows a 3-D map of the 1,316 complaints seen at least 20 times, colored by the share of critical cases; for a typed complaint (English, Hindi or Hinglish) and vitals it reports the critical probability against the calibrated threshold, the probability per ESI level, the most similar frequent past complaints with how those cases turned out, and a simple vitals check. Opt-in voice dictation and read-out use browser speech tools. It shows only aggregates of complaints with at least 20 cases, never patient records, is calibrated on MIMIC data only, and has not been evaluated for usability or clinical use.
+\begin{figure*}[t]\centering\includegraphics[width=0.92\textwidth]{fig_dashboard.png}
+\caption{Research demo for a synthetic input (chest pain with raised heart rate and low SpO$_2$, ambulance arrival). Not a medical device.}\end{figure*}
+\end{document}

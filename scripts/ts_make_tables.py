@@ -232,6 +232,53 @@ if dc:
         macros += [rf"\newcommand{{\numDec{nm}Mimic}}{{{vv[key]['valB']['auroc']:.3f}}}", rf"\newcommand{{\numDec{nm}Mcmed}}{{{vv[key]['mcmed']['auroc']:.3f}}}"]
     o = dc["overlap"]["exact_complaint_seen_in_train"]
     macros += [rf"\newcommand{{\numSeenMimic}}{{{o['mimic_valB']:.2f}}}", rf"\newcommand{{\numSeenMcmed}}{{{o['mcmed']:.2f}}}"]
+nh = jl(R / "nhamcs_shift.json")
+if nh and dc and sf and b2:
+    NM = {"V": "V_vitals_only", "T": "T_tfidf_only", "A": "A_vitals+tfidf", "C": "C_vitals+tfidf+retrieval"}
+    rows = [r"Critical share (ESI 1--2) & " + " & ".join(f(x) for x in (d["crit_prevalence"]["mimic_valB"], d["crit_prevalence"]["mcmed"], nh["crit_share"])) + ROW_END]
+    for key, label in (("V", "Vitals + arrival only"), ("T", "Complaint TF-IDF only"), ("A", "A: vitals + TF-IDF"), ("C", "C: A + retrieval")):
+        v = dc["variants"][NM[key]]
+        rows.append(" & ".join([label, f(v["valB"]["auroc"]), f(v["mcmed"]["auroc"]), f(nh["models"][NM[key]]["nhamcs"]["auroc"])]) + ROW_END)
+    (P / "tab_three.tex").write_text(tabular("lccc", r"Critical AUROC (5-class GBM) & MIMIC VAL-B & MC-MED & NHAMCS", rows))
+    pm, pc = b2["mimic_test_C_vs_A"], b2["mcmed_C_vs_A"]
+    gm_, gc_ = pm["paired_vs_v1"]["critical_auroc"], pc["paired_vs_v1"]["critical_auroc"]
+    pn = nh["paired_auroc_C_minus_A"]
+    cc = nh["models"][NM["C"]]
+    rows = [" & ".join(["MIMIC-IV-ED test (sealed)", ci(pm, "critical_auroc"), f"{gm_['diff_point']:+.3f} [{gm_['lo']:+.3f}, {gm_['hi']:+.3f}]"]) + ROW_END,
+            " & ".join(["MC-MED (zero-shot)", ci(pc, "critical_auroc"), f"{gc_['diff_point']:+.3f} [{gc_['lo']:+.3f}, {gc_['hi']:+.3f}]"]) + ROW_END,
+            " & ".join(["NHAMCS (zero-shot)", f"{cc['nhamcs']['auroc']:.3f} [{cc['nhamcs_auroc_ci'][0]:.3f}, {cc['nhamcs_auroc_ci'][1]:.3f}]",
+                        f"{pn['point']:+.3f} [{pn['lo']:+.3f}, {pn['hi']:+.3f}]"]) + ROW_END]
+    (P / "tab_gain3.tex").write_text(tabular("lcc", r"Setting & Model C critical AUROC [95\% CI] & Paired gain over A [95\% CI]", rows))
+    rows = []
+    for k, nm in (("A", "A (TF-IDF)"), ("C", "C (+ retrieval)")):
+        for a in ("0.05", "0.1"):
+            z, w_ = sf["zero_shot"][f"{k}@{a}"], nh["zero_shot"][f"{NM[k]}@{a}"]
+            rows.append(" & ".join([nm, f"{float(a):.2f}", ci(z, "miss"), f(z["flag"]["point"]), ci(w_, "miss"), f(w_["flag"]["point"])]) + ROW_END)
+    (P / "tab_shift3.tex").write_text(tabular("llcccc", r"Model & $\alpha$ & MC-MED miss [CI] & MC-MED flag & NHAMCS miss [CI] & NHAMCS flag", rows))
+    mn = {"random": "Random flagger", "gbm_vitals_only": "Vitals-only GBM", "A_tfidf": "A (TF-IDF)", "C_retrieval": "C (+ retrieval)"}
+    mnn = {"random": "random", "gbm_vitals_only": "V_vitals_only", "A_tfidf": "A_vitals+tfidf", "C_retrieval": "C_vitals+tfidf+retrieval"}
+    rows = []
+    for k, label in mn.items():
+        a_, b_ = sf["matched"][k], nh["matched"][mnn[k]]
+        rows.append(" & ".join([label, f(a_["auroc_mcmed"]), f(a_["0.05"]["flag"]), f(a_["0.05"]["ppv"]), f(b_["auroc"]), f(b_["0.05"]["flag"]), f(b_["0.05"]["ppv"])]) + ROW_END)
+    (P / "tab_matched3.tex").write_text(tabular("lcccccc", r"Scorer ($\alpha=0.05$) & MC-MED AUROC & Flag & PPV & NHAMCS AUROC & Flag & PPV", rows))
+    rows = [" & ".join([str(x["n_cal"]), f(x["naive"]["mean_miss"]), f(x["naive"]["frac_above"]), f(x["naive"]["mean_flag"]), f(x["crc"]["mean_miss"]),
+                        f(x["crc"]["frac_above"]), f(x["crc"]["mean_flag"])]) + ROW_END for x in nh["naive_vs_crc"]]
+    (P / "tab_nhamcs_naive.tex").write_text(tabular("ccccccc", r"$n$ & Naive miss & Naive $>\alpha$ & Naive flag & CRC miss & CRC $>\alpha$ & CRC flag", rows))
+    zA, zC = nh["zero_shot"][f"{NM['A']}@0.05"], nh["zero_shot"][f"{NM['C']}@0.05"]
+    macros += [rf"\newcommand{{\numNhN}}{{{nh['n_visits']:,}}}".replace(",", "{,}"), rf"\newcommand{{\numNhClusters}}{{{nh['n_clusters']}}}",
+               rf"\newcommand{{\numNhCrit}}{{{nh['crit_share']:.2f}}}", rf"\newcommand{{\numNhSeen}}{{{nh['diag']['exact_complaint_seen_in_train']:.2f}}}",
+               rf"\newcommand{{\numNhGain}}{{{pn['point']:+.3f} [{pn['lo']:+.3f}, {pn['hi']:+.3f}]}}",
+               rf"\newcommand{{\numNhMissA}}{{{zA['miss']['point']:.3f}}}", rf"\newcommand{{\numNhMissC}}{{{zC['miss']['point']:.3f}}}",
+               rf"\newcommand{{\numNhFlagC}}{{{zC['flag']['point']:.2f}}}"]
+    for key in ("V", "T", "A", "C"):
+        macros.append(rf"\newcommand{{\numNhAuroc{key}}}{{{nh['models'][NM[key]]['nhamcs']['auroc']:.3f}}}")
+    macros.append(rf"\newcommand{{\numNhMimicAurocV}}{{{nh['models'][NM['V']]['valB']['auroc']:.3f}}}")
+    macros.append(rf"\newcommand{{\numNhMimicAurocT}}{{{nh['models'][NM['T']]['valB']['auroc']:.3f}}}")
+    x50 = nh["naive_vs_crc"][0]
+    macros += [rf"\newcommand{{\numNhNaiveFifty}}{{{x50['naive']['mean_miss']:.3f}}}", rf"\newcommand{{\numNhNaiveFiftyAbove}}{{{x50['naive']['frac_above']:.2f}}}"]
+    mt = nh["matched"]
+    macros += [rf"\newcommand{{\numNhRandFlag}}{{{mt['random']['0.05']['flag']:.2f}}}", rf"\newcommand{{\numNhCFlag}}{{{mt[NM['C']]['0.05']['flag']:.2f}}}"]
 if macros:
     (P / "numbers.tex").write_text("\n".join(macros) + "\n")
 
