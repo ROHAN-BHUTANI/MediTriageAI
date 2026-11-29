@@ -52,9 +52,11 @@ python scripts/ts_train.py --preflight
 # 6. tables for the paper
 python scripts/ts_make_tables.py --final   # use --final: default mode would overwrite sealed-test tables with validation ones
 pytest tests/test_triagesafe.py
-# 7. research demo dashboard (3-D embedding map + patient check); artifacts stay local in data/dashboard
-python dashboard/build_artifacts.py                      # trains the demo model once (~4 min), builds the map
-python -m streamlit run dashboard/app.py --server.address localhost
+# 7. research demo app (React + three.js front end, FastAPI back end); artifacts stay local in data/dashboard
+python dashboard/build_artifacts.py                      # trains the demo model once (~4 min), builds the 3-D map
+cd frontend && npm install && npm run build && cd ..     # builds the React app (needs Node)
+python -m uvicorn dashboard.api:app --host 127.0.0.1 --port 8000   # open http://127.0.0.1:8000
+# (a basic Streamlit fallback is still available: python -m streamlit run dashboard/app.py --server.address localhost)
 ```
 
 ## Rules this repo follows

@@ -155,3 +155,7 @@ data/retrieval/
 
 # dashboard artifacts (model + index derived from credentialed text)
 data/dashboard/
+
+# frontend build artefacts
+frontend/node_modules/
+frontend/dist/

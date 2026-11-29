@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --color-ink: #070a12;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  background-color: #070a12;
+  color: #e6e9f2;
+  background-image:
+    radial-gradient(1100px 520px at 8% -8%, rgba(99, 102, 241, 0.28), transparent 70%),
+    radial-gradient(900px 480px at 100% 0%, rgba(34, 211, 238, 0.16), transparent 70%),
+    radial-gradient(700px 400px at 50% 110%, rgba(236, 72, 153, 0.10), transparent 70%);
+  background-attachment: fixed;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 1.1rem;
+  box-shadow: 0 10px 40px -12px rgba(0, 0, 0, 0.6);
+}
+.field {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 0.7rem;
+  padding: 0.55rem 0.75rem;
+  color: #f1f5f9;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.field:focus { border-color: rgba(129, 140, 248, 0.9); box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25); }
+.field::placeholder { color: rgba(226, 232, 240, 0.35); }
+.label { font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(203, 213, 225, 0.6); margin-bottom: 0.3rem; display: block; }
+.chip { font-size: 0.72rem; padding: 0.25rem 0.6rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.05); color: #cbd5e1; cursor: pointer; transition: all 0.15s; }
+.chip:hover { background: rgba(129, 140, 248, 0.2); border-color: rgba(129, 140, 248, 0.6); color: #fff; }
+.seg button { flex: 1; padding: 0.4rem 0.5rem; font-size: 0.8rem; color: #cbd5e1; border-radius: 0.55rem; transition: all 0.15s; }
+.seg button.on { background: linear-gradient(135deg, #6366f1, #8b5cf6); color: white; box-shadow: 0 4px 14px -4px rgba(99, 102, 241, 0.8); }
+@keyframes pulseRing { 0% { transform: scale(0.9); opacity: 0.9; } 100% { transform: scale(1.9); opacity: 0; } }

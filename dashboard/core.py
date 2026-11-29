@@ -63,3 +63,39 @@ def predict(art: dict, embedder, text: str, vitals: dict, transport: str, gender
     F = sparse.hstack([sparse.csr_matrix(X.to_numpy(dtype=np.float32)), T, sparse.csr_matrix(rfeat[None, :])], format="csr")
     p = art["booster"].predict(F)[0]
     return {"probs": p, "p_critical": float(p[0] + p[1]), "q": q, "nb_idx": nb_idx, "nb_sim": nb_sim, "rfeat": rfeat}
+
+
+MIN_SHOW = 20  # complaints seen fewer times than this are never shown (privacy)
+RANGES = {"temperature": (96.8, 100.4, "°F"), "heartrate": (50, 100, "bpm"), "resprate": (10, 22, "/min"), "o2sat": (92, 100, "%"),
+          "sbp": (90, 180, "mmHg"), "dbp": (50, 110, "mmHg")}
+
+
+def neighbours(art: dict, q: np.ndarray, limit: int = 8):
+    """Most similar FREQUENT complaints (>= MIN_SHOW cases) with how those cases turned out; also their positions on the map."""
+    mp = art["map"]
+    _, ni, ns = knn_features(q, art["E"][mp["idx"]], art["C"][mp["idx"]], k=limit)
+    rows = []
+    for j, sim in zip(ni, ns):
+        i = int(mp["idx"][j])
+        n = float(art["C"][i].sum())
+        rows.append({"complaint": str(art["strings"][i]), "similarity": round(float(sim), 3), "cases": int(n),
+                     "critical_share": round(float(art["C"][i][:2].sum() / n), 3),
+                     "mean_esi": round(float((art["C"][i] * np.arange(1, 6)).sum() / n), 2), "map_index": int(j)})
+    return rows
+
+
+def map_position(art: dict, q: np.ndarray, k: int = 15):
+    """t-SNE has no projection for new points: place the query at the similarity-weighted centre of its closest map neighbours."""
+    mp = art["map"]
+    _, ni, ns = knn_features(q, art["E"][mp["idx"]], art["C"][mp["idx"]], k=k)
+    w = np.exp((ns - ns[0]) / TAU)
+    return ((w[:, None] * mp["xyz"][ni]).sum(0) / w.sum()).tolist()
+
+
+def vital_flags(vitals: dict):
+    out = []
+    for k, (lo, hi, u) in RANGES.items():
+        v = vitals.get(k)
+        out.append({"vital": k, "value": v, "unit": u, "low": lo, "high": hi,
+                    "status": "missing" if v is None else ("out" if (v < lo or v > hi) else "ok")})
+    return out
