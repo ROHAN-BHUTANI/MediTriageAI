@@ -212,7 +212,7 @@ dc = jl(R / "decomp.json")
 if dc:
     nm_ = {"V_vitals_only": "Vitals + arrival only", "T_tfidf_only": "Complaint TF-IDF only", "R_only_retrieval": "Retrieval features only",
            "R_vitals+retrieval": "Vitals + retrieval", "E_vitals+embedding_pca": "Vitals + embedding PCA (no retrieval)",
-           "K_vitals+tfidf_knn": "Vitals + TF-IDF nearest neighbours", "Y_vitals+target_encoding": "Vitals + complaint target encoding",
+           "K_vitals+tfidf_knn": "Vitals + TF-IDF nearest neighbors", "Y_vitals+target_encoding": "Vitals + complaint target encoding",
            "A_vitals+tfidf": "A: vitals + TF-IDF (3 seeds)", "C_vitals+tfidf+retrieval": "C: A + retrieval (3 seeds)"}
     rows = []
     for k, label in nm_.items():
