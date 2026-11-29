@@ -152,3 +152,6 @@ data/mc_med/
 
 # retrieval embedding cache (derived from credentialed text)
 data/retrieval/
+
+# dashboard artifacts (model + index derived from credentialed text)
+data/dashboard/

@@ -52,6 +52,9 @@ python scripts/ts_train.py --preflight
 # 6. tables for the paper
 python scripts/ts_make_tables.py --final   # use --final: default mode would overwrite sealed-test tables with validation ones
 pytest tests/test_triagesafe.py
+# 7. research demo dashboard (3-D embedding map + patient check); artifacts stay local in data/dashboard
+python dashboard/build_artifacts.py                      # trains the demo model once (~4 min), builds the map
+python -m streamlit run dashboard/app.py --server.address localhost
 ```
 
 ## Rules this repo follows
