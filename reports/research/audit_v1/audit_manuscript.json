@@ -1,0 +1,583 @@
+{
+ "checks": [
+  {
+   "claim": "MC-MED visits",
+   "paper": 105834.0,
+   "recomputed": 105834.0,
+   "tol": 0,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MC-MED patients",
+   "paper": 60837.0,
+   "recomputed": 60837.0,
+   "tol": 0,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MC-MED critical AUROC (model C)",
+   "paper": 0.782,
+   "recomputed": 0.7819638330773685,
+   "tol": 0.004,
+   "status": "PASS",
+   "note": "paper value is a 3-seed average; saved probs are one run"
+  },
+  {
+   "claim": "MC-MED retrieval gain C-A",
+   "paper": 0.017,
+   "recomputed": 0.016780955742938475,
+   "tol": 0.004,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MC-MED gain CI low",
+   "paper": 0.015,
+   "recomputed": 0.015540975762428766,
+   "tol": 0.004,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MC-MED gain CI high",
+   "paper": 0.018,
+   "recomputed": 0.01806228216026831,
+   "tol": 0.004,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MIMIC VAL-B critical share",
+   "paper": 0.39,
+   "recomputed": 0.38929178100091466,
+   "tol": 0.006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MC-MED critical share (visits)",
+   "paper": 0.24,
+   "recomputed": 0.2402063609048132,
+   "tol": 0.006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MC-MED zero-shot miss @5%",
+   "paper": 0.063,
+   "recomputed": 0.06297694909920541,
+   "tol": 0.0015,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MC-MED zero-shot flag @5%",
+   "paper": 0.73,
+   "recomputed": 0.7347355292250127,
+   "tol": 0.006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS visits",
+   "paper": 25072.0,
+   "recomputed": 25072.0,
+   "tol": 0,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS clusters",
+   "paper": 442.0,
+   "recomputed": 442.0,
+   "tol": 0,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS critical share",
+   "paper": 0.19,
+   "recomputed": 0.189414486279515,
+   "tol": 0.006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS critical AUROC model V",
+   "paper": 0.652,
+   "recomputed": 0.6524932614129357,
+   "tol": 0.0006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS critical AUROC model T",
+   "paper": 0.693,
+   "recomputed": 0.693320312207377,
+   "tol": 0.0006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS critical AUROC model A",
+   "paper": 0.735,
+   "recomputed": 0.7346286044292861,
+   "tol": 0.0006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS critical AUROC model C",
+   "paper": 0.749,
+   "recomputed": 0.7493943697887249,
+   "tol": 0.0006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS gain C-A (point)",
+   "paper": 0.015,
+   "recomputed": 0.014765765359438743,
+   "tol": 0.0006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS gain CI low",
+   "paper": 0.01,
+   "recomputed": 0.010081462757935986,
+   "tol": 0.004,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS gain CI high",
+   "paper": 0.02,
+   "recomputed": 0.0194273941219334,
+   "tol": 0.004,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS zero-shot miss model A",
+   "paper": 0.075,
+   "recomputed": 0.07517372078332281,
+   "tol": 0.0015,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS zero-shot miss model C",
+   "paper": 0.025,
+   "recomputed": 0.024847336281322383,
+   "tol": 0.0015,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "NHAMCS zero-shot flag model C",
+   "paper": 0.88,
+   "recomputed": 0.881261965539247,
+   "tol": 0.006,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MIMIC stays",
+   "paper": 418084,
+   "recomputed": 418084.0,
+   "tol": 0,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MIMIC patients",
+   "paper": 201245,
+   "recomputed": 201245.0,
+   "tol": 0,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MIMIC patient overlap across splits",
+   "paper": 0,
+   "recomputed": 0.0,
+   "tol": 0,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "MIMIC train share",
+   "paper": 0.7,
+   "recomputed": 0.6999837353259154,
+   "tol": 0.01,
+   "status": "PASS",
+   "note": "stated 70/15/15 by patient"
+  },
+  {
+   "claim": "MIMIC test critical AUROC (model C)",
+   "paper": 0.873,
+   "recomputed": 0.8729287966179498,
+   "tol": 0.004,
+   "status": "PASS",
+   "note": "3-seed average in paper; saved probs one run"
+  },
+  {
+   "claim": "MIMIC test gain C-A",
+   "paper": 0.004,
+   "recomputed": 0.0036135677086059914,
+   "tol": 0.003,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcNmin",
+   "paper": 45.0,
+   "recomputed": 45.0,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcNminB",
+   "paper": 59.0,
+   "recomputed": 59.0,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcSrcMcMiss",
+   "paper": 0.062,
+   "recomputed": 0.06181027393171351,
+   "tol": 0.00051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcMargMcSmall",
+   "paper": 0.68,
+   "recomputed": 0.683,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcMargMcBig",
+   "paper": 0.57,
+   "recomputed": 0.5705,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcPacMcSmall",
+   "paper": 0.96,
+   "recomputed": 0.9565,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcPacMcBig",
+   "paper": 0.92,
+   "recomputed": 0.9155,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcNaiveMcBig",
+   "paper": 0.5,
+   "recomputed": 0.496,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcPacNcSmall",
+   "paper": 0.91,
+   "recomputed": 0.9055,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcPacNcBig",
+   "paper": 0.84,
+   "recomputed": 0.8355,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcPacNvBig",
+   "paper": 0.92,
+   "recomputed": 0.9155,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcFlagPacMc",
+   "paper": 0.89,
+   "recomputed": 0.8877163470274376,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcFlagMargMc",
+   "paper": 0.79,
+   "recomputed": 0.7916717462048003,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcFlagPacMcBig",
+   "paper": 0.8,
+   "recomputed": 0.7988748564375954,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcFlagMargMcBig",
+   "paper": 0.76,
+   "recomputed": 0.7639562113238596,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcDeferMc",
+   "paper": 0.27,
+   "recomputed": 0.27349999999999997,
+   "tol": 0.0051,
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "claim": "macro AlcVisMc (prevalence 0.24 pool share)",
+   "paper": 219.0,
+   "recomputed": 219.0,
+   "tol": 3,
+   "status": "PASS",
+   "note": "macro uses prevalence 0.24 (rounded); exact pool share used here, +-3 visits allowed"
+  },
+  {
+   "claim": "macro AlcVisNh (0.19)",
+   "paper": 278.0,
+   "recomputed": 279.0,
+   "tol": 3,
+   "status": "PASS",
+   "note": ""
+  }
+ ],
+ "references": [
+  {
+   "key": "crc",
+   "arxiv": "2208.02814",
+   "arxiv_title": "conformal risk control",
+   "title_word_hits": 2,
+   "ok": false
+  },
+  {
+   "key": "vovk",
+   "doi": "10.1007/s10994-013-5355-6",
+   "crossref_title": "Conditional validity of inductive conformal predictors",
+   "year": 2013,
+   "title_word_hits": 5,
+   "ok": true
+  },
+  {
+   "key": "ltt",
+   "doi": "10.1214/24-AOAS1998",
+   "crossref_title": "Learn then test: Calibrating predictive algorithms to achieve risk con",
+   "year": 2025,
+   "title_word_hits": 6,
+   "ok": true
+  },
+  {
+   "key": "wilks",
+   "doi": "10.1214/aoms/1177731788",
+   "crossref_title": "Determination of Sample Sizes for Setting Tolerance Limits",
+   "year": 1941,
+   "title_word_hits": 6,
+   "ok": true
+  },
+  {
+   "key": "clopper",
+   "doi": "10.1093/biomet/26.4.404",
+   "crossref_title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF TH",
+   "year": 1934,
+   "title_word_hits": 5,
+   "ok": true
+  },
+  {
+   "key": "crs",
+   "arxiv": "2608.03862",
+   "arxiv_title": "crs-triage: confidence- and reliability-aware selective triage under i",
+   "title_word_hits": 10,
+   "ok": true
+  },
+  {
+   "key": "becerra",
+   "doi": "10.32997/rcb-2025-5945",
+   "crossref_title": "Predictive Modeling in Triage Using Ordinal Logistic Regression: A Stu",
+   "year": 2025,
+   "title_word_hits": 11,
+   "ok": true
+  },
+  {
+   "key": "zhao",
+   "doi": "10.1109/iciea69691.2026.11760503",
+   "crossref_title": "A Multi-View Tabular and Chief Complaint Text Fusion Modeling Method f",
+   "year": 2026,
+   "title_word_hits": 11,
+   "ok": true
+  },
+  {
+   "key": "latefusion",
+   "arxiv": "2604.09905",
+   "arxiv_title": "improving pediatric emergency department triage with modality dropout ",
+   "title_word_hits": 10,
+   "ok": true
+  },
+  {
+   "key": "ismuk",
+   "doi": "10.3389/fmedt.2026.1902843",
+   "crossref_title": "Early radiology reports and ECG machine measurements do not measurably",
+   "year": 2026,
+   "title_word_hits": 16,
+   "ok": true
+  },
+  {
+   "key": "zendal",
+   "doi": "10.3390/app16147263",
+   "crossref_title": "Zendal:A Federated Framework for Critical Emergency Triage Escalation",
+   "year": 2026,
+   "title_word_hits": 7,
+   "ok": true
+  },
+  {
+   "key": "sepsis",
+   "doi": "10.1038/s41598-026-40637-w",
+   "crossref_title": "Conformal selective prediction with cost aware deferral for safe clini",
+   "year": 2026,
+   "title_word_hits": 10,
+   "ok": true
+  },
+  {
+   "key": "abdulai",
+   "doi": "10.1016/j.ijmedinf.2025.105957",
+   "crossref_title": "\u201cI don\u2019t know\u201d: An uncertainty-aware machine learning model for predic",
+   "year": 2025,
+   "title_word_hits": 11,
+   "ok": true
+  },
+  {
+   "key": "prevshift",
+   "arxiv": "2605.20956",
+   "arxiv_title": "a deployment audit of release-side risk in conformal triage under prev",
+   "title_word_hits": 8,
+   "ok": true
+  },
+  {
+   "key": "shahid",
+   "arxiv": "2606.20115",
+   "arxiv_title": "when average calibration fails: site-conditional federated conformal r",
+   "title_word_hits": 7,
+   "ok": true
+  },
+  {
+   "key": "you",
+   "arxiv": "2609.30781",
+   "arxiv_title": "missingness-aware conformal prediction under cross-hospital distributi",
+   "title_word_hits": 9,
+   "ok": true
+  },
+  {
+   "key": "conftriage",
+   "ok": null,
+   "note": "no doi/arXiv id in entry (books/web/other): not machine-checked"
+  },
+  {
+   "key": "pitfalls",
+   "arxiv": "2506.18162",
+   "arxiv_title": "pitfalls of conformal predictions for medical image classification",
+   "title_word_hits": 6,
+   "ok": true
+  },
+  {
+   "key": "tibshirani",
+   "arxiv": "1904.06019",
+   "arxiv_title": "conformal prediction under covariate shift",
+   "title_word_hits": 5,
+   "ok": true
+  },
+  {
+   "key": "llmbias",
+   "doi": "10.1007/s41666-026-00241-z",
+   "crossref_title": "From Promising Capabilities to Pervasive Bias: Assessing Large Languag",
+   "year": 2026,
+   "title_word_hits": 10,
+   "ok": true
+  },
+  {
+   "key": "wong",
+   "doi": "10.2196/82026",
+   "crossref_title": "Multi-Evidence Clinical Reasoning With Retrieval-Augmented Generation ",
+   "year": 2026,
+   "title_word_hits": 12,
+   "ok": true
+  },
+  {
+   "key": "reimers2020",
+   "arxiv": "2004.09813",
+   "arxiv_title": "making monolingual sentence embeddings multilingual using knowledge di",
+   "title_word_hits": 8,
+   "ok": true
+  },
+  {
+   "key": "lightgbm",
+   "ok": null,
+   "note": "no doi/arXiv id in entry (books/web/other): not machine-checked"
+  },
+  {
+   "key": "scriptgap",
+   "arxiv": "2512.10780",
+   "arxiv_title": "script gap: evaluating llm triage on indian languages in native vs rom",
+   "title_word_hits": 10,
+   "ok": true
+  },
+  {
+   "key": "mimicED",
+   "ok": null,
+   "note": "lookup failed: <HTTPError 404: 'Not Found'>"
+  },
+  {
+   "key": "mcmed",
+   "ok": null,
+   "note": "lookup failed: <HTTPError 404: 'Not Found'>"
+  },
+  {
+   "key": "xlmr",
+   "arxiv": "1911.02116",
+   "arxiv_title": "unsupervised cross-lingual representation learning at scale",
+   "title_word_hits": 6,
+   "ok": true
+  },
+  {
+   "key": "menon",
+   "arxiv": "2007.07314",
+   "arxiv_title": "long-tail learning via logit adjustment",
+   "title_word_hits": 3,
+   "ok": true
+  }
+ ],
+ "citation_order_matches_bibliography": true
+}

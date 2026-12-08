@@ -2,6 +2,7 @@
 \documentclass[10pt,conference]{IEEEtran}
 \usepackage{booktabs,amsmath,amssymb,graphicx,hyperref,array}
 \IfFileExists{numbers.tex}{\input{numbers.tex}}{}
+\IfFileExists{numbers_alc.tex}{\input{numbers_alc.tex}}{}
 \begin{document}
 \title{TriageSafe: Supplementary Material}
 \author{\IEEEauthorblockN{Rohan Bhutani}\IEEEauthorblockA{Graphic Era (Deemed to be University), India}}
@@ -31,6 +32,8 @@ The tuned history-aware GBM (MIMIC only; not usable at the external settings bec
 \resizebox{\columnwidth}{!}{\input{tab_safety.tex}}\end{table}
 \begin{table}[h]\centering\scriptsize\caption{NHAMCS: local calibration on $n$ visits, model C, $\alpha=0.05$ (300 hospital-grouped repetitions; ``$>\alpha$'': share of draws above target).}
 \resizebox{\columnwidth}{!}{\input{tab_nhamcs_naive.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{MC-MED: local calibration on $n$ visits, model C, $\alpha=0.05$, 500 patient-grouped repetitions (``$>\alpha$'': share of draws above target); naive versus marginal CRC (earlier analysis).}
+\resizebox{\columnwidth}{!}{\input{tab_naive_crc.tex}}\end{table}
 \begin{table}[h]\centering\scriptsize\caption{MC-MED test patients: local labels added to the retrieval index (separate patients calibrate $\lambda$; $\alpha=0.05$; mean of 10 repetitions).}
 \resizebox{\columnwidth}{!}{\input{tab_ret_adapt.tex}}\end{table}
 
@@ -55,4 +58,12 @@ The same hand-written 100-entry lexicon builds the index augmentation and the te
 A browser demo (FastAPI backend, React front end) runs locally. It shows a 3-D map of the 1,316 complaints seen at least 20 times, colored by the share of critical cases; for a typed complaint (English, Hindi or Hinglish) and vitals it reports the critical probability against the calibrated threshold, the probability per ESI level, the most similar frequent past complaints with how those cases turned out, and a simple vitals check. Opt-in voice dictation and read-out use browser speech tools. It shows only aggregates of complaints with at least 20 cases, never patient records, is calibrated on MIMIC data only, and has not been evaluated for usability or clinical use.
 \begin{figure*}[t]\centering\includegraphics[width=0.92\textwidth]{fig_dashboard.png}
 \caption{Research demo for a synthetic input (chest pain with raised heart rate and low SpO$_2$, ambulance arrival). Not a medical device.}\end{figure*}
+\section*{S8. ALC-FS: planning table and further calibration-size results}
+Derivation, assumptions and simulation tests are in \texttt{reports/research/ALC\_FS\_MATHEMATICAL\_FRAMEWORK.md} and \texttt{tests/test\_alc\_fs.py}. $n_{\min}$ is the smallest number of critical calibration visits for which a threshold with zero observed misses is guaranteed to have miss rate at most $\alpha$ with probability $1-\delta$; the visit columns give the smallest random sample that contains $n_{\min}$ critical visits with probability 0.9 at the stated critical prevalence (MC-MED 0.24, NHAMCS 0.19, MIMIC 0.39).
+\begin{table}[h]\centering\scriptsize\caption{Planning table (closed form).}
+\input{tab_alc_plan.tex}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{As the main calibration-size table, for model C at $\alpha=0.10$ and model A at $\alpha=0.05$; NHAMCS with independent visit draws (2000 draws per row).}
+\resizebox{\columnwidth}{!}{\input{tab_alc_supp.tex}}\end{table}
+\begin{table}[h]\centering\scriptsize\caption{ALC-FS with $\delta=0.05$ (target share $\ge0.95$), model C, $\alpha=0.05$.}
+\input{tab_alc_d05.tex}\end{table}
 \end{document}

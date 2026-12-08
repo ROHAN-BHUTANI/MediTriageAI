@@ -1,0 +1,11 @@
+\begin{tabular}{lccccccc}
+\toprule
+Scorer & Crit.\ AUROC & Miss@.05 & Flag@.05 & PPV@.05 & Miss@.10 & Flag@.10 & PPV@.10 \\
+\midrule
+Random flagger & 0.504 & 0.048 & 0.950 & 0.241 & 0.100 & 0.896 & 0.241 \\
+Logistic regression (vitals) & 0.676 & 0.048 & 0.917 & 0.249 & 0.094 & 0.836 & 0.261 \\
+GBM (vitals only) & 0.723 & 0.048 & 0.890 & 0.257 & 0.094 & 0.797 & 0.273 \\
+TF-IDF GBM & 0.765 & 0.046 & 0.794 & 0.289 & 0.095 & 0.675 & 0.322 \\
+TF-IDF + retrieval GBM & 0.782 & 0.048 & 0.778 & 0.295 & 0.102 & 0.647 & 0.334 \\
+\bottomrule
+\end{tabular}

@@ -132,6 +132,11 @@ def main():
 
     sc = lambda p: p[:, 0] + p[:, 1]
     critn, critv = yn <= 1, yva[ib] <= 1
+    # de-identified scores for the ALC-FS analysis (scores, binary labels, cluster ids only)
+    np.savez_compressed(OUT / "nhamcs_scores.npz", crit_n=critn, cluster=cl, crit_v=critv,
+                        **{f"{k[0]}_n": sc(P[k][1]) for k in P}, **{f"{k[0]}_v": sc(P[k][0]) for k in P})
+    if os.environ.get("SAVE_ONLY"):
+        return
     # cluster-bootstrap CIs for key metrics + paired C - A
     def wmet(Pn, w_):
         return met(Pn, yn, w_)
