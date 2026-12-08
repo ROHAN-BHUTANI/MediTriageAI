@@ -1,0 +1,28 @@
+{
+ "split_disjoint": true,
+ "split_sizes": [
+  221,
+  221
+ ],
+ "replay": {
+  "partition": "test",
+  "model": "C",
+  "Ks": [
+   8,
+   32
+  ],
+  "replicates_per_K": 150,
+  "max_abs_diff_R_vs_runner": {
+   "M0_v61": 0.0,
+   "M1_deff": 0.0
+  },
+  "calibration_eval_overlap_rows": 0
+ },
+ "aggregate_recheck": {
+  "max_abs_diff_attain_and_wilson_vs_json": 4.0305095383441625e-07
+ },
+ "n_min_checks": {
+  "alpha.05_delta.10": true,
+  "first_feasible_n": 45
+ }
+}
