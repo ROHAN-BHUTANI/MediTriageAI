@@ -25,3 +25,8 @@ Site C has 1,130 calibration critical visits and about 1,100 test critical visit
 
 ## Reading
 Over 15 splits, mean attainment is 0.881 with a standard error of about 0.035 (95% interval about 0.81-0.95), which is consistent with the 0.90 target and also with a modest shortfall. The primary-analysis miss at C n=360 is better described as high split-to-split variability at a small site than as evidence that the rule fails there. This does not show the guarantee holds; it shows five splits were too few to tell. Mean miss rate (0.038) is below 0.05, so the rule is conservative on average at this site; the failures are tail-sampling luck.
+
+## Independent re-check
+`verify_site_c.py` (output in `verify_site_c_output.txt`) refit the model for splits 20261001 and 20261110, recomputed the rank with `binom.ppf` (13, matches), and matched test attainment (0.523, 0.6235), pool-relative attainment (0.961, 0.955) and the 5% quantiles to the JSON exactly. An empirical test bootstrap (200 replicates x 100 resamples) agreed with the binomial shortcut within 0.006. The 15-split mean (0.881), sd (0.136), standard error (0.035), pool-relative mean (0.955), counts below 0.8 (2) and 0.5 (0) and the 0.833 correlation (Spearman 0.968) recompute from the JSON, and all 5 frozen splits match the primary results exactly. Only 2 of the 15 splits were refit.
+
+Caveat on the 0.83 correlation: the test-vs-pool quantile gap is close to the miss-rate definition itself, so the correlation is partly mechanical. It shows where the variation comes from (tail mismatch between pool and test), not an independent causal test.

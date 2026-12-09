@@ -1,0 +1,10 @@
+independent rank for n=360: 13 (diag used 13 )
+20261001 attain_test mine/json 0.5230 0.5230 | vs_pool 0.9610 0.9610 | boot(empirical, 200 reps) 0.605 json(binomial) 0.603
+20261110 attain_test mine/json 0.6235 0.6235 | vs_pool 0.9550 0.9550 | boot(empirical, 200 reps) 0.564 json(binomial) 0.559
+15-split mean 0.881 sd 0.136 se 0.035; frozen5 mean 0.851; extra10 mean 0.896
+pool-relative mean 0.955 sd 0.0040
+corr(gap, attain) = 0.833 ; Spearman = 0.968
+splits < 0.8: 2, < 0.5: 0
+max within-1se share: 0.5305
+max |diag - frozen| attainment over 5 frozen splits: 0.00e+00
+PROBLEMS: []
