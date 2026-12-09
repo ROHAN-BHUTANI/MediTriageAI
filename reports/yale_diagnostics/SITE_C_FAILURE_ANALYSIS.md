@@ -1,6 +1,6 @@
 # Site C attainment shortfall (n=360): diagnosis
 
-Run: `scripts/v62_yale/diagnose_site_c.py` -> `results/yale_diagnostics/site_c_diag.json`. Frozen results unchanged. The 5 frozen splits reproduce the frozen attainment (differences <= 0.0005, from the new replicate seeding only for the extra checks); 10 additional split seeds (20261101-20261110) were added as a sensitivity analysis, not a change to the primary analysis. Written after seeing the Yale results and ChatGPT's critique; the diagnostic was not pre-registered.
+Run: `scripts/v62_yale/diagnose_site_c.py` -> `results/yale_diagnostics/site_c_diag.json`. Frozen results unchanged. The 5 frozen splits reproduce the frozen attainment (same seeds; differences are display rounding only); 10 additional split seeds (20261101-20261110) were added as a sensitivity analysis, not a change to the primary analysis. Written after seeing the Yale results and ChatGPT's critique; the diagnostic was not pre-registered.
 
 ## Finding
 Site C has 1,130 calibration critical visits and about 1,100 test critical visits. For one split the 2,000 replicates share one calibration pool and one test set, so attainment within a split is mostly decided by how that split's pool and test tails compare.
@@ -19,7 +19,7 @@ Site C has 1,130 calibration critical visits and about 1,100 test critical visit
 
 ## Explanations
 - **Supported: split-level realization of the pool vs test tails.** Judged against its own pool the rule attains 0.955 in every split (sd 0.004), so the rule works as designed relative to the pool it is calibrated from. Against the test set attainment varies from 0.52 to 0.996. The difference between the 5% score quantile of the test critical visits and that of the pool correlates 0.83 with attainment across the 15 splits: bad splits are those where the test tail is heavier than the pool tail. With about 1,100 critical visits per side the realized 5% tail differs by chance, and the 5th-percentile quantile of the test side sets the miss rate.
-- **Partly supported: test-set noise.** The binomial standard error of the miss rate is about 0.0065. Bootstrapping the test set lowers mean attainment from 0.881 to 0.856 and 15-50% of replicates sit within one standard error of the 5% boundary in the worst splits. It adds noise but does not alone explain the spread.
+- **Partly supported: test-set noise.** The binomial standard error of the miss rate is about 0.0065. Bootstrapping the test set lowers mean attainment from 0.881 to 0.856 and in the worst splits up to 53% of replicates sit within one standard error of the 5% boundary. It adds noise but does not alone explain the spread.
 - **Not supported: replicate overlap as the cause.** Two draws of 360 overlap in about 115 visits, but replicates are conditionally independent given the pool and the pool-relative attainment is fine. The earlier wording ("replicates strongly dependent") overstated this; the correct statement is that replicates share one pool and one test set.
 - **Unresolved: repeat visits.** Without a patient ID this cannot be assessed (see PROTOCOL_LIMITATIONS.md).
 
