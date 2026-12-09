@@ -36,3 +36,6 @@ Pre-set "failure demonstrated" criterion (attainment < 0.5 for some pair): NOT m
 - Supports (limited): the v6.1 order-statistic rule is close to the target within site when pools are large, and beats marginal and naive rules by a wide margin.
 - Does not support: that the within-site guarantee holds at small sites with large n relative to the pool; cluster-aware rule benefit (not testable with 3 sites).
 - Not a new method and not clinical validation. Critical definition and 5% target remain unreviewed assumptions.
+
+## Independent re-check (split 20261001)
+`verify_yale.py` refits the model, rebuilds the partition and recomputes the v6.1 rank (via `binom.ppf`, not the project code) and attainment/flag rate for 3 sites x n in {45, 360} with the same seeds. All 6 cells match the JSON exactly (output in `verify_yale_output.txt`). No leaky feature names (no ESI, disposition or site); partitions are disjoint by construction; n_min check: rank(44)=0, rank(45)=1. This confirms the code reproduces itself and the rule is implemented as specified. It does not address the repeat-visit (no patient ID) limitation or the unreviewed critical definition.

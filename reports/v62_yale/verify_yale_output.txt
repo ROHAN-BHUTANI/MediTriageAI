@@ -1,0 +1,13 @@
+leaky feature names: []
+partition counts: {'train': 223211, 'test': 167410, 'cal': 167408}
+A AUROC-free check: cal/test critical 37890 37686
+A 45 rank 1 attain mine/json 0.8910 0.8910  flag 0.7407 0.7407
+A 360 rank 13 attain mine/json 0.8810 0.8810  flag 0.6605 0.6605
+B AUROC-free check: cal/test critical 11656 11836
+B 45 rank 1 attain mine/json 0.9005 0.9005  flag 0.7286 0.7286
+B 360 rank 13 attain mine/json 0.9240 0.9240  flag 0.6430 0.6430
+C AUROC-free check: cal/test critical 1130 1124
+C 45 rank 1 attain mine/json 0.8125 0.8125  flag 0.7162 0.7162
+C 360 rank 13 attain mine/json 0.5230 0.5230  flag 0.5759 0.5759
+n_min check: rank(44)=0 rank(45)=1 rank(22,a=.1)=1
+MISMATCHES: []
