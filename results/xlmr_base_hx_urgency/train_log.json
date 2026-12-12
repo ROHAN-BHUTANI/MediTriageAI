@@ -1,0 +1,26 @@
+[
+ {
+  "epoch": 1,
+  "step": 159,
+  "last_loss": 1.2872555255889893,
+  "dev_macro_f1_present": 0.4262,
+  "dev_accuracy": 0.4738,
+  "seconds": 597
+ },
+ {
+  "epoch": 2,
+  "step": 318,
+  "last_loss": 0.1155097484588623,
+  "dev_macro_f1_present": 0.4989,
+  "dev_accuracy": 0.4697,
+  "seconds": 1383
+ },
+ {
+  "epoch": 3,
+  "step": 477,
+  "last_loss": 0.22187457978725433,
+  "dev_macro_f1_present": 0.5255,
+  "dev_accuracy": 0.4948,
+  "seconds": 2184
+ }
+]

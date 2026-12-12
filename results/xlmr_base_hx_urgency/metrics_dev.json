@@ -1,0 +1,298 @@
+{
+ "xlmr_base_finetuned": {
+  "n": 956,
+  "macro_f1_present_classes": 0.525,
+  "balanced_accuracy": 0.524,
+  "accuracy": 0.495,
+  "per_class": {
+   "U1": {
+    "precision": 0.187,
+    "recall": 0.279,
+    "support": 104
+   },
+   "U2": {
+    "precision": 0.337,
+    "recall": 0.463,
+    "support": 240
+   },
+   "U3": {
+    "precision": 0.546,
+    "recall": 0.297,
+    "support": 300
+   },
+   "U4": {
+    "precision": 0.811,
+    "recall": 0.764,
+    "support": 208
+   },
+   "U5": {
+    "precision": 0.867,
+    "recall": 0.817,
+    "support": 104
+   },
+   "INSUFF": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": 0
+   },
+   "OOS": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": 0
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "INSUFF",
+    "OOS"
+   ],
+   "matrix": [
+    [
+     29,
+     64,
+     7,
+     0,
+     4,
+     0,
+     0
+    ],
+    [
+     60,
+     111,
+     59,
+     0,
+     4,
+     6,
+     0
+    ],
+    [
+     58,
+     113,
+     89,
+     26,
+     5,
+     9,
+     0
+    ],
+    [
+     6,
+     35,
+     8,
+     159,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     6,
+     0,
+     11,
+     85,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "macro_f1_ci95_family_bootstrap": [
+   0.366,
+   0.647
+  ],
+  "under_triage": {
+   "n_urgent": 344,
+   "under_triage_any": 0.215,
+   "under_triage_severe": 0.023,
+   "urgent_predicted_insuff_or_oos": 0.017
+  },
+  "U1_U5_only_rows_macro_f1": 0.525,
+  "by_language": {
+   "english": {
+    "n": 239,
+    "macro_f1_present": 0.501
+   },
+   "hindi": {
+    "n": 239,
+    "macro_f1_present": 0.543
+   },
+   "romanized_hindi": {
+    "n": 239,
+    "macro_f1_present": 0.499
+   },
+   "hinglish": {
+    "n": 239,
+    "macro_f1_present": 0.538
+   }
+  }
+ },
+ "tfidf_word": {
+  "n": 956,
+  "macro_f1_present_classes": 0.489,
+  "balanced_accuracy": 0.519,
+  "accuracy": 0.464,
+  "per_class": {
+   "U1": {
+    "precision": 0.378,
+    "recall": 0.462,
+    "support": 104
+   },
+   "U2": {
+    "precision": 0.359,
+    "recall": 0.508,
+    "support": 240
+   },
+   "U3": {
+    "precision": 0.474,
+    "recall": 0.24,
+    "support": 300
+   },
+   "U4": {
+    "precision": 0.607,
+    "recall": 0.558,
+    "support": 208
+   },
+   "U5": {
+    "precision": 0.623,
+    "recall": 0.827,
+    "support": 104
+   },
+   "INSUFF": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": 0
+   },
+   "OOS": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "support": 0
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "INSUFF",
+    "OOS"
+   ],
+   "matrix": [
+    [
+     48,
+     48,
+     8,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     28,
+     122,
+     36,
+     27,
+     25,
+     1,
+     1
+    ],
+    [
+     32,
+     141,
+     72,
+     48,
+     4,
+     3,
+     0
+    ],
+    [
+     17,
+     26,
+     23,
+     116,
+     23,
+     3,
+     0
+    ],
+    [
+     2,
+     3,
+     13,
+     0,
+     86,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "macro_f1_ci95_family_bootstrap": [
+   0.333,
+   0.599
+  ],
+  "under_triage": {
+   "n_urgent": 344,
+   "under_triage_any": 0.279,
+   "under_triage_severe": 0.151,
+   "urgent_predicted_insuff_or_oos": 0.006
+  },
+  "U1_U5_only_rows_macro_f1": 0.489,
+  "by_language": {
+   "english": {
+    "n": 239,
+    "macro_f1_present": 0.583
+   },
+   "hindi": {
+    "n": 239,
+    "macro_f1_present": 0.384
+   },
+   "romanized_hindi": {
+    "n": 239,
+    "macro_f1_present": 0.542
+   },
+   "hinglish": {
+    "n": 239,
+    "macro_f1_present": 0.438
+   }
+  }
+ }
+}

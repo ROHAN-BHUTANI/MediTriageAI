@@ -1,0 +1,298 @@
+{
+ "xlmr_base_finetuned": {
+  "n": 1404,
+  "macro_f1_present_classes": 0.625,
+  "balanced_accuracy": 0.626,
+  "accuracy": 0.571,
+  "per_class": {
+   "U1": {
+    "precision": 0.379,
+    "recall": 0.519,
+    "support": 156
+   },
+   "U2": {
+    "precision": 0.482,
+    "recall": 0.567,
+    "support": 284
+   },
+   "U3": {
+    "precision": 0.504,
+    "recall": 0.373,
+    "support": 324
+   },
+   "U4": {
+    "precision": 0.563,
+    "recall": 0.741,
+    "support": 212
+   },
+   "U5": {
+    "precision": 0.755,
+    "recall": 0.699,
+    "support": 216
+   },
+   "INSUFF": {
+    "precision": 0.964,
+    "recall": 0.5,
+    "support": 160
+   },
+   "OOS": {
+    "precision": 0.944,
+    "recall": 0.981,
+    "support": 52
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "INSUFF",
+    "OOS"
+   ],
+   "matrix": [
+    [
+     81,
+     41,
+     6,
+     4,
+     24,
+     0,
+     0
+    ],
+    [
+     25,
+     161,
+     83,
+     14,
+     1,
+     0,
+     0
+    ],
+    [
+     36,
+     101,
+     121,
+     52,
+     11,
+     3,
+     0
+    ],
+    [
+     4,
+     13,
+     27,
+     157,
+     11,
+     0,
+     0
+    ],
+    [
+     2,
+     10,
+     0,
+     52,
+     151,
+     0,
+     1
+    ],
+    [
+     66,
+     8,
+     3,
+     0,
+     1,
+     80,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     51
+    ]
+   ]
+  },
+  "macro_f1_ci95_family_bootstrap": [
+   0.508,
+   0.706
+  ],
+  "under_triage": {
+   "n_urgent": 440,
+   "under_triage_any": 0.3,
+   "under_triage_severe": 0.098,
+   "urgent_predicted_insuff_or_oos": 0.0
+  },
+  "U1_U5_only_rows_macro_f1": 0.572,
+  "by_language": {
+   "english": {
+    "n": 351,
+    "macro_f1_present": 0.614
+   },
+   "hindi": {
+    "n": 351,
+    "macro_f1_present": 0.66
+   },
+   "romanized_hindi": {
+    "n": 351,
+    "macro_f1_present": 0.549
+   },
+   "hinglish": {
+    "n": 351,
+    "macro_f1_present": 0.666
+   }
+  }
+ },
+ "tfidf_word": {
+  "n": 1404,
+  "macro_f1_present_classes": 0.537,
+  "balanced_accuracy": 0.514,
+  "accuracy": 0.502,
+  "per_class": {
+   "U1": {
+    "precision": 0.63,
+    "recall": 0.481,
+    "support": 156
+   },
+   "U2": {
+    "precision": 0.447,
+    "recall": 0.486,
+    "support": 284
+   },
+   "U3": {
+    "precision": 0.401,
+    "recall": 0.38,
+    "support": 324
+   },
+   "U4": {
+    "precision": 0.478,
+    "recall": 0.557,
+    "support": 212
+   },
+   "U5": {
+    "precision": 0.528,
+    "recall": 0.648,
+    "support": 216
+   },
+   "INSUFF": {
+    "precision": 0.646,
+    "recall": 0.525,
+    "support": 160
+   },
+   "OOS": {
+    "precision": 1.0,
+    "recall": 0.519,
+    "support": 52
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "INSUFF",
+    "OOS"
+   ],
+   "matrix": [
+    [
+     75,
+     38,
+     7,
+     6,
+     28,
+     2,
+     0
+    ],
+    [
+     19,
+     138,
+     82,
+     18,
+     16,
+     11,
+     0
+    ],
+    [
+     2,
+     101,
+     123,
+     42,
+     44,
+     12,
+     0
+    ],
+    [
+     4,
+     18,
+     55,
+     118,
+     12,
+     5,
+     0
+    ],
+    [
+     3,
+     1,
+     4,
+     57,
+     140,
+     11,
+     0
+    ],
+    [
+     15,
+     11,
+     34,
+     5,
+     11,
+     84,
+     0
+    ],
+    [
+     1,
+     2,
+     2,
+     1,
+     14,
+     5,
+     27
+    ]
+   ]
+  },
+  "macro_f1_ci95_family_bootstrap": [
+   0.415,
+   0.609
+  ],
+  "under_triage": {
+   "n_urgent": 440,
+   "under_triage_any": 0.357,
+   "under_triage_severe": 0.155,
+   "urgent_predicted_insuff_or_oos": 0.03
+  },
+  "U1_U5_only_rows_macro_f1": 0.521,
+  "by_language": {
+   "english": {
+    "n": 351,
+    "macro_f1_present": 0.504
+   },
+   "hindi": {
+    "n": 351,
+    "macro_f1_present": 0.477
+   },
+   "romanized_hindi": {
+    "n": 351,
+    "macro_f1_present": 0.537
+   },
+   "hinglish": {
+    "n": 351,
+    "macro_f1_present": 0.603
+   }
+  }
+ }
+}

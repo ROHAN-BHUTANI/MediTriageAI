@@ -1,0 +1,42 @@
+{
+ "model": "xlm-roberta-base",
+ "task": "urgency 7-class",
+ "labels": [
+  "U1",
+  "U2",
+  "U3",
+  "U4",
+  "U5",
+  "INSUFF",
+  "OOS"
+ ],
+ "out": "C:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\results\\xlmr_base_hx_urgency",
+ "epochs": 3,
+ "lr": 2e-05,
+ "bs": 16,
+ "maxlen": 64,
+ "seed": 20261214,
+ "freeze_embeddings": 1,
+ "max_steps": 0,
+ "n_train": 2532,
+ "n_dev": 956,
+ "class_counts_train": {
+  "U1": 272,
+  "U2": 488,
+  "U3": 548,
+  "U4": 528,
+  "U5": 480,
+  "INSUFF": 160,
+  "OOS": 56
+ },
+ "n_truncated_train_dev": 0,
+ "loss": "weighted cross-entropy (balanced)",
+ "versions": {
+  "torch": "2.4.1+cpu",
+  "transformers": "4.44.2",
+  "python": "3.12.10"
+ },
+ "device": "cpu",
+ "trainable_params": 85650439,
+ "total_params": 278049031
+}

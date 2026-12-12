@@ -1,0 +1,55 @@
+C:\Users\bhuta\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+Some weights of XLMRobertaForSequenceClassification were not initialized from the model checkpoint at xlm-roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+ep1 step10/477 loss 1.939 39s
+ep1 step20/477 loss 1.945 73s
+ep1 step30/477 loss 1.903 110s
+ep1 step40/477 loss 1.876 148s
+ep1 step50/477 loss 1.888 186s
+ep1 step60/477 loss 1.948 223s
+ep1 step70/477 loss 1.842 262s
+ep1 step80/477 loss 1.805 304s
+ep1 step90/477 loss 1.603 343s
+ep1 step100/477 loss 1.396 381s
+ep1 step110/477 loss 1.799 423s
+ep1 step120/477 loss 1.686 464s
+ep1 step130/477 loss 1.515 507s
+ep1 step140/477 loss 1.411 551s
+ep1 step150/477 loss 0.936 595s
+{'epoch': 1, 'step': 159, 'last_loss': 1.2872555255889893, 'dev_macro_f1_present': 0.4262, 'dev_accuracy': 0.4738, 'seconds': 682}
+ep2 step160/477 loss 1.091 692s
+ep2 step170/477 loss 0.836 736s
+ep2 step180/477 loss 1.077 777s
+ep2 step190/477 loss 0.641 826s
+ep2 step200/477 loss 0.728 874s
+ep2 step210/477 loss 0.758 924s
+ep2 step220/477 loss 0.446 969s
+ep2 step230/477 loss 0.538 1014s
+ep2 step240/477 loss 0.567 1057s
+ep2 step250/477 loss 0.590 1104s
+ep2 step260/477 loss 0.517 1155s
+ep2 step270/477 loss 0.569 1203s
+ep2 step280/477 loss 0.440 1246s
+ep2 step290/477 loss 0.348 1297s
+ep2 step300/477 loss 0.377 1344s
+ep2 step310/477 loss 0.170 1394s
+{'epoch': 2, 'step': 318, 'last_loss': 0.1155097484588623, 'dev_macro_f1_present': 0.4989, 'dev_accuracy': 0.4697, 'seconds': 1480}
+ep3 step320/477 loss 0.263 1496s
+ep3 step330/477 loss 0.242 1560s
+ep3 step340/477 loss 0.163 1636s
+ep3 step350/477 loss 0.183 1720s
+ep3 step360/477 loss 0.113 1799s
+step370/477 loss 0.173 1670s
+ep3 step380/477 loss 0.145 1748s
+ep3 step390/477 loss 0.136 1828s
+ep3 step400/477 loss 0.169 1890s
+ep3 step410/477 loss 0.177 1931s
+ep3 step420/477 loss 0.144 1966s
+ep3 step430/477 loss 0.151 2001s
+ep3 step440/477 loss 0.120 2034s
+ep3 step450/477 loss 0.074 2068s
+ep3 step460/477 loss 0.192 2102s
+ep3 step470/477 loss 0.118 2132s
+{'epoch': 3, 'step': 477, 'last_loss': 0.22187457978725433, 'dev_macro_f1_present': 0.5255, 'dev_accuracy': 0.4948, 'seconds': 2184}
+done best dev macro-F1 0.5254517023035628

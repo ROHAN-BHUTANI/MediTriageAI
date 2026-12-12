@@ -1,0 +1,28 @@
+{
+ "dataset": "data/meditriageai_hx/pilot_v1_2_style_balanced.jsonl",
+ "dataset_sha256": "b67c0ded3eb6e0f16fca688520c3cf4b9ba44dcf1e30221d1944f056907d5ab1",
+ "split": "data/meditriageai_hx/splits_S2_family_map.json",
+ "split_sha256": "92e19162c76449a33443efca6d8040edb57a9c6f98c4a483da5ca3615f58c68a",
+ "seed": 20261214,
+ "task": "7-class urgency (U1-U5, INSUFF, OOS)",
+ "counts": {
+  "train": 2532,
+  "dev": 956,
+  "eval": 1404
+ },
+ "families": {
+  "train": 45,
+  "dev": 16,
+  "eval": 25
+ },
+ "checkpoint_sha256": "be8086677b83c02a35fe0f7b649bef3ee81e39bc68892d2bfe851c5308246372",
+ "versions": {
+  "python": "3.12.10",
+  "torch": "2.4.1+cpu",
+  "transformers": "4.44.2",
+  "scikit_learn": "1.8.0",
+  "numpy": "2.4.4"
+ },
+ "eval_run_once": true,
+ "note": "partitions exposed; not sealed"
+}

@@ -1,0 +1,3933 @@
+{
+ "dataset": "pilot_v1_2_style_balanced.jsonl",
+ "split": "S2-proposed (family-level)",
+ "seed": 20261214,
+ "bootstrap": "300 family-level resamples, percentile 95%",
+ "status": "EXPLORATORY. dev and eval partitions are EXPOSED (inspected in Gate 4); not an untouched test. Fixed configs, no tuning, no selection.",
+ "counts": {
+  "train": {
+   "documents": 2532,
+   "scenarios": 189,
+   "families": 45,
+   "urgency_documents": {
+    "U1": 272,
+    "U2": 488,
+    "U3": 548,
+    "U4": 528,
+    "U5": 480,
+    "INSUFF": 160,
+    "OOS": 56
+   },
+   "urgency_families": {
+    "U1": 5,
+    "U2": 9,
+    "U3": 9,
+    "U4": 8,
+    "U5": 9,
+    "INSUFF": 3,
+    "OOS": 2
+   }
+  },
+  "dev": {
+   "documents": 956,
+   "scenarios": 72,
+   "families": 16,
+   "urgency_documents": {
+    "U1": 104,
+    "U2": 240,
+    "U3": 300,
+    "U4": 208,
+    "U5": 104
+   },
+   "urgency_families": {
+    "U1": 2,
+    "U2": 5,
+    "U3": 5,
+    "U4": 3,
+    "U5": 2,
+    "INSUFF": 0,
+    "OOS": 0
+   }
+  },
+  "eval": {
+   "documents": 1404,
+   "scenarios": 106,
+   "families": 25,
+   "urgency_documents": {
+    "U1": 156,
+    "U2": 284,
+    "U3": 324,
+    "U4": 212,
+    "U5": 216,
+    "INSUFF": 160,
+    "OOS": 52
+   },
+   "urgency_families": {
+    "U1": 3,
+    "U2": 7,
+    "U3": 6,
+    "U4": 3,
+    "U5": 4,
+    "INSUFF": 3,
+    "OOS": 2
+   }
+  }
+ },
+ "caveat": "documents per family are dependent samples (language variants, paraphrases); CIs are over families. Eval has only 1-3 families per specialist and 2-7 per urgency class: per-class numbers are descriptive.",
+ "results": {
+  "urg/majority/dev": {
+   "n": 956,
+   "macro_f1_present_classes": 0.096,
+   "balanced_accuracy": 0.2,
+   "accuracy": 0.314,
+   "per_class": {
+    "U1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 104
+    },
+    "U2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 240
+    },
+    "U3": {
+     "precision": 0.314,
+     "recall": 1.0,
+     "support": 300
+    },
+    "U4": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 208
+    },
+    "U5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 104
+    },
+    "INSUFF": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "OOS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "INSUFF",
+     "OOS"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      104,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      240,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      300,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      208,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      104,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.042,
+    0.167
+   ],
+   "under_triage": {
+    "n_urgent": 344,
+    "under_triage_any": 1.0,
+    "under_triage_severe": 0.0,
+    "urgent_predicted_insuff_or_oos": 0.0
+   },
+   "by_language": {
+    "english": {
+     "n": 239,
+     "macro_f1_present_classes": 0.096,
+     "balanced_accuracy": 0.2
+    },
+    "hindi": {
+     "n": 239,
+     "macro_f1_present_classes": 0.096,
+     "balanced_accuracy": 0.2
+    },
+    "romanized_hindi": {
+     "n": 239,
+     "macro_f1_present_classes": 0.096,
+     "balanced_accuracy": 0.2
+    },
+    "hinglish": {
+     "n": 239,
+     "macro_f1_present_classes": 0.096,
+     "balanced_accuracy": 0.2
+    }
+   },
+   "cross_language_agreement_original_texts": 1.0
+  },
+  "urg/majority/eval": {
+   "n": 1404,
+   "macro_f1_present_classes": 0.054,
+   "balanced_accuracy": 0.143,
+   "accuracy": 0.231,
+   "per_class": {
+    "U1": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 156
+    },
+    "U2": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 284
+    },
+    "U3": {
+     "precision": 0.231,
+     "recall": 1.0,
+     "support": 324
+    },
+    "U4": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 212
+    },
+    "U5": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 216
+    },
+    "INSUFF": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 160
+    },
+    "OOS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 52
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "INSUFF",
+     "OOS"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      156,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      284,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      324,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      212,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      216,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      160,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      52,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.024,
+    0.084
+   ],
+   "under_triage": {
+    "n_urgent": 440,
+    "under_triage_any": 1.0,
+    "under_triage_severe": 0.0,
+    "urgent_predicted_insuff_or_oos": 0.0
+   },
+   "by_language": {
+    "english": {
+     "n": 351,
+     "macro_f1_present_classes": 0.054,
+     "balanced_accuracy": 0.143
+    },
+    "hindi": {
+     "n": 351,
+     "macro_f1_present_classes": 0.054,
+     "balanced_accuracy": 0.143
+    },
+    "romanized_hindi": {
+     "n": 351,
+     "macro_f1_present_classes": 0.054,
+     "balanced_accuracy": 0.143
+    },
+    "hinglish": {
+     "n": 351,
+     "macro_f1_present_classes": 0.054,
+     "balanced_accuracy": 0.143
+    }
+   },
+   "cross_language_agreement_original_texts": 1.0
+  },
+  "urg/structure_only/dev": {
+   "n": 956,
+   "macro_f1_present_classes": 0.264,
+   "balanced_accuracy": 0.296,
+   "accuracy": 0.242,
+   "per_class": {
+    "U1": {
+     "precision": 0.225,
+     "recall": 0.365,
+     "support": 104
+    },
+    "U2": {
+     "precision": 0.286,
+     "recall": 0.292,
+     "support": 240
+    },
+    "U3": {
+     "precision": 0.533,
+     "recall": 0.08,
+     "support": 300
+    },
+    "U4": {
+     "precision": 0.27,
+     "recall": 0.207,
+     "support": 208
+    },
+    "U5": {
+     "precision": 0.295,
+     "recall": 0.538,
+     "support": 104
+    },
+    "INSUFF": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "OOS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "INSUFF",
+     "OOS"
+    ],
+    "matrix": [
+     [
+      38,
+      20,
+      1,
+      23,
+      10,
+      6,
+      6
+     ],
+     [
+      31,
+      70,
+      9,
+      58,
+      43,
+      28,
+      1
+     ],
+     [
+      39,
+      101,
+      24,
+      28,
+      32,
+      73,
+      3
+     ],
+     [
+      45,
+      30,
+      11,
+      43,
+      49,
+      26,
+      4
+     ],
+     [
+      16,
+      24,
+      0,
+      7,
+      56,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.178,
+    0.324
+   ],
+   "under_triage": {
+    "n_urgent": 344,
+    "under_triage_any": 0.419,
+    "under_triage_severe": 0.39,
+    "urgent_predicted_insuff_or_oos": 0.119
+   },
+   "by_language": {
+    "english": {
+     "n": 239,
+     "macro_f1_present_classes": 0.166,
+     "balanced_accuracy": 0.156
+    },
+    "hindi": {
+     "n": 239,
+     "macro_f1_present_classes": 0.28,
+     "balanced_accuracy": 0.333
+    },
+    "romanized_hindi": {
+     "n": 239,
+     "macro_f1_present_classes": 0.288,
+     "balanced_accuracy": 0.344
+    },
+    "hinglish": {
+     "n": 239,
+     "macro_f1_present_classes": 0.309,
+     "balanced_accuracy": 0.352
+    }
+   },
+   "cross_language_agreement_original_texts": 0.181
+  },
+  "urg/structure_only/eval": {
+   "n": 1404,
+   "macro_f1_present_classes": 0.282,
+   "balanced_accuracy": 0.354,
+   "accuracy": 0.269,
+   "per_class": {
+    "U1": {
+     "precision": 0.131,
+     "recall": 0.192,
+     "support": 156
+    },
+    "U2": {
+     "precision": 0.23,
+     "recall": 0.151,
+     "support": 284
+    },
+    "U3": {
+     "precision": 0.043,
+     "recall": 0.003,
+     "support": 324
+    },
+    "U4": {
+     "precision": 0.236,
+     "recall": 0.222,
+     "support": 212
+    },
+    "U5": {
+     "precision": 0.343,
+     "recall": 0.63,
+     "support": 216
+    },
+    "INSUFF": {
+     "precision": 0.277,
+     "recall": 0.494,
+     "support": 160
+    },
+    "OOS": {
+     "precision": 0.488,
+     "recall": 0.788,
+     "support": 52
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "INSUFF",
+     "OOS"
+    ],
+    "matrix": [
+     [
+      30,
+      23,
+      4,
+      8,
+      53,
+      27,
+      11
+     ],
+     [
+      31,
+      43,
+      10,
+      83,
+      67,
+      47,
+      3
+     ],
+     [
+      59,
+      33,
+      1,
+      46,
+      73,
+      106,
+      6
+     ],
+     [
+      39,
+      50,
+      8,
+      47,
+      64,
+      4,
+      0
+     ],
+     [
+      31,
+      23,
+      0,
+      15,
+      136,
+      11,
+      0
+     ],
+     [
+      39,
+      15,
+      0,
+      0,
+      4,
+      79,
+      23
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      41
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.198,
+    0.348
+   ],
+   "under_triage": {
+    "n_urgent": 440,
+    "under_triage_any": 0.511,
+    "under_triage_severe": 0.48,
+    "urgent_predicted_insuff_or_oos": 0.2
+   },
+   "by_language": {
+    "english": {
+     "n": 351,
+     "macro_f1_present_classes": 0.289,
+     "balanced_accuracy": 0.359
+    },
+    "hindi": {
+     "n": 351,
+     "macro_f1_present_classes": 0.269,
+     "balanced_accuracy": 0.359
+    },
+    "romanized_hindi": {
+     "n": 351,
+     "macro_f1_present_classes": 0.282,
+     "balanced_accuracy": 0.349
+    },
+    "hinglish": {
+     "n": 351,
+     "macro_f1_present_classes": 0.278,
+     "balanced_accuracy": 0.35
+    }
+   },
+   "cross_language_agreement_original_texts": 0.302
+  },
+  "urg/tfidf_word/dev": {
+   "n": 956,
+   "macro_f1_present_classes": 0.489,
+   "balanced_accuracy": 0.519,
+   "accuracy": 0.464,
+   "per_class": {
+    "U1": {
+     "precision": 0.378,
+     "recall": 0.462,
+     "support": 104
+    },
+    "U2": {
+     "precision": 0.359,
+     "recall": 0.508,
+     "support": 240
+    },
+    "U3": {
+     "precision": 0.474,
+     "recall": 0.24,
+     "support": 300
+    },
+    "U4": {
+     "precision": 0.607,
+     "recall": 0.558,
+     "support": 208
+    },
+    "U5": {
+     "precision": 0.623,
+     "recall": 0.827,
+     "support": 104
+    },
+    "INSUFF": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "OOS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "INSUFF",
+     "OOS"
+    ],
+    "matrix": [
+     [
+      48,
+      48,
+      8,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      28,
+      122,
+      36,
+      27,
+      25,
+      1,
+      1
+     ],
+     [
+      32,
+      141,
+      72,
+      48,
+      4,
+      3,
+      0
+     ],
+     [
+      17,
+      26,
+      23,
+      116,
+      23,
+      3,
+      0
+     ],
+     [
+      2,
+      3,
+      13,
+      0,
+      86,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.339,
+    0.59
+   ],
+   "under_triage": {
+    "n_urgent": 344,
+    "under_triage_any": 0.279,
+    "under_triage_severe": 0.151,
+    "urgent_predicted_insuff_or_oos": 0.006
+   },
+   "by_language": {
+    "english": {
+     "n": 239,
+     "macro_f1_present_classes": 0.583,
+     "balanced_accuracy": 0.627
+    },
+    "hindi": {
+     "n": 239,
+     "macro_f1_present_classes": 0.384,
+     "balanced_accuracy": 0.406
+    },
+    "romanized_hindi": {
+     "n": 239,
+     "macro_f1_present_classes": 0.542,
+     "balanced_accuracy": 0.554
+    },
+    "hinglish": {
+     "n": 239,
+     "macro_f1_present_classes": 0.438,
+     "balanced_accuracy": 0.489
+    }
+   },
+   "cross_language_agreement_original_texts": 0.25
+  },
+  "urg/tfidf_word/eval": {
+   "n": 1404,
+   "macro_f1_present_classes": 0.537,
+   "balanced_accuracy": 0.514,
+   "accuracy": 0.502,
+   "per_class": {
+    "U1": {
+     "precision": 0.63,
+     "recall": 0.481,
+     "support": 156
+    },
+    "U2": {
+     "precision": 0.447,
+     "recall": 0.486,
+     "support": 284
+    },
+    "U3": {
+     "precision": 0.401,
+     "recall": 0.38,
+     "support": 324
+    },
+    "U4": {
+     "precision": 0.478,
+     "recall": 0.557,
+     "support": 212
+    },
+    "U5": {
+     "precision": 0.528,
+     "recall": 0.648,
+     "support": 216
+    },
+    "INSUFF": {
+     "precision": 0.646,
+     "recall": 0.525,
+     "support": 160
+    },
+    "OOS": {
+     "precision": 1.0,
+     "recall": 0.519,
+     "support": 52
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "INSUFF",
+     "OOS"
+    ],
+    "matrix": [
+     [
+      75,
+      38,
+      7,
+      6,
+      28,
+      2,
+      0
+     ],
+     [
+      19,
+      138,
+      82,
+      18,
+      16,
+      11,
+      0
+     ],
+     [
+      2,
+      101,
+      123,
+      42,
+      44,
+      12,
+      0
+     ],
+     [
+      4,
+      18,
+      55,
+      118,
+      12,
+      5,
+      0
+     ],
+     [
+      3,
+      1,
+      4,
+      57,
+      140,
+      11,
+      0
+     ],
+     [
+      15,
+      11,
+      34,
+      5,
+      11,
+      84,
+      0
+     ],
+     [
+      1,
+      2,
+      2,
+      1,
+      14,
+      5,
+      27
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.417,
+    0.63
+   ],
+   "under_triage": {
+    "n_urgent": 440,
+    "under_triage_any": 0.357,
+    "under_triage_severe": 0.155,
+    "urgent_predicted_insuff_or_oos": 0.03
+   },
+   "by_language": {
+    "english": {
+     "n": 351,
+     "macro_f1_present_classes": 0.504,
+     "balanced_accuracy": 0.479
+    },
+    "hindi": {
+     "n": 351,
+     "macro_f1_present_classes": 0.477,
+     "balanced_accuracy": 0.469
+    },
+    "romanized_hindi": {
+     "n": 351,
+     "macro_f1_present_classes": 0.537,
+     "balanced_accuracy": 0.525
+    },
+    "hinglish": {
+     "n": 351,
+     "macro_f1_present_classes": 0.603,
+     "balanced_accuracy": 0.581
+    }
+   },
+   "cross_language_agreement_original_texts": 0.274
+  },
+  "urg/tfidf_char/dev": {
+   "n": 956,
+   "macro_f1_present_classes": 0.455,
+   "balanced_accuracy": 0.474,
+   "accuracy": 0.438,
+   "per_class": {
+    "U1": {
+     "precision": 0.296,
+     "recall": 0.327,
+     "support": 104
+    },
+    "U2": {
+     "precision": 0.327,
+     "recall": 0.617,
+     "support": 240
+    },
+    "U3": {
+     "precision": 0.569,
+     "recall": 0.273,
+     "support": 300
+    },
+    "U4": {
+     "precision": 0.729,
+     "recall": 0.337,
+     "support": 208
+    },
+    "U5": {
+     "precision": 0.625,
+     "recall": 0.817,
+     "support": 104
+    },
+    "INSUFF": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "OOS": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "INSUFF",
+     "OOS"
+    ],
+    "matrix": [
+     [
+      34,
+      68,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      38,
+      148,
+      24,
+      8,
+      14,
+      8,
+      0
+     ],
+     [
+      24,
+      179,
+      82,
+      13,
+      2,
+      0,
+      0
+     ],
+     [
+      18,
+      53,
+      32,
+      70,
+      35,
+      0,
+      0
+     ],
+     [
+      1,
+      5,
+      4,
+      5,
+      85,
+      2,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.313,
+    0.569
+   ],
+   "under_triage": {
+    "n_urgent": 344,
+    "under_triage_any": 0.14,
+    "under_triage_severe": 0.064,
+    "urgent_predicted_insuff_or_oos": 0.023
+   },
+   "by_language": {
+    "english": {
+     "n": 239,
+     "macro_f1_present_classes": 0.511,
+     "balanced_accuracy": 0.52
+    },
+    "hindi": {
+     "n": 239,
+     "macro_f1_present_classes": 0.492,
+     "balanced_accuracy": 0.515
+    },
+    "romanized_hindi": {
+     "n": 239,
+     "macro_f1_present_classes": 0.444,
+     "balanced_accuracy": 0.457
+    },
+    "hinglish": {
+     "n": 239,
+     "macro_f1_present_classes": 0.378,
+     "balanced_accuracy": 0.405
+    }
+   },
+   "cross_language_agreement_original_texts": 0.361
+  },
+  "urg/tfidf_char/eval": {
+   "n": 1404,
+   "macro_f1_present_classes": 0.572,
+   "balanced_accuracy": 0.562,
+   "accuracy": 0.536,
+   "per_class": {
+    "U1": {
+     "precision": 0.426,
+     "recall": 0.333,
+     "support": 156
+    },
+    "U2": {
+     "precision": 0.437,
+     "recall": 0.606,
+     "support": 284
+    },
+    "U3": {
+     "precision": 0.48,
+     "recall": 0.293,
+     "support": 324
+    },
+    "U4": {
+     "precision": 0.552,
+     "recall": 0.604,
+     "support": 212
+    },
+    "U5": {
+     "precision": 0.573,
+     "recall": 0.801,
+     "support": 216
+    },
+    "INSUFF": {
+     "precision": 0.808,
+     "recall": 0.606,
+     "support": 160
+    },
+    "OOS": {
+     "precision": 1.0,
+     "recall": 0.692,
+     "support": 52
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "U1",
+     "U2",
+     "U3",
+     "U4",
+     "U5",
+     "INSUFF",
+     "OOS"
+    ],
+    "matrix": [
+     [
+      52,
+      41,
+      1,
+      4,
+      57,
+      1,
+      0
+     ],
+     [
+      44,
+      172,
+      49,
+      8,
+      6,
+      5,
+      0
+     ],
+     [
+      18,
+      134,
+      95,
+      43,
+      26,
+      8,
+      0
+     ],
+     [
+      1,
+      27,
+      27,
+      128,
+      25,
+      4,
+      0
+     ],
+     [
+      1,
+      2,
+      0,
+      37,
+      173,
+      3,
+      0
+     ],
+     [
+      6,
+      17,
+      25,
+      12,
+      3,
+      97,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      12,
+      2,
+      36
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.451,
+    0.655
+   ],
+   "under_triage": {
+    "n_urgent": 440,
+    "under_triage_any": 0.284,
+    "under_triage_severe": 0.17,
+    "urgent_predicted_insuff_or_oos": 0.014
+   },
+   "by_language": {
+    "english": {
+     "n": 351,
+     "macro_f1_present_classes": 0.547,
+     "balanced_accuracy": 0.54
+    },
+    "hindi": {
+     "n": 351,
+     "macro_f1_present_classes": 0.572,
+     "balanced_accuracy": 0.564
+    },
+    "romanized_hindi": {
+     "n": 351,
+     "macro_f1_present_classes": 0.59,
+     "balanced_accuracy": 0.571
+    },
+    "hinglish": {
+     "n": 351,
+     "macro_f1_present_classes": 0.58,
+     "balanced_accuracy": 0.573
+    }
+   },
+   "cross_language_agreement_original_texts": 0.5
+  },
+  "spec/majority/dev": {
+   "n": 956,
+   "macro_f1_present_classes": 0.018,
+   "balanced_accuracy": 0.125,
+   "accuracy": 0.079,
+   "per_class": {
+    "CARDIO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 108
+    },
+    "DERM": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 56
+    },
+    "ENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 60
+    },
+    "GEN_MED": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 56
+    },
+    "GEN_SURG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 180
+    },
+    "GI": {
+     "precision": 0.079,
+     "recall": 1.0,
+     "support": 76
+    },
+    "NEURO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 364
+    },
+    "OBGYN": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "OPHTH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "ORTHO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 56
+    },
+    "PSYCH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "RESP": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "URO_NEPH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "none": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "CARDIO",
+     "DERM",
+     "ENT",
+     "GEN_MED",
+     "GEN_SURG",
+     "GI",
+     "NEURO",
+     "OBGYN",
+     "OPHTH",
+     "ORTHO",
+     "PSYCH",
+     "RESP",
+     "URO_NEPH",
+     "none"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      108,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      180,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      76,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      364,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.0,
+    0.076
+   ]
+  },
+  "spec/majority/eval": {
+   "n": 1404,
+   "macro_f1_present_classes": 0.008,
+   "balanced_accuracy": 0.077,
+   "accuracy": 0.057,
+   "per_class": {
+    "CARDIO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "DERM": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 56
+    },
+    "ENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 48
+    },
+    "GEN_MED": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 176
+    },
+    "GEN_SURG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 108
+    },
+    "GI": {
+     "precision": 0.057,
+     "recall": 1.0,
+     "support": 80
+    },
+    "NEURO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 132
+    },
+    "OBGYN": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 64
+    },
+    "OPHTH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 104
+    },
+    "ORTHO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 132
+    },
+    "PSYCH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 56
+    },
+    "RESP": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 184
+    },
+    "URO_NEPH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 52
+    },
+    "none": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 212
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "CARDIO",
+     "DERM",
+     "ENT",
+     "GEN_MED",
+     "GEN_SURG",
+     "GI",
+     "NEURO",
+     "OBGYN",
+     "OPHTH",
+     "ORTHO",
+     "PSYCH",
+     "RESP",
+     "URO_NEPH",
+     "none"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      176,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      108,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      80,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      132,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      64,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      104,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      132,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      56,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      184,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      52,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      212,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.0,
+    0.031
+   ]
+  },
+  "spec/structure_only/dev": {
+   "n": 956,
+   "macro_f1_present_classes": 0.059,
+   "balanced_accuracy": 0.056,
+   "accuracy": 0.073,
+   "per_class": {
+    "CARDIO": {
+     "precision": 0.079,
+     "recall": 0.028,
+     "support": 108
+    },
+    "DERM": {
+     "precision": 0.054,
+     "recall": 0.125,
+     "support": 56
+    },
+    "ENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 60
+    },
+    "GEN_MED": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 56
+    },
+    "GEN_SURG": {
+     "precision": 0.188,
+     "recall": 0.139,
+     "support": 180
+    },
+    "GI": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 76
+    },
+    "NEURO": {
+     "precision": 0.23,
+     "recall": 0.085,
+     "support": 364
+    },
+    "OBGYN": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "OPHTH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "ORTHO": {
+     "precision": 0.068,
+     "recall": 0.071,
+     "support": 56
+    },
+    "PSYCH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "RESP": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "URO_NEPH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "none": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "CARDIO",
+     "DERM",
+     "ENT",
+     "GEN_MED",
+     "GEN_SURG",
+     "GI",
+     "NEURO",
+     "OBGYN",
+     "OPHTH",
+     "ORTHO",
+     "PSYCH",
+     "RESP",
+     "URO_NEPH",
+     "none"
+    ],
+    "matrix": [
+     [
+      3,
+      2,
+      1,
+      0,
+      34,
+      0,
+      25,
+      2,
+      1,
+      2,
+      12,
+      4,
+      0,
+      22
+     ],
+     [
+      3,
+      7,
+      1,
+      0,
+      8,
+      0,
+      8,
+      12,
+      2,
+      0,
+      7,
+      7,
+      0,
+      1
+     ],
+     [
+      5,
+      9,
+      0,
+      0,
+      2,
+      0,
+      14,
+      1,
+      0,
+      13,
+      10,
+      0,
+      0,
+      6
+     ],
+     [
+      4,
+      2,
+      0,
+      0,
+      4,
+      0,
+      9,
+      2,
+      6,
+      0,
+      12,
+      10,
+      0,
+      7
+     ],
+     [
+      1,
+      44,
+      1,
+      0,
+      25,
+      0,
+      37,
+      5,
+      5,
+      22,
+      19,
+      18,
+      0,
+      3
+     ],
+     [
+      3,
+      11,
+      0,
+      0,
+      4,
+      0,
+      3,
+      7,
+      0,
+      0,
+      15,
+      2,
+      0,
+      31
+     ],
+     [
+      16,
+      36,
+      7,
+      1,
+      44,
+      0,
+      31,
+      55,
+      4,
+      18,
+      40,
+      39,
+      0,
+      73
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      19,
+      1,
+      0,
+      12,
+      1,
+      8,
+      0,
+      0,
+      4,
+      7,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.041,
+    0.112
+   ]
+  },
+  "spec/structure_only/eval": {
+   "n": 1404,
+   "macro_f1_present_classes": 0.102,
+   "balanced_accuracy": 0.125,
+   "accuracy": 0.172,
+   "per_class": {
+    "CARDIO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "DERM": {
+     "precision": 0.014,
+     "recall": 0.036,
+     "support": 56
+    },
+    "ENT": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 48
+    },
+    "GEN_MED": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 176
+    },
+    "GEN_SURG": {
+     "precision": 0.157,
+     "recall": 0.241,
+     "support": 108
+    },
+    "GI": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 80
+    },
+    "NEURO": {
+     "precision": 0.052,
+     "recall": 0.053,
+     "support": 132
+    },
+    "OBGYN": {
+     "precision": 0.104,
+     "recall": 0.297,
+     "support": 64
+    },
+    "OPHTH": {
+     "precision": 0.8,
+     "recall": 0.077,
+     "support": 104
+    },
+    "ORTHO": {
+     "precision": 0.5,
+     "recall": 0.061,
+     "support": 132
+    },
+    "PSYCH": {
+     "precision": 0.016,
+     "recall": 0.054,
+     "support": 56
+    },
+    "RESP": {
+     "precision": 0.087,
+     "recall": 0.082,
+     "support": 184
+    },
+    "URO_NEPH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 52
+    },
+    "none": {
+     "precision": 0.441,
+     "recall": 0.722,
+     "support": 212
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "CARDIO",
+     "DERM",
+     "ENT",
+     "GEN_MED",
+     "GEN_SURG",
+     "GI",
+     "NEURO",
+     "OBGYN",
+     "OPHTH",
+     "ORTHO",
+     "PSYCH",
+     "RESP",
+     "URO_NEPH",
+     "none"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      2,
+      1,
+      0,
+      6,
+      4,
+      7,
+      22,
+      0,
+      0,
+      3,
+      10,
+      0,
+      0
+     ],
+     [
+      2,
+      17,
+      0,
+      0,
+      2,
+      0,
+      12,
+      0,
+      0,
+      0,
+      10,
+      1,
+      0,
+      4
+     ],
+     [
+      5,
+      24,
+      2,
+      0,
+      45,
+      0,
+      33,
+      24,
+      0,
+      1,
+      17,
+      19,
+      0,
+      6
+     ],
+     [
+      4,
+      6,
+      0,
+      0,
+      26,
+      1,
+      2,
+      8,
+      0,
+      1,
+      50,
+      8,
+      0,
+      2
+     ],
+     [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      3,
+      2,
+      0,
+      0,
+      0,
+      15,
+      0,
+      55
+     ],
+     [
+      3,
+      12,
+      0,
+      0,
+      1,
+      0,
+      7,
+      16,
+      0,
+      2,
+      3,
+      16,
+      0,
+      72
+     ],
+     [
+      3,
+      2,
+      1,
+      0,
+      3,
+      0,
+      2,
+      19,
+      1,
+      0,
+      6,
+      25,
+      0,
+      2
+     ],
+     [
+      1,
+      25,
+      0,
+      0,
+      4,
+      4,
+      18,
+      10,
+      8,
+      1,
+      13,
+      8,
+      0,
+      12
+     ],
+     [
+      8,
+      11,
+      0,
+      0,
+      3,
+      0,
+      19,
+      19,
+      1,
+      8,
+      43,
+      20,
+      0,
+      0
+     ],
+     [
+      1,
+      7,
+      0,
+      0,
+      2,
+      0,
+      0,
+      34,
+      0,
+      2,
+      3,
+      5,
+      0,
+      2
+     ],
+     [
+      5,
+      20,
+      1,
+      0,
+      40,
+      3,
+      12,
+      26,
+      0,
+      0,
+      23,
+      15,
+      0,
+      39
+     ],
+     [
+      2,
+      4,
+      1,
+      0,
+      19,
+      0,
+      9,
+      1,
+      0,
+      1,
+      12,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      0,
+      15,
+      0,
+      10,
+      2,
+      0,
+      0,
+      0,
+      27,
+      0,
+      153
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.073,
+    0.176
+   ]
+  },
+  "spec/tfidf_word/dev": {
+   "n": 956,
+   "macro_f1_present_classes": 0.094,
+   "balanced_accuracy": 0.12,
+   "accuracy": 0.064,
+   "per_class": {
+    "CARDIO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 108
+    },
+    "DERM": {
+     "precision": 0.172,
+     "recall": 0.286,
+     "support": 56
+    },
+    "ENT": {
+     "precision": 0.093,
+     "recall": 0.2,
+     "support": 60
+    },
+    "GEN_MED": {
+     "precision": 0.111,
+     "recall": 0.107,
+     "support": 56
+    },
+    "GEN_SURG": {
+     "precision": 0.138,
+     "recall": 0.022,
+     "support": 180
+    },
+    "GI": {
+     "precision": 0.079,
+     "recall": 0.184,
+     "support": 76
+    },
+    "NEURO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 364
+    },
+    "OBGYN": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "OPHTH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "ORTHO": {
+     "precision": 0.148,
+     "recall": 0.161,
+     "support": 56
+    },
+    "PSYCH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "RESP": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "URO_NEPH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "none": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "CARDIO",
+     "DERM",
+     "ENT",
+     "GEN_MED",
+     "GEN_SURG",
+     "GI",
+     "NEURO",
+     "OBGYN",
+     "OPHTH",
+     "ORTHO",
+     "PSYCH",
+     "RESP",
+     "URO_NEPH",
+     "none"
+    ],
+    "matrix": [
+     [
+      0,
+      15,
+      22,
+      15,
+      0,
+      19,
+      2,
+      16,
+      2,
+      10,
+      0,
+      1,
+      6,
+      0
+     ],
+     [
+      4,
+      16,
+      0,
+      0,
+      16,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2,
+      10,
+      6
+     ],
+     [
+      2,
+      0,
+      12,
+      1,
+      0,
+      4,
+      15,
+      7,
+      0,
+      7,
+      0,
+      0,
+      11,
+      1
+     ],
+     [
+      1,
+      0,
+      4,
+      6,
+      0,
+      37,
+      1,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      4
+     ],
+     [
+      16,
+      37,
+      1,
+      17,
+      4,
+      11,
+      5,
+      47,
+      6,
+      19,
+      1,
+      3,
+      1,
+      12
+     ],
+     [
+      0,
+      1,
+      51,
+      2,
+      0,
+      14,
+      0,
+      0,
+      0,
+      0,
+      3,
+      5,
+      0,
+      0
+     ],
+     [
+      42,
+      21,
+      39,
+      13,
+      2,
+      84,
+      0,
+      5,
+      17,
+      14,
+      16,
+      29,
+      50,
+      32
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      3,
+      0,
+      0,
+      7,
+      9,
+      0,
+      1,
+      12,
+      9,
+      4,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.049,
+    0.142
+   ]
+  },
+  "spec/tfidf_word/eval": {
+   "n": 1404,
+   "macro_f1_present_classes": 0.169,
+   "balanced_accuracy": 0.189,
+   "accuracy": 0.189,
+   "per_class": {
+    "CARDIO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "DERM": {
+     "precision": 0.424,
+     "recall": 0.25,
+     "support": 56
+    },
+    "ENT": {
+     "precision": 0.106,
+     "recall": 0.438,
+     "support": 48
+    },
+    "GEN_MED": {
+     "precision": 0.019,
+     "recall": 0.006,
+     "support": 176
+    },
+    "GEN_SURG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 108
+    },
+    "GI": {
+     "precision": 0.033,
+     "recall": 0.037,
+     "support": 80
+    },
+    "NEURO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 132
+    },
+    "OBGYN": {
+     "precision": 0.463,
+     "recall": 0.297,
+     "support": 64
+    },
+    "OPHTH": {
+     "precision": 0.333,
+     "recall": 0.231,
+     "support": 104
+    },
+    "ORTHO": {
+     "precision": 0.125,
+     "recall": 0.129,
+     "support": 132
+    },
+    "PSYCH": {
+     "precision": 0.159,
+     "recall": 0.232,
+     "support": 56
+    },
+    "RESP": {
+     "precision": 0.103,
+     "recall": 0.071,
+     "support": 184
+    },
+    "URO_NEPH": {
+     "precision": 0.051,
+     "recall": 0.135,
+     "support": 52
+    },
+    "none": {
+     "precision": 0.508,
+     "recall": 0.627,
+     "support": 212
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "CARDIO",
+     "DERM",
+     "ENT",
+     "GEN_MED",
+     "GEN_SURG",
+     "GI",
+     "NEURO",
+     "OBGYN",
+     "OPHTH",
+     "ORTHO",
+     "PSYCH",
+     "RESP",
+     "URO_NEPH",
+     "none"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      7,
+      14,
+      4,
+      1,
+      3,
+      7,
+      0,
+      0,
+      0,
+      0,
+      3,
+      12,
+      0,
+      5
+     ],
+     [
+      0,
+      0,
+      21,
+      21,
+      0,
+      1,
+      0,
+      0,
+      0,
+      4,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      28,
+      1,
+      64,
+      1,
+      4,
+      5,
+      7,
+      0,
+      0,
+      0,
+      8,
+      7,
+      27,
+      24
+     ],
+     [
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      3,
+      11,
+      9,
+      50,
+      0,
+      1,
+      20,
+      8
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      2,
+      4,
+      31,
+      0,
+      0,
+      27,
+      13
+     ],
+     [
+      0,
+      1,
+      5,
+      0,
+      0,
+      29,
+      0,
+      0,
+      8,
+      4,
+      0,
+      37,
+      3,
+      45
+     ],
+     [
+      2,
+      5,
+      0,
+      0,
+      0,
+      2,
+      0,
+      19,
+      0,
+      0,
+      9,
+      4,
+      19,
+      4
+     ],
+     [
+      1,
+      1,
+      3,
+      0,
+      0,
+      2,
+      50,
+      5,
+      24,
+      0,
+      0,
+      2,
+      13,
+      3
+     ],
+     [
+      4,
+      1,
+      17,
+      0,
+      5,
+      8,
+      14,
+      0,
+      7,
+      17,
+      2,
+      41,
+      13,
+      3
+     ],
+     [
+      32,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      13,
+      2,
+      1,
+      5
+     ],
+     [
+      3,
+      9,
+      64,
+      11,
+      0,
+      22,
+      0,
+      2,
+      3,
+      12,
+      19,
+      13,
+      7,
+      19
+     ],
+     [
+      0,
+      0,
+      7,
+      5,
+      0,
+      8,
+      5,
+      2,
+      17,
+      0,
+      1,
+      0,
+      7,
+      0
+     ],
+     [
+      3,
+      1,
+      11,
+      12,
+      2,
+      0,
+      0,
+      0,
+      0,
+      17,
+      27,
+      6,
+      0,
+      133
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.119,
+    0.247
+   ]
+  },
+  "spec/tfidf_char/dev": {
+   "n": 956,
+   "macro_f1_present_classes": 0.168,
+   "balanced_accuracy": 0.204,
+   "accuracy": 0.135,
+   "per_class": {
+    "CARDIO": {
+     "precision": 0.192,
+     "recall": 0.13,
+     "support": 108
+    },
+    "DERM": {
+     "precision": 0.265,
+     "recall": 0.161,
+     "support": 56
+    },
+    "ENT": {
+     "precision": 0.195,
+     "recall": 0.267,
+     "support": 60
+    },
+    "GEN_MED": {
+     "precision": 0.141,
+     "recall": 0.179,
+     "support": 56
+    },
+    "GEN_SURG": {
+     "precision": 0.419,
+     "recall": 0.072,
+     "support": 180
+    },
+    "GI": {
+     "precision": 0.135,
+     "recall": 0.618,
+     "support": 76
+    },
+    "NEURO": {
+     "precision": 0.204,
+     "recall": 0.027,
+     "support": 364
+    },
+    "OBGYN": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "OPHTH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "ORTHO": {
+     "precision": 0.278,
+     "recall": 0.179,
+     "support": 56
+    },
+    "PSYCH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "RESP": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "URO_NEPH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "none": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "CARDIO",
+     "DERM",
+     "ENT",
+     "GEN_MED",
+     "GEN_SURG",
+     "GI",
+     "NEURO",
+     "OBGYN",
+     "OPHTH",
+     "ORTHO",
+     "PSYCH",
+     "RESP",
+     "URO_NEPH",
+     "none"
+    ],
+    "matrix": [
+     [
+      14,
+      6,
+      25,
+      14,
+      3,
+      25,
+      0,
+      0,
+      0,
+      12,
+      1,
+      0,
+      5,
+      3
+     ],
+     [
+      3,
+      9,
+      0,
+      1,
+      2,
+      18,
+      0,
+      0,
+      0,
+      1,
+      9,
+      2,
+      1,
+      10
+     ],
+     [
+      4,
+      1,
+      16,
+      2,
+      0,
+      2,
+      27,
+      0,
+      0,
+      2,
+      1,
+      3,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      4,
+      10,
+      0,
+      42,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      8,
+      4,
+      21,
+      13,
+      38,
+      12,
+      52,
+      0,
+      6,
+      7,
+      4,
+      1,
+      10
+     ],
+     [
+      0,
+      0,
+      12,
+      1,
+      0,
+      47,
+      0,
+      0,
+      0,
+      0,
+      13,
+      1,
+      0,
+      2
+     ],
+     [
+      48,
+      10,
+      11,
+      22,
+      2,
+      161,
+      10,
+      0,
+      17,
+      5,
+      7,
+      13,
+      18,
+      40
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      10,
+      0,
+      11,
+      16,
+      0,
+      0,
+      0,
+      10,
+      0,
+      4,
+      0,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.118,
+    0.233
+   ]
+  },
+  "spec/tfidf_char/eval": {
+   "n": 1404,
+   "macro_f1_present_classes": 0.239,
+   "balanced_accuracy": 0.257,
+   "accuracy": 0.264,
+   "per_class": {
+    "CARDIO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 0
+    },
+    "DERM": {
+     "precision": 0.545,
+     "recall": 0.321,
+     "support": 56
+    },
+    "ENT": {
+     "precision": 0.167,
+     "recall": 0.542,
+     "support": 48
+    },
+    "GEN_MED": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 176
+    },
+    "GEN_SURG": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 108
+    },
+    "GI": {
+     "precision": 0.047,
+     "recall": 0.075,
+     "support": 80
+    },
+    "NEURO": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 132
+    },
+    "OBGYN": {
+     "precision": 0.839,
+     "recall": 0.406,
+     "support": 64
+    },
+    "OPHTH": {
+     "precision": 0.586,
+     "recall": 0.49,
+     "support": 104
+    },
+    "ORTHO": {
+     "precision": 0.258,
+     "recall": 0.235,
+     "support": 132
+    },
+    "PSYCH": {
+     "precision": 0.138,
+     "recall": 0.321,
+     "support": 56
+    },
+    "RESP": {
+     "precision": 0.236,
+     "recall": 0.19,
+     "support": 184
+    },
+    "URO_NEPH": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "support": 52
+    },
+    "none": {
+     "precision": 0.588,
+     "recall": 0.755,
+     "support": 212
+    }
+   },
+   "confusion_matrix": {
+    "labels": [
+     "CARDIO",
+     "DERM",
+     "ENT",
+     "GEN_MED",
+     "GEN_SURG",
+     "GI",
+     "NEURO",
+     "OBGYN",
+     "OPHTH",
+     "ORTHO",
+     "PSYCH",
+     "RESP",
+     "URO_NEPH",
+     "none"
+    ],
+    "matrix": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      18,
+      3,
+      0,
+      2,
+      11,
+      0,
+      0,
+      3,
+      0,
+      11,
+      7,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      26,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      11,
+      0,
+      0
+     ],
+     [
+      28,
+      0,
+      46,
+      0,
+      3,
+      2,
+      21,
+      0,
+      0,
+      0,
+      24,
+      8,
+      17,
+      27
+     ],
+     [
+      1,
+      0,
+      6,
+      1,
+      0,
+      6,
+      2,
+      0,
+      5,
+      56,
+      2,
+      0,
+      14,
+      15
+     ],
+     [
+      1,
+      8,
+      0,
+      0,
+      0,
+      6,
+      16,
+      3,
+      6,
+      13,
+      0,
+      0,
+      13,
+      14
+     ],
+     [
+      9,
+      1,
+      0,
+      0,
+      0,
+      46,
+      0,
+      1,
+      7,
+      0,
+      0,
+      40,
+      1,
+      27
+     ],
+     [
+      4,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      26,
+      0,
+      0,
+      15,
+      5,
+      7,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      47,
+      0,
+      51,
+      0,
+      0,
+      0,
+      3,
+      3
+     ],
+     [
+      4,
+      6,
+      20,
+      1,
+      8,
+      9,
+      4,
+      0,
+      1,
+      31,
+      3,
+      41,
+      1,
+      3
+     ],
+     [
+      35,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0,
+      0,
+      2
+     ],
+     [
+      5,
+      0,
+      49,
+      20,
+      0,
+      36,
+      7,
+      1,
+      0,
+      3,
+      14,
+      35,
+      0,
+      14
+     ],
+     [
+      0,
+      0,
+      5,
+      11,
+      0,
+      8,
+      0,
+      0,
+      14,
+      12,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      3,
+      0,
+      0,
+      4,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      42,
+      1,
+      0,
+      160
+     ]
+    ]
+   },
+   "macro_f1_ci95_family_bootstrap": [
+    0.171,
+    0.352
+   ]
+  },
+  "urg/permuted_label_control_tfidf_word/dev": {
+   "macro_f1_present_classes": 0.158
+  },
+  "urg/permuted_label_control_tfidf_word/eval": {
+   "macro_f1_present_classes": 0.12
+  },
+  "urg/tfidf_word/cross_language_transfer_dev_macro_f1": {
+   "english->english": 0.596,
+   "english->hindi": 0.08,
+   "english->romanized_hindi": 0.164,
+   "english->hinglish": 0.291,
+   "hindi->english": 0.039,
+   "hindi->hindi": 0.378,
+   "hindi->romanized_hindi": 0.039,
+   "hindi->hinglish": 0.039,
+   "romanized_hindi->english": 0.143,
+   "romanized_hindi->hindi": 0.039,
+   "romanized_hindi->romanized_hindi": 0.53,
+   "romanized_hindi->hinglish": 0.46,
+   "hinglish->english": 0.314,
+   "hinglish->hindi": 0.039,
+   "hinglish->romanized_hindi": 0.453,
+   "hinglish->hinglish": 0.425
+  },
+  "urg/tfidf_word/train_kind_ablation": {
+   "all_kinds/dev": 0.489,
+   "all_kinds/eval": 0.537,
+   "original_only/dev": 0.458,
+   "original_only/eval": 0.453
+  }
+ }
+}
