@@ -224,3 +224,46 @@ def test_evidence_library_lists_real_files_and_flags_missing():
     at = page("I. Evidence library")
     at.selectbox(key="ev_file").set_value("reports/final_submission/XLMR_LIMITATIONS.md").run()
     assert not at.exception
+
+
+# ----------------------------------------------------------------------------------------- AI-assisted layer
+def test_explainer_reads_real_model_coefficients():
+    from prototype import ai_assist
+    tf = hx_demo.HXBaseline()
+    ex = ai_assist.explain_tfidf(tf.m["urgency"], "my father is not breathing and his lips are blue")
+    assert ex["label"] in ai_assist.LABELS and ex["for"]
+    assert ai_assist.explain_tfidf(tf.m["urgency"], "zzzz qqqq")["for"] == []
+
+
+def test_second_opinion_needs_consent_validates_and_never_calms():
+    from prototype import ai_assist as A
+    calls = []
+    fake = lambda t: calls.append(t) or '{"urgency": "U1", "reason": "says not breathing"}'
+    assert A.second_opinion("x", False, call=fake)["ok"] is False and not calls          # no consent, no request
+    assert A.second_opinion("x", True, call=fake)["urgency"] == "U1" and len(calls) == 1
+    for bad in ("not json", '{"urgency": "U9", "reason": "x"}', '{"urgency": "U1"}', '{"urgency": "U1", "reason": "' + "w " * 60 + '"}'):
+        assert A.second_opinion("x", True, call=lambda t, b=bad: b)["ok"] is False
+    boom = lambda t: (_ for _ in ()).throw(RuntimeError("down"))
+    assert A.second_opinion("x", True, call=boom) == {"ok": False, "error": "RuntimeError"}
+    calm = {"ok": True, "urgency": "U5", "reason": "x"}
+    assert A.cautious_reading(["U2"], [], calm)["label"] == "U2"                         # calmer opinion cannot lower
+    assert A.cautious_reading(["U4"], [], {"ok": True, "urgency": "U1", "reason": "x"})["label"] == "U1"
+    assert A.cautious_reading(["U5"], ["chest pain"], None) == {"label": "U1", "source": "safety screen"}
+
+
+def test_demo_shows_explainer_and_hides_second_opinion_without_key(monkeypatch):
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    at = run("my father is not breathing and his lips are blue")
+    assert not at.exception and any("AI-assisted explanation" in s.value for s in at.subheader)
+    assert "Cautious reading: U1" in md(at) and not [c for c in at.checkbox if c.key == "so_consent"]
+
+
+def test_demo_second_opinion_with_fake_provider(monkeypatch):
+    from prototype import ai_assist as A
+    monkeypatch.setenv("GEMINI_API_KEY", "dummy-not-a-real-key")
+    calls = []
+    monkeypatch.setattr(A, "_call_provider", lambda t, timeout=20: calls.append(t) or '{"urgency": "U1", "reason": "chest pain mentioned"}')
+    at = run("mere pita ko seene me dard hai")
+    assert not calls                                                                      # key set, no consent -> no request
+    at.checkbox(key="so_consent").set_value(True).run()
+    assert len(calls) == 1 and "External model says **U1**" in md(at) and "Cautious reading: U1" in md(at)

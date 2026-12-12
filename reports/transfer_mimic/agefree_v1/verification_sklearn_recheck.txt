@@ -1,3 +1,0 @@
-concat_mt s0: sklearn macro-F1 0.3645, crit recall 0.0614, crit precision 0.5191, under-triage 0.7590; matches summary: True
-proposed_mt s1: sklearn macro-F1 0.3984, crit recall 0.0989, crit precision 0.5812, under-triage 0.6837; matches summary: True
-text_mt s2: sklearn macro-F1 0.3496, crit recall 0.0632, crit precision 0.3112, under-triage 0.8001; matches summary: True

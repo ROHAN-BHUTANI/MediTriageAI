@@ -9,6 +9,7 @@ A small web app that shows how a triage-text pipeline works. It is a **research 
 | `workbench/` | `data.py` (artifact loaders), `inventory.py` (live artifact catalogue), `pages_research.py` (sections A-F, H, I), `demo.py` (section G), `ui.py` (styling, charts) |
 | `hx_demo.py` | TF-IDF + logistic-regression model (urgency and specialist category), trained on synthetic HX data |
 | `xlmr_urgency.py` | Loads the fine-tuned XLM-R urgency model from the research experiment, only if its weights file is present and matches the recorded SHA-256 |
+| `ai_assist.py` | AI-assisted layer: offline TF-IDF explainer (word contributions) and an optional Gemini second opinion (key in `GEMINI_API_KEY`, consent required, only escalates caution) |
 | `safety.py` | Input validation and the rule-based red-flag keyword screen |
 | `response_enhancer.py` | Plain-language explanation: templates in English, Hindi, Hinglish, plus an optional external API step |
 | `engine.py`, `ai_layer.py`, `normalization_experiment.py` | Earlier helper code. The app no longer uses them (`engine.py` loads an untrained step-0 checkpoint from an earlier phase) |

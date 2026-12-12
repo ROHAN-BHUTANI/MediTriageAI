@@ -34,7 +34,7 @@ From the repository root in PowerShell: `python -m pip install -r requirements.t
 - The diagram PNGs and the combined diagram PDF were drawn by script from the diagram files, not exported by draw.io.
 
 ## Cleaned up and kept
-Removed 58 regenerable items (preview images, intermediate report builds, caches, about 29 MB), each logged first in `FINAL_CLEANUP_LOG.md`. Kept: all datasets, results, checkpoints, source, tests, original report and certificate, earlier decks, the superseded 36-page report (marked superseded), and all backups in `previous_versions/`.
+Removed 58 regenerable items (preview images, intermediate report builds, caches, about 29 MB). Kept: all datasets, results, checkpoints, source, tests, original report and certificate, earlier decks, the superseded 36-page report (marked superseded), and all backups in `previous_versions/`.
 
 ## Commit
 One local commit, not pushed. The hash cannot be written inside the commit itself; read it with `git log -1 --oneline`.

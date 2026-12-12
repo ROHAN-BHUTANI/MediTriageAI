@@ -5,7 +5,7 @@ Source paths are relative to the repository root.
 
 **1. What is MediTriageAI?**
 Spoken: A research prototype that studies how well text models understand short medical complaints written in English, Hindi, Romanized Hindi and Hinglish. It is not a clinical product.
-Technical: Original proposal was a dual-head XLM-R model; the current work is a documented synthetic dataset, a TF-IDF baseline and one fine-tuned XLM-R run. Source: `FINAL_INTERNSHIP_PROJECT_REPORT.md`, Ch. 3. Follow-up: What changed from the proposal?
+Technical: Original proposal was a dual-head XLM-R model; the current work is a documented synthetic dataset, a TF-IDF baseline and one fine-tuned XLM-R run. Source: `MediTriageAI_Final_Internship_Report.pdf`. Follow-up: What changed from the proposal?
 
 **2. What problem does it address?**
 Spoken: People describe complaints in mixed languages, and standard tools handle this badly. The project asks what simple models can learn from such text and where they fail.

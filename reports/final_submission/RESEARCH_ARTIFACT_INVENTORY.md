@@ -66,7 +66,7 @@ Present: **60 / 61**
 | `reports/final_submission/final_package/CLAIMS_AND_EVIDENCE_MATRIX.md` | md | yes | 7.4 | research report | yes | n/a |
 | `reports/final_submission/final_package/DEMO_COMMANDS.md` | md | yes | 3.6 | research report | yes | n/a |
 | `reports/final_submission/SETUP_AND_RUN_GUIDE.md` | md | yes | 2.7 | research report | yes | n/a |
-| `README.md` | md | yes | 8.7 | research report | yes | n/a |
+| `README.md` | md | yes | 5.1 | research report | yes | n/a |
 
 ## Notes
 

@@ -25,7 +25,7 @@ Legend: IMPLEMENTED / PARTIALLY IMPLEMENTED / DEMONSTRATION ONLY / NOT IMPLEMENT
 | English complaint + vitals → ESI probabilities, P(critical), conformal flag | IMPLEMENTED | trained LightGBM; live API calls this session (200 / 422 / 400) |
 | Hinglish/Hindi re-rendering stress test | DEMONSTRATION ONLY | lexicon rendering of the English input, not native-language understanding; lexicon unreviewed |
 | 3-D embedding map, neighbour search | IMPLEMENTED | `/api/map`, `/api/search` (aggregates; local artifacts from credentialed data stay local) |
-| React UI | PARTIALLY IMPLEMENTED | built `frontend/dist` served at `/`; visual check recorded in FINAL_VERIFICATION_REPORT.md |
+| React UI | PARTIALLY IMPLEMENTED | built `frontend/dist` served at `/`; visual check recorded in FINAL_API_RUNTIME_VERIFICATION.md in final_package |
 | Auth, HTTPS, logging policy, rate limits | NOT IMPLEMENTED | localhost-only use |
 | Clinical validation / deployment | NOT IMPLEMENTED | not claimed |
 

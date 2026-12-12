@@ -7,7 +7,7 @@ import time
 
 import streamlit as st
 
-from prototype import hx_demo, safety, xlmr_urgency, response_enhancer as RE
+from prototype import ai_assist, hx_demo, safety, xlmr_urgency, response_enhancer as RE
 from prototype.workbench.ui import chip
 
 SAMPLES = {  # illustrative text written for this demo; not taken from any dataset and not real patients
@@ -224,6 +224,39 @@ def live_demo():
             st.warning(res["llm_error"])
         if not RE.invariants_hold(ctx, res):
             st.error("The explanation failed its safety check and is not trustworthy. Use the safety screen and the model estimates above only.")
+    st.subheader("5. AI-assisted explanation and second opinion")
+    st.caption("Explanation of the model is always available offline. The second opinion is optional, comes from an external model, and is shown beside the trained models. It can only make the reading more cautious, never calmer.")
+    if tf and not short:
+        ex = ai_assist.explain_tfidf(tf.m["urgency"], text)
+        with st.container(border=True):
+            st.markdown(f"**Why the TF-IDF model leaned towards {html.escape(str(ex['label']))}** (offline, read from the model's own coefficients)")
+            if ex["for"] or ex["against"]:
+                c1, c2 = st.columns(2)
+                c1.markdown("Pushed towards this class")
+                c1.code("\n".join(f"{t}  ({w:+.3f})" for t, w in ex["for"]) or "none")
+                c2.markdown("Pushed away from this class")
+                c2.code("\n".join(f"{t}  ({w:+.3f})" for t, w in ex["against"]) or "none")
+            st.caption(ex["note"])
+    opinion = None
+    with st.container(border=True):
+        st.markdown("**Second opinion (optional, external model)**")
+        if not ai_assist.provider_available():
+            st.caption("Not configured. To enable it, set the environment variable GEMINI_API_KEY before starting the app. The key is never stored by the app. Nothing is sent without your consent below.")
+        elif short:
+            st.caption("The text is too short to send.")
+        else:
+            st.caption("Sends only this complaint text to Google's Gemini service and may cost money. Use synthetic text only. The live call has not been tested in this repository.")
+            if st.checkbox("I agree to send this synthetic text to the external service", key="so_consent"):
+                opinion = ai_assist.second_opinion(text, True)
+                if opinion["ok"]:
+                    st.markdown(f"External model says **{html.escape(opinion['urgency'])}**: {html.escape(opinion['reason'])}")
+                else:
+                    st.warning("The second opinion is unavailable (" + opinion["error"] + "). Nothing was changed.")
+    labs = [m for m in ((tfp["urgency"]["top"] if tfp and not tfp["urgency"]["abstained"] else None), (xl["top"] if xl else None)) if m]
+    cr = ai_assist.cautious_reading(labs, flags, opinion)
+    if cr["label"]:
+        st.markdown(f"<div class='mt-stage'><b>Cautious reading: {html.escape(cr['label'])}</b> (most urgent of the available views, set by the {html.escape(cr['source'])}). "
+                    "This only escalates. It is a research heuristic, not a validated decision.</div>", unsafe_allow_html=True)
     with st.expander("How this pipeline works"):
         st.markdown("1. Validate input (not empty, at most 500 characters, contains letters; under 3 words gets no estimate). 2. Detect script. 3. Estimate urgency with the TF-IDF model (and XLM-R if enabled). "
                     "4. Run the keyword safety screen separately. 5. Restate the results in plain language from fixed templates. Nothing in step 5 can change steps 3 or 4.")
