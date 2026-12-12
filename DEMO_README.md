@@ -1,5 +1,8 @@
 # MediTriageAI — demo README (Streamlit HX research prototype)
 
+> **Interface update (12 December 2026, after submission).** `prototype/app.py` was redesigned: one Analyze button, a separate safety screen, side-by-side TF-IDF and fine-tuned XLM-R estimates (XLM-R only if its weights file is present), the explanation, a status table and information tabs. The untrained step-0 transformer tabs (Prediction, Tokens, Embeddings, Model info) were removed. The tab names and the five tested cases below describe the earlier layout; the model behaviour and the safety rules are unchanged. See `prototype/README.md`.
+
+
 **Research demonstration. Not a medical device, not clinically validated, not a triage decision.** Use only synthetic or illustrative text. The previous version is kept at `docs/legacy/DEMO_README_pre_closure.md`. Full script: `reports/final_submission/DEMO_SCRIPT.md`.
 
 ## Launch (PowerShell, repo root; start 10 minutes early — first load ≈ 20 s)

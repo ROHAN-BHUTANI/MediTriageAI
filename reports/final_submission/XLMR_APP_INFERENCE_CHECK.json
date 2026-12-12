@@ -1,0 +1,13 @@
+{
+ "checkpoint_sha256": "be8086677b83c02a35fe0f7b649bef3ee81e39bc68892d2bfe851c5308246372",
+ "step": 12,
+ "eval": {
+  "documents_checked": 117,
+  "agree_with_stored_prediction": 117
+ },
+ "dev": {
+  "documents_checked": 80,
+  "agree_with_stored_prediction": 80
+ },
+ "seconds": 19
+}

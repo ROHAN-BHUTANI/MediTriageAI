@@ -5,11 +5,13 @@ A small web app that shows how a triage-text pipeline works. It is a **research 
 ## What is here
 | File | Purpose |
 |---|---|
-| `app.py` | The Streamlit interface (tabs, input checks, results) |
-| `engine.py` | Loads the TF-IDF model and the XLM-R tokenizer and runs inference |
+| `app.py` | Streamlit **research workbench**: sidebar navigation to sections A-I (overview, dataset, baselines, XLM-R lab, embeddings, architecture, live demo, error analysis, evidence library) |
+| `workbench/` | `data.py` (artifact loaders), `inventory.py` (live artifact catalogue), `pages_research.py` (sections A-F, H, I), `demo.py` (section G), `ui.py` (styling, charts) |
+| `hx_demo.py` | TF-IDF + logistic-regression model (urgency and specialist category), trained on synthetic HX data |
+| `xlmr_urgency.py` | Loads the fine-tuned XLM-R urgency model from the research experiment, only if its weights file is present and matches the recorded SHA-256 |
 | `safety.py` | Input validation and the rule-based red-flag keyword screen |
-| `response_enhancer.py` | "AI-assisted Response Explanation": templates in English, Hindi, Hinglish, plus an optional API step |
-| `ai_layer.py`, `hx_demo.py`, `normalization_experiment.py` | Earlier helper code kept for the demo |
+| `response_enhancer.py` | Plain-language explanation: templates in English, Hindi, Hinglish, plus an optional external API step |
+| `engine.py`, `ai_layer.py`, `normalization_experiment.py` | Earlier helper code. The app no longer uses them (`engine.py` loads an untrained step-0 checkpoint from an earlier phase) |
 | `artifacts/` | The saved TF-IDF model (`hx_tfidf_baseline.joblib`); rebuild with `python scripts/hx/exp_baselines_s2.py` |
 
 ## Run
@@ -21,16 +23,22 @@ python -m streamlit run prototype/app.py --server.port 8791 --server.address loc
 
 Open http://localhost:8791. Port 8765 belongs to another application.
 
-## What you will see
-- **Research demo tab:** urgency estimate and specialist group from the TF-IDF model, plus a separate red-flag banner from keyword rules. Short or invalid input is refused.
-- **Response explanation:** five short sections (understanding, estimate, how it was produced, safety warning, uncertainty). It never changes the estimate or the warning.
-- **Other tabs (tokens, embeddings, prediction):** use an **untrained** XLM-R checkpoint (step 0). They show mechanics only. Do not read their output as a prediction.
+## Evidence rule
+Every number and chart in the workbench is read from a project artifact (`results/`, `reports/`, `data/`) or is a labelled calculation from one. A missing artifact is shown as unavailable. Real embedding rows come from `reports/final_submission/workbench/legacy_step0_embedding_rows.npz` (made by `scripts/extract_embedding_vectors.py` from the untrained step-0 checkpoint). The artifact catalogue is `reports/final_submission/RESEARCH_ARTIFACT_INVENTORY.md` (`python scripts/build_artifact_inventory.py`).
 
-## Requirements
-Python 3.12 and `requirements.txt`. The transformer tabs need the XLM-R tokenizer in the local Hugging Face cache (one online download on a new machine) and the checkpoint `results/xlm_roberta_large/checkpoint.pt`.
+## What is ML and what is not
+| Part | Type |
+|---|---|
+| TF-IDF baseline | Trained ML model (synthetic data). Needs `prototype/artifacts/hx_tfidf_baseline.joblib` |
+| XLM-R fine-tuned | Trained ML model. Needs `results/xlmr_base_hx_urgency/best_checkpoint.pt` (about 1.1 GB, **not stored in Git**). If the file is missing the app says "Not available" and shows no XLM-R output |
+| Safety screen | Hand-written keyword rules. Not ML, not validated |
+| Explanation | Fixed templates. An optional external AI step needs `MEDITRIAGE_AI_API_KEY` **and** a consent tick. It has not been tested with a live key |
 
-## Optional API step
-Off by default. It needs the environment variable `MEDITRIAGE_AI_API_KEY` and a consent tick in the interface. It is **unverified** with a real key. Never enter real patient data.
+The XLM-R model needs the `xlm-roberta-base` tokenizer in the local Hugging Face cache (one online download on a new machine). Set `MEDITRIAGE_XLMR_CKPT` to use a weights file stored elsewhere.
+
+## Tests
+`python -m pytest tests/test_app_ui.py tests/test_response_enhancer.py tests/test_prototype_safety.py tests/test_hx_pilot.py tests/test_hx_gate4b.py -q`.
+`python scripts/xlmr/verify_app_inference.py` checks that the app's XLM-R wrapper reproduces the stored experiment predictions.
 
 ## Limits
-Trained on synthetic data; the model can under-triage; the keyword screen is not validated; Hindi and Hinglish templates are not native-reviewed. See [the root README](../README.md).
+Trained on synthetic data; the models can under-triage; the keyword screen is not validated; Hindi and Hinglish templates are not native-reviewed. See [the root README](../README.md).
