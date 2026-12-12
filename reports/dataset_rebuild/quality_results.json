@@ -1,0 +1,249 @@
+{
+ "n_scenarios": 367,
+ "n_variant_texts": 1468,
+ "schema_errors": 0,
+ "exact_duplicates": {
+  "english": {
+   "duplicate_texts": 0,
+   "scenarios_involved": 0
+  },
+  "hindi": {
+   "duplicate_texts": 0,
+   "scenarios_involved": 0
+  },
+  "romanized_hindi": {
+   "duplicate_texts": 0,
+   "scenarios_involved": 0
+  },
+  "hinglish": {
+   "duplicate_texts": 0,
+   "scenarios_involved": 0
+  }
+ },
+ "near_duplicate_pairs_across_families": 0,
+ "near_duplicate_pairs_crossing_splits": 0,
+ "within_family_mean_jaccard": 0.312,
+ "within_family_pairs_ge_0.85": 0,
+ "templates": {
+  "unique_scenario_cores": 172,
+  "concept_families": 86,
+  "scenarios_per_core_max": 3,
+  "top_english_first_clause": [
+   [
+    "Good morning",
+    67
+   ],
+   [
+    "Please help",
+    57
+   ],
+   [
+    "Hi",
+    52
+   ]
+  ],
+  "note": "Pilot is compositional: ~2 authored phrasings per concept family; diversity is limited and must be disclosed"
+ },
+ "script_inconsistent_scenarios": 0,
+ "structural_translation_mismatches": 0,
+ "translation_embedding_check": {
+  "hindi": {
+   "mean_cos_to_english": 0.771,
+   "below_threshold": 7
+  },
+  "romanized_hindi": {
+   "mean_cos_to_english": 0.11,
+   "below_threshold": 362
+  },
+  "hinglish": {
+   "mean_cos_to_english": 0.43,
+   "below_threshold": 245
+  },
+  "_caveat": "paraphrase-multilingual-MiniLM-L12-v2 is a weak proxy: it is trained on Devanagari/English, not Romanized Hindi. A pass is not proof of equivalence. Flags are emitted for Hindi only; Romanized/Hinglish cosines are informational and low by construction of the proxy."
+ },
+ "label_inconsistencies": 0,
+ "identical_text_conflicting_labels": 0,
+ "balance": {
+  "urgency": {
+   "U1": 40,
+   "U2": 76,
+   "U3": 88,
+   "U4": 71,
+   "U5": 60,
+   "INSUFFICIENT": 24,
+   "OUT_OF_SCOPE": 8
+  },
+  "specialist": {
+   "RESP": 27,
+   "NEURO": 46,
+   "GEN_SURG": 30,
+   "ENT": 27,
+   "PSYCH": 21,
+   "GEN_MED": 30,
+   "OBGYN": 17,
+   "CARDIO": 20,
+   "GI": 33,
+   "ORTHO": 24,
+   "OPHTH": 17,
+   "URO_NEPH": 22,
+   "DERM": 21,
+   "none": 32
+  },
+  "split": {
+   "train": 216,
+   "test": 47,
+   "dev": 57,
+   "challenge": 47
+  },
+  "uncertain_flag": {
+   "false": 305,
+   "true": 62
+  },
+  "families": 86,
+  "urgency_x_split": {
+   "train": {
+    "U1": 24,
+    "U2": 44,
+    "U3": 57,
+    "U4": 41,
+    "U5": 36,
+    "none": 14
+   },
+   "dev": {
+    "U1": 8,
+    "U2": 12,
+    "U3": 13,
+    "U4": 10,
+    "U5": 8,
+    "none": 6
+   },
+   "test": {
+    "U1": 4,
+    "U2": 10,
+    "U3": 9,
+    "U4": 10,
+    "U5": 8,
+    "none": 6
+   },
+   "challenge": {
+    "U1": 4,
+    "U2": 10,
+    "U3": 9,
+    "U4": 10,
+    "U5": 8,
+    "none": 6
+   }
+  },
+  "note": "Stratified by design; not real-world prevalence. Scenario counts per class are scenarios, not independent concepts (see families)."
+ },
+ "families_crossing_splits": 0,
+ "identical_text_across_splits": 0,
+ "challenge_used_for_fitting": false,
+ "unnatural_heuristic_flags": 0,
+ "shortcut_tokens_purity_ge_0.9": [
+  [
+   "achanak",
+   "U2",
+   0.91,
+   22
+  ],
+  [
+   "karwana",
+   "U5",
+   1.0,
+   14
+  ],
+  [
+   "routine",
+   "U5",
+   1.0,
+   14
+  ],
+  [
+   "chahiye",
+   "U5",
+   1.0,
+   14
+  ],
+  [
+   "back",
+   "U3",
+   1.0,
+   12
+  ],
+  [
+   "advice",
+   "U5",
+   1.0,
+   12
+  ],
+  [
+   "badhta",
+   "U3",
+   1.0,
+   10
+  ],
+  [
+   "dheere",
+   "U3",
+   1.0,
+   10
+  ],
+  [
+   "up",
+   "U5",
+   1.0,
+   10
+  ],
+  [
+   "saalon",
+   "U5",
+   1.0,
+   10
+  ],
+  [
+   "lower",
+   "U3",
+   1.0,
+   9
+  ],
+  [
+   "knee",
+   "U4",
+   1.0,
+   8
+  ],
+  [
+   "week",
+   "U4",
+   1.0,
+   8
+  ],
+  [
+   "baare",
+   "U5",
+   1.0,
+   8
+  ]
+ ],
+ "bow_diagnostic_hinglish_text": {
+  "urgency": {
+   "dev_accuracy": 0.561,
+   "dev_macro_f1": 0.472,
+   "majority_dev_accuracy": 0.228
+  },
+  "specialist": {
+   "dev_accuracy": 0.105,
+   "dev_macro_f1": 0.1,
+   "majority_dev_accuracy": 0.0
+  },
+  "note": "Diagnostic of shortcut/learnability only (train->dev, unseen concept families). Not a model result; test/challenge not used."
+ },
+ "length_urgency_pearson": 0.126,
+ "automated_qa": {
+  "passed": 367
+ },
+ "flag_counts": {
+  "low_translation_cos": 7
+ }
+}

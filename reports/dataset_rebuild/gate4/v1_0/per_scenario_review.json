@@ -1,0 +1,2314 @@
+{
+"HX-P1-0000": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0001": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0002": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0003": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0004": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0005": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0006": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0007": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0008": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0009": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0010": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0011": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0012": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0013": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0014": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0015": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0016": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0017": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0018": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0019": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0020": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0021": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0022": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0023": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0024": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0025": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0026": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0027": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0028": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0029": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0030": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0031": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0032": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": "child"
+},
+"HX-P1-0033": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": "child"
+},
+"HX-P1-0034": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0035": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0036": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0037": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0038": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0039": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0040": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0041": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0042": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0043": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0044": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0045": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0046": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0047": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0048": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0049": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0050": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0051": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0052": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0053": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0054": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0055": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0056": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0057": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0058": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0059": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0060": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0061": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0062": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0063": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0064": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"anchor_missing:\\bforearm\\b:hindi",
+"anchor_missing:\\bforearm\\b:romanized_hindi"
+],
+"age_cue": null
+},
+"HX-P1-0065": {
+"status": "revision_required",
+"linguistic_flags": [
+"anchor_missing:\\bforearm\\b:hindi",
+"anchor_missing:\\bforearm\\b:romanized_hindi"
+],
+"age_cue": null
+},
+"HX-P1-0066": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0067": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0068": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0069": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0070": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0071": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0072": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0073": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0074": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0075": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0076": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0077": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0078": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0079": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0080": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0081": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0082": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0083": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0084": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0085": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0086": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0087": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0088": {
+"status": "revision_required",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0089": {
+"status": "revision_required",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0090": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or",
+"anchor_missing:\\bgroin\\b:hindi",
+"anchor_missing:\\bgroin\\b:romanized_hindi"
+],
+"age_cue": null
+},
+"HX-P1-0091": {
+"status": "revision_required",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or",
+"anchor_missing:\\bgroin\\b:hindi",
+"anchor_missing:\\bgroin\\b:romanized_hindi"
+],
+"age_cue": null
+},
+"HX-P1-0092": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0093": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0094": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0095": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0096": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0097": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0098": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0099": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0100": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0101": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0102": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0103": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0104": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": "infant"
+},
+"HX-P1-0105": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": "infant"
+},
+"HX-P1-0106": {
+"status": "revision_required",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": "infant"
+},
+"HX-P1-0107": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": "infant"
+},
+"HX-P1-0108": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0109": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0110": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0111": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0112": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0113": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0114": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0115": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0116": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0117": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0118": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0119": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0120": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0121": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0122": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0123": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0124": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0125": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0126": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0127": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0128": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0129": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0130": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0131": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0132": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0133": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0134": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0135": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0136": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0137": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0138": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0139": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0140": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0141": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0142": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0143": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0144": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0145": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0146": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0147": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0148": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0149": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0150": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0151": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0152": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0153": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0154": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0155": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0156": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0157": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0158": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0159": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0160": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0161": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0162": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0163": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0164": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0165": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0166": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0167": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0168": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0169": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0170": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0171": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0172": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0173": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0174": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0175": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0176": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0177": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0178": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0179": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0180": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0181": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0182": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0183": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0184": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0185": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0186": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0187": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0188": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0189": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0190": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0191": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0192": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0193": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0194": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0195": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0196": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0197": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0198": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0199": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0200": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0201": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0202": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0203": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0204": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0205": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0206": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0207": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0208": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0209": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0210": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0211": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0212": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0213": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0214": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0215": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0216": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0217": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0218": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0219": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0220": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0221": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0222": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0223": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0224": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0225": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0226": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0227": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0228": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0229": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0230": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0231": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0232": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0233": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0234": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0235": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0236": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0237": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0238": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0239": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0240": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0241": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0242": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0243": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0244": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0245": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0246": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0247": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0248": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0249": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0250": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0251": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0252": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0253": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0254": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0255": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0256": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0257": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0258": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0259": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0260": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0261": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0262": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0263": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0264": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0265": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0266": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0267": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0268": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0269": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0270": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0271": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0272": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0273": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0274": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0275": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0276": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0277": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0278": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0279": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0280": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0281": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0282": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0283": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0284": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0285": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0286": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0287": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0288": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0289": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0290": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0291": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0292": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0293": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0294": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0295": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0296": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0297": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0298": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0299": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0300": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0301": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0302": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0303": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0304": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0305": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0306": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0307": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0308": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0309": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0310": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0311": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0312": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0313": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0314": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0315": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0316": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_near_identical_to_romanized"
+],
+"age_cue": null
+},
+"HX-P1-0317": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0318": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0319": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0320": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0321": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0322": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0323": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0324": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0325": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0326": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0327": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0328": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0329": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0330": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0331": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0332": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0333": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0334": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0335": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_identical_to_romanized"
+],
+"age_cue": null
+},
+"HX-P1-0336": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0337": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0338": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0339": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0340": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0341": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0342": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0343": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0344": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0345": {
+"status": "accepted",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0346": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0347": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0348": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0349": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0350": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0351": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0352": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0353": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0354": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0355": {
+"status": "revision_required",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or",
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0356": {
+"status": "accepted_with_concern",
+"linguistic_flags": [
+"romanized_hindi_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0357": {
+"status": "accepted",
+"linguistic_flags": [
+"hinglish_ambiguous_spelling_he_or"
+],
+"age_cue": null
+},
+"HX-P1-0358": {
+"status": "accepted_with_concern",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0359": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0360": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0361": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0362": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0363": {
+"status": "revision_required",
+"linguistic_flags": [
+"hinglish_near_identical_to_romanized"
+],
+"age_cue": null
+},
+"HX-P1-0364": {
+"status": "revision_required",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0365": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+},
+"HX-P1-0366": {
+"status": "accepted",
+"linguistic_flags": [],
+"age_cue": null
+}
+}

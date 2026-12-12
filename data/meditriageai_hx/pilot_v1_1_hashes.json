@@ -1,0 +1,10 @@
+{
+ "note": "hashes of v1.1 artefacts (this file excluded)",
+ "pilot_v1_1_changelog.json": "9a5392076f83066bd31225523469948ccefa38346196ea5e52e5fb2d82318ebd",
+ "pilot_v1_1_class_distribution.json": "7ec061a2570dcc5bf5cf4be464429dc4720e40019c11a7bb3de6dcc96940b285",
+ "pilot_v1_1_hashes.json": "760d0a49a33aa5053d3e76c79b1b84b25c8a76ee1ccf78a44a2df8f42259b75f",
+ "pilot_v1_1_review_sheet.csv": "c14bfc3a73372e0756fbb761a09f1cb3f2fa4ab524a777657babe8ade9fa5db4",
+ "pilot_v1_1_revised.jsonl": "7e8c7268ea56c6f4413c8ebec5b49f7f647951e20704ae2a7dbbf6be5b44b935",
+ "pilot_v1_1_split_info.json": "6792d75d61ac65fd340273388178e0da309ddf03d7dc9321aab23c7be25cf7ab",
+ "schema_v1_1.json": "dd438b1497a2fef531ae14da8249681fc5f8f073718d0a661411f4da7171a682"
+}

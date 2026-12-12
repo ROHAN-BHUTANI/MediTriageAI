@@ -1,0 +1,13 @@
+flowchart TD
+  LX[Authored lexicon: 86 concept families] --> G[Seeded scenario generator]
+  G --> LB[Label assigned from specification before wording]
+  LB --> R4[Render: English, Hindi, Romanized, Hinglish]
+  R4 --> V12[HX v1.0 -> v1.1 -> v1.2, hash-checked]
+  V12 --> S2[Split S2 by family: 45 / 16 / 25]
+  S2 --> TR[Train: 2,532 docs]
+  S2 --> DV[Dev: 956 docs; model/checkpoint selection]
+  S2 --> EV[Eval: 1,404 docs; scored once; EXPOSED, not sealed]
+  TR --> TF[TF-IDF + LR baseline]
+  TR --> XL[xlm-roberta-base fine-tuning, embeddings frozen]
+  TF --> MET[Macro-F1, under-triage, per-class, per-language]
+  XL --> MET

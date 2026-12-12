@@ -1,0 +1,29 @@
+{
+ "source": "pilot_v1_1_revised.jsonl",
+ "source_sha256": "7e8c7268ea56c6f4413c8ebec5b49f7f647951e20704ae2a7dbbf6be5b44b935",
+ "output": "pilot_v1_2_style_balanced.jsonl",
+ "output_sha256": "b67c0ded3eb6e0f16fca688520c3cf4b9ba44dcf1e30221d1944f056907d5ab1",
+ "seed": 20261212,
+ "records": 367,
+ "style_variants_added": 367,
+ "surface_variants_added": 122,
+ "surface_per_class": {
+  "U1": 13,
+  "U2": 25,
+  "U3": 29,
+  "U4": 24,
+  "U5": 20,
+  "INSUFF": 8,
+  "OOS": 3
+ },
+ "unchanged": [
+  "scenario_id",
+  "concept_family",
+  "labels",
+  "scenario",
+  "variants",
+  "extra_variants",
+  "split_group"
+ ],
+ "note": "Texts are AI-authored. No native-speaker or clinician review. style_variants reuse the same text for all scenarios of a family."
+}

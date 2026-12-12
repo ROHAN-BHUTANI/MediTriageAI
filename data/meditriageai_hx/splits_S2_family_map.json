@@ -1,0 +1,874 @@
+{
+ "split_version": "S2-proposed",
+ "created_by": "scripts/hx/build_splits_s2.py",
+ "source": "pilot_v1_2_style_balanced.jsonl",
+ "seed": 20261213,
+ "exposure_status": "ALL 86 families EXPOSED (inspected in Gate 4 researcher review). S1 test and challenge were inspected and are EXPOSED, never 'untouched'. No sealed challenge partition exists yet.",
+ "status": "PROPOSAL for independent review; not applied to any training run; no model trained",
+ "family_partition": {
+  "abd_pain_severe": {
+   "s2": "eval",
+   "s1": "test",
+   "specialist": "GI",
+   "urgency": [
+    "U2",
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "abd_pain_severe"
+  },
+  "acne": {
+   "s2": "train",
+   "s1": "test",
+   "specialist": "DERM",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "acne"
+  },
+  "ankle_no_weight": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "ORTHO",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "ankle_no_weight"
+  },
+  "black_stool_dizzy": {
+   "s2": "train",
+   "s1": "challenge",
+   "specialist": "GI",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "black_stool_dizzy"
+  },
+  "blocked_nose": {
+   "s2": "train",
+   "s1": "test",
+   "specialist": "ENT",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "blocked_nose"
+  },
+  "blood_in_urine": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "URO_NEPH",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "blood_in_urine"
+  },
+  "bp_refill": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "CARDIO",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "bp_refill"
+  },
+  "breathless_rest": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "RESP",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "breathless_rest"
+  },
+  "breathless_walking": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "RESP",
+   "urgency": [
+    "U2",
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "breathless_rest"
+  },
+  "chest_pressure_arm": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "CARDIO",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "chest_pressure_arm"
+  },
+  "choking": {
+   "s2": "eval",
+   "s1": "dev",
+   "specialist": "ENT",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "choking"
+  },
+  "chronic_cough_old": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "RESP",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "chronic_cough_old"
+  },
+  "constipation": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "GI",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "constipation"
+  },
+  "dandruff": {
+   "s2": "eval",
+   "s1": "challenge",
+   "specialist": "DERM",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "dandruff"
+  },
+  "deep_cut": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "GEN_SURG",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "deep_cut"
+  },
+  "ear_pain_discharge": {
+   "s2": "dev",
+   "s1": "challenge",
+   "specialist": "ENT",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "ear_pain_discharge"
+  },
+  "eye_check_glasses": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "OPHTH",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "eye_check_glasses"
+  },
+  "face_droop_speech": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "NEURO",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "face_droop_speech"
+  },
+  "faint_palpitation": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "CARDIO",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "faint_palpitation"
+  },
+  "fever_high": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "GEN_MED",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "fever_high"
+  },
+  "fever_rash": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "DERM",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "fever_high"
+  },
+  "fever_stiff_neck": {
+   "s2": "train",
+   "s1": "test",
+   "specialist": "NEURO",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "fever_high"
+  },
+  "frequent_urination": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "URO_NEPH",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "blood_in_urine"
+  },
+  "headache_severe": {
+   "s2": "dev",
+   "s1": "challenge",
+   "specialist": "NEURO",
+   "urgency": [
+    "U2",
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "headache_severe"
+  },
+  "health_checkup": {
+   "s2": "eval",
+   "s1": "dev",
+   "specialist": "GEN_MED",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "health_checkup"
+  },
+  "heartburn": {
+   "s2": "train",
+   "s1": "challenge",
+   "specialist": "GI",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "heartburn"
+  },
+  "heavy_bleed": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "GEN_SURG",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "deep_cut"
+  },
+  "infant_not_feeding_fever": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "GEN_MED",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "fever_high"
+  },
+  "irregular_periods": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "OBGYN",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "irregular_periods"
+  },
+  "itchy_eyes": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "OPHTH",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "blocked_nose"
+  },
+  "itchy_patch": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "DERM",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "itchy_patch"
+  },
+  "knee_pain_walk": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "ORTHO",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "knee_pain_walk"
+  },
+  "knee_stiff_years": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "ORTHO",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "knee_pain_walk"
+  },
+  "large_burn": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "GEN_SURG",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "large_burn"
+  },
+  "limb_weakness": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "NEURO",
+   "urgency": [
+    "U2",
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "limb_weakness"
+  },
+  "low_mood": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "PSYCH",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "low_mood"
+  },
+  "mild_bodyache": {
+   "s2": "eval",
+   "s1": "test",
+   "specialist": "GEN_MED",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "mild_bodyache"
+  },
+  "mild_cough_week": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "RESP",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "chronic_cough_old"
+  },
+  "minor_cut": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "GEN_SURG",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "deep_cut"
+  },
+  "not_breathing": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "RESP",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "not_breathing"
+  },
+  "occasional_gas": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "GI",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "occasional_gas"
+  },
+  "occasional_headache_old": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "NEURO",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "headache_severe"
+  },
+  "old_scar": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "DERM",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "old_scar"
+  },
+  "one_leg_swollen": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "CARDIO",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "one_leg_swollen"
+  },
+  "ongoing_seizure": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "NEURO",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "ongoing_seizure"
+  },
+  "oos_0": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "none",
+   "urgency": [
+    "OOS"
+   ],
+   "exposed": true,
+   "cluster": "oos_0"
+  },
+  "oos_1": {
+   "s2": "train",
+   "s1": "test",
+   "specialist": "none",
+   "urgency": [
+    "OOS"
+   ],
+   "exposed": true,
+   "cluster": "oos_0"
+  },
+  "oos_2": {
+   "s2": "eval",
+   "s1": "challenge",
+   "specialist": "none",
+   "urgency": [
+    "OOS"
+   ],
+   "exposed": true,
+   "cluster": "oos_2"
+  },
+  "oos_3": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "none",
+   "urgency": [
+    "OOS"
+   ],
+   "exposed": true,
+   "cluster": "oos_2"
+  },
+  "open_fracture": {
+   "s2": "dev",
+   "s1": "dev",
+   "specialist": "ORTHO",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "open_fracture"
+  },
+  "overdose_intent": {
+   "s2": "eval",
+   "s1": "challenge",
+   "specialist": "PSYCH",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "overdose_intent"
+  },
+  "palpitations_episodes": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "CARDIO",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "faint_palpitation"
+  },
+  "panic_attacks": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "PSYCH",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "faint_palpitation"
+  },
+  "poison_ingested": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "GEN_MED",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "poison_ingested"
+  },
+  "preg_bleed_pain": {
+   "s2": "train",
+   "s1": "test",
+   "specialist": "OBGYN",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "preg_bleed_pain"
+  },
+  "pregnancy_bleed_faint": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "OBGYN",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "preg_bleed_pain"
+  },
+  "recurrent_mild_headache": {
+   "s2": "dev",
+   "s1": "challenge",
+   "specialist": "NEURO",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "headache_severe"
+  },
+  "red_painful_eye": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "OPHTH",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "red_painful_eye"
+  },
+  "rigid_belly": {
+   "s2": "eval",
+   "s1": "challenge",
+   "specialist": "GEN_SURG",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "abd_pain_severe"
+  },
+  "rlq_pain_rising": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "GEN_SURG",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "abd_pain_severe"
+  },
+  "routine_antenatal": {
+   "s2": "train",
+   "s1": "test",
+   "specialist": "OBGYN",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "preg_bleed_pain"
+  },
+  "seasonal_sneeze": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "ENT",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "blocked_nose"
+  },
+  "severe_back_pain": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "ORTHO",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "severe_back_pain"
+  },
+  "severe_migraine": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "NEURO",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "headache_severe"
+  },
+  "skin_tag": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "GEN_SURG",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "skin_tag"
+  },
+  "sleep_occasional": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "PSYCH",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "sleep_occasional"
+  },
+  "snakebite": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "GEN_MED",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "snakebite"
+  },
+  "sore_throat": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "ENT",
+   "urgency": [
+    "U4"
+   ],
+   "exposed": true,
+   "cluster": "sore_throat"
+  },
+  "sudden_vision_loss": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "OPHTH",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "sudden_vision_loss"
+  },
+  "suicidal_plan": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "PSYCH",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "suicidal_plan"
+  },
+  "swelling_breath_allergy": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "GEN_MED",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "swelling_breath_allergy"
+  },
+  "testicular_pain": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "URO_NEPH",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "testicular_pain"
+  },
+  "throat_swell_swallow": {
+   "s2": "train",
+   "s1": "dev",
+   "specialist": "ENT",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "sore_throat"
+  },
+  "thunderclap_headache": {
+   "s2": "dev",
+   "s1": "train",
+   "specialist": "NEURO",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "headache_severe"
+  },
+  "unresponsive": {
+   "s2": "eval",
+   "s1": "test",
+   "specialist": "NEURO",
+   "urgency": [
+    "U1"
+   ],
+   "exposed": true,
+   "cluster": "unresponsive"
+  },
+  "urine_routine": {
+   "s2": "train",
+   "s1": "challenge",
+   "specialist": "URO_NEPH",
+   "urgency": [
+    "U5"
+   ],
+   "exposed": true,
+   "cluster": "blood_in_urine"
+  },
+  "uti_fever": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "URO_NEPH",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "blood_in_urine"
+  },
+  "vague_0": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "none",
+   "urgency": [
+    "INSUFF"
+   ],
+   "exposed": true,
+   "cluster": "vague_0"
+  },
+  "vague_1": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "none",
+   "urgency": [
+    "INSUFF"
+   ],
+   "exposed": true,
+   "cluster": "vague_0"
+  },
+  "vague_2": {
+   "s2": "train",
+   "s1": "challenge",
+   "specialist": "none",
+   "urgency": [
+    "INSUFF"
+   ],
+   "exposed": true,
+   "cluster": "vague_0"
+  },
+  "vague_3": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "none",
+   "urgency": [
+    "INSUFF"
+   ],
+   "exposed": true,
+   "cluster": "vague_3"
+  },
+  "vague_4": {
+   "s2": "eval",
+   "s1": "dev",
+   "specialist": "none",
+   "urgency": [
+    "INSUFF"
+   ],
+   "exposed": true,
+   "cluster": "vague_3"
+  },
+  "vague_5": {
+   "s2": "eval",
+   "s1": "test",
+   "specialist": "none",
+   "urgency": [
+    "INSUFF"
+   ],
+   "exposed": true,
+   "cluster": "vague_3"
+  },
+  "vomit_blood": {
+   "s2": "train",
+   "s1": "train",
+   "specialist": "GI",
+   "urgency": [
+    "U2"
+   ],
+   "exposed": true,
+   "cluster": "black_stool_dizzy"
+  },
+  "vomit_diarrhoea": {
+   "s2": "train",
+   "s1": "test",
+   "specialist": "GI",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "black_stool_dizzy"
+  },
+  "wheeze_night": {
+   "s2": "eval",
+   "s1": "train",
+   "specialist": "RESP",
+   "urgency": [
+    "U3"
+   ],
+   "exposed": true,
+   "cluster": "breathless_rest"
+  }
+ }
+}

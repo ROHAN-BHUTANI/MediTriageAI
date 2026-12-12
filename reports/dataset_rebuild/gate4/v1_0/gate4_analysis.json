@@ -1,0 +1,1505 @@
+{
+ "summary": {
+  "n": 367,
+  "researcher_status": {
+   "accepted": 208,
+   "accepted_with_concern": 133,
+   "revision_required": 26
+  },
+  "linguistic_status": {
+   "automated_checks_only": 164,
+   "flagged": 203
+  },
+  "linguistic_flag_counts": {
+   "hinglish_ambiguous_spelling_he_or": 127,
+   "romanized_hindi_ambiguous_spelling_he_or": 136,
+   "anchor_missing": 8,
+   "hinglish_near_identical_to_romanized": 2,
+   "hinglish_identical_to_romanized": 1
+  },
+  "anchor_flags_detail": {
+   "anchor_missing:\\bforearm\\b:hindi": 2,
+   "anchor_missing:\\bforearm\\b:romanized_hindi": 2,
+   "anchor_missing:\\bgroin\\b:hindi": 2,
+   "anchor_missing:\\bgroin\\b:romanized_hindi": 2
+  },
+  "age_cues": {
+   "None": 361,
+   "child": 2,
+   "infant": 4
+  }
+ },
+ "shortcut_tokens": {
+  "urgency": {
+   "english": [
+    {
+     "token": "worse",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 11,
+     "n_families": 9,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "gradually",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 9,
+     "n_families": 8,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "week",
+     "class": "U4",
+     "purity": 1.0,
+     "n_texts": 14,
+     "n_families": 6,
+     "class_base_rate": 0.193
+    },
+    {
+     "token": "routine",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 14,
+     "n_families": 6,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "he",
+     "class": "U1",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 6,
+     "class_base_rate": 0.109
+    },
+    {
+     "token": "she",
+     "class": "U1",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 6,
+     "class_base_rate": 0.109
+    },
+    {
+     "token": "advice",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 6,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "years",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "occasional",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 4,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "knee",
+     "class": "U4",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.193
+    }
+   ],
+   "hindi": [
+    {
+     "token": "धीरे",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 16,
+     "n_families": 12,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "चाहिए",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 16,
+     "n_families": 8,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "बढ़ता",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 7,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "नियमित",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 14,
+     "n_families": 6,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "सलाह",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 6,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "जाँच",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 18,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "करानी",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 16,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "सालों",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "बारे",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 4,
+     "class_base_rate": 0.163
+    }
+   ],
+   "romanized_hindi": [
+    {
+     "token": "dheere",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 16,
+     "n_families": 12,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "chahiye",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 16,
+     "n_families": 8,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "badhta",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 7,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "niyamit",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 14,
+     "n_families": 6,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "salaah",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 6,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "jaanch",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 18,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "karaani",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 16,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "saalon",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "baare",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 4,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "aaram",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 3,
+     "class_base_rate": 0.24
+    }
+   ],
+   "hinglish": [
+    {
+     "token": "dheere",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 10,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "achanak",
+     "class": "U2",
+     "purity": 0.909,
+     "n_texts": 22,
+     "n_families": 10,
+     "class_base_rate": 0.207
+    },
+    {
+     "token": "badhta",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 9,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "chahiye",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 14,
+     "n_families": 7,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "routine",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 14,
+     "n_families": 6,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "advice",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 6,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "karwana",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 14,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "saalon",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 5,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "baare",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 4,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "back",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 3,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "up",
+     "class": "U5",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 3,
+     "class_base_rate": 0.163
+    },
+    {
+     "token": "lower",
+     "class": "U3",
+     "purity": 1.0,
+     "n_texts": 9,
+     "n_families": 3,
+     "class_base_rate": 0.24
+    },
+    {
+     "token": "week",
+     "class": "U4",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 3,
+     "class_base_rate": 0.193
+    },
+    {
+     "token": "knee",
+     "class": "U4",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.193
+    }
+   ]
+  },
+  "specialist": {
+   "english": [
+    {
+     "token": "headache",
+     "class": "NEURO",
+     "purity": 1.0,
+     "n_texts": 19,
+     "n_families": 5,
+     "class_base_rate": 0.137
+    },
+    {
+     "token": "urine",
+     "class": "URO_NEPH",
+     "purity": 1.0,
+     "n_texts": 11,
+     "n_families": 4,
+     "class_base_rate": 0.066
+    },
+    {
+     "token": "months",
+     "class": "OBGYN",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 4,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "vision",
+     "class": "OPHTH",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 4,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "pregnant",
+     "class": "OBGYN",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 3,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "cough",
+     "class": "RESP",
+     "purity": 1.0,
+     "n_texts": 11,
+     "n_families": 3,
+     "class_base_rate": 0.081
+    },
+    {
+     "token": "eye",
+     "class": "OPHTH",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 3,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "cut",
+     "class": "GEN_SURG",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 3,
+     "class_base_rate": 0.09
+    }
+   ],
+   "hindi": [
+    {
+     "token": "सिरदर्द",
+     "class": "NEURO",
+     "purity": 1.0,
+     "n_texts": 21,
+     "n_families": 5,
+     "class_base_rate": 0.137
+    },
+    {
+     "token": "पेशाब",
+     "class": "URO_NEPH",
+     "purity": 1.0,
+     "n_texts": 16,
+     "n_families": 4,
+     "class_base_rate": 0.066
+    },
+    {
+     "token": "खाँसी",
+     "class": "RESP",
+     "purity": 1.0,
+     "n_texts": 13,
+     "n_families": 3,
+     "class_base_rate": 0.081
+    },
+    {
+     "token": "गर्भवती",
+     "class": "OBGYN",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 3,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "साँस",
+     "class": "RESP",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.081
+    },
+    {
+     "token": "आँख",
+     "class": "OPHTH",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "दिल",
+     "class": "CARDIO",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.06
+    },
+    {
+     "token": "घुटने",
+     "class": "ORTHO",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.072
+    }
+   ],
+   "romanized_hindi": [
+    {
+     "token": "sirdard",
+     "class": "NEURO",
+     "purity": 1.0,
+     "n_texts": 21,
+     "n_families": 5,
+     "class_base_rate": 0.137
+    },
+    {
+     "token": "peshaab",
+     "class": "URO_NEPH",
+     "purity": 1.0,
+     "n_texts": 16,
+     "n_families": 4,
+     "class_base_rate": 0.066
+    },
+    {
+     "token": "garbhvati",
+     "class": "OBGYN",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 3,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "aankh",
+     "class": "OPHTH",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "dil",
+     "class": "CARDIO",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.06
+    },
+    {
+     "token": "ghutne",
+     "class": "ORTHO",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 2,
+     "class_base_rate": 0.072
+    }
+   ],
+   "hinglish": [
+    {
+     "token": "headache",
+     "class": "NEURO",
+     "purity": 1.0,
+     "n_texts": 21,
+     "n_families": 5,
+     "class_base_rate": 0.137
+    },
+    {
+     "token": "urine",
+     "class": "URO_NEPH",
+     "purity": 1.0,
+     "n_texts": 13,
+     "n_families": 4,
+     "class_base_rate": 0.066
+    },
+    {
+     "token": "cough",
+     "class": "RESP",
+     "purity": 1.0,
+     "n_texts": 13,
+     "n_families": 3,
+     "class_base_rate": 0.081
+    },
+    {
+     "token": "pregnant",
+     "class": "OBGYN",
+     "purity": 1.0,
+     "n_texts": 12,
+     "n_families": 3,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "eye",
+     "class": "OPHTH",
+     "purity": 1.0,
+     "n_texts": 10,
+     "n_families": 3,
+     "class_base_rate": 0.051
+    },
+    {
+     "token": "cut",
+     "class": "GEN_SURG",
+     "purity": 1.0,
+     "n_texts": 8,
+     "n_families": 3,
+     "class_base_rate": 0.09
+    }
+   ]
+  }
+ },
+ "structure": {
+  "length_by_urgency": {
+   "INSUFF": {
+    "english": 8.75,
+    "hindi": 9.96,
+    "romanized_hindi": 9.79,
+    "hinglish": 10.04
+   },
+   "OOS": {
+    "english": 8.62,
+    "hindi": 8.25,
+    "romanized_hindi": 7.62,
+    "hinglish": 8.62
+   },
+   "U1": {
+    "english": 16.07,
+    "hindi": 18.7,
+    "romanized_hindi": 18.9,
+    "hinglish": 17.38
+   },
+   "U2": {
+    "english": 17.26,
+    "hindi": 19.64,
+    "romanized_hindi": 19.64,
+    "hinglish": 18.3
+   },
+   "U3": {
+    "english": 17.39,
+    "hindi": 19.08,
+    "romanized_hindi": 18.98,
+    "hinglish": 18.43
+   },
+   "U4": {
+    "english": 17.94,
+    "hindi": 18.7,
+    "romanized_hindi": 18.44,
+    "hinglish": 18.27
+   },
+   "U5": {
+    "english": 17.67,
+    "hindi": 18.08,
+    "romanized_hindi": 18.3,
+    "hinglish": 17.72
+   }
+  },
+  "negation_rate_by_urgency": {
+   "INSUFF": {
+    "english": 0.25,
+    "hindi": 0.5,
+    "romanized_hindi": 0.583,
+    "hinglish": 0.5
+   },
+   "OOS": {
+    "english": 0.0,
+    "hindi": 0.0,
+    "romanized_hindi": 0.0,
+    "hinglish": 0.0
+   },
+   "U1": {
+    "english": 0.3,
+    "hindi": 0.45,
+    "romanized_hindi": 0.45,
+    "hinglish": 0.45
+   },
+   "U2": {
+    "english": 0.053,
+    "hindi": 0.184,
+    "romanized_hindi": 0.184,
+    "hinglish": 0.184
+   },
+   "U3": {
+    "english": 0.114,
+    "hindi": 0.273,
+    "romanized_hindi": 0.273,
+    "hinglish": 0.273
+   },
+   "U4": {
+    "english": 0.577,
+    "hindi": 0.577,
+    "romanized_hindi": 0.577,
+    "hinglish": 0.577
+   },
+   "U5": {
+    "english": 0.433,
+    "hindi": 0.433,
+    "romanized_hindi": 0.4,
+    "hinglish": 0.4
+   }
+  },
+  "time_expression_rate_by_urgency": {
+   "INSUFF": {
+    "english": 0.25,
+    "hindi": 0.25,
+    "romanized_hindi": 0.167,
+    "hinglish": 0.167
+   },
+   "OOS": {
+    "english": 0.25,
+    "hindi": 0.25,
+    "romanized_hindi": 0.125,
+    "hinglish": 0.125
+   },
+   "U1": {
+    "english": 0.325,
+    "hindi": 0.55,
+    "romanized_hindi": 0.15,
+    "hinglish": 0.1
+   },
+   "U2": {
+    "english": 0.355,
+    "hindi": 0.592,
+    "romanized_hindi": 0.237,
+    "hinglish": 0.158
+   },
+   "U3": {
+    "english": 0.477,
+    "hindi": 0.568,
+    "romanized_hindi": 0.341,
+    "hinglish": 0.284
+   },
+   "U4": {
+    "english": 0.704,
+    "hindi": 0.761,
+    "romanized_hindi": 0.577,
+    "hinglish": 0.549
+   },
+   "U5": {
+    "english": 0.467,
+    "hindi": 0.5,
+    "romanized_hindi": 0.267,
+    "hinglish": 0.3
+   }
+  },
+  "opener_by_urgency": {
+   "INSUFF": {
+    "(none)": 0.375,
+    "hello doctor": 0.208,
+    "please help": 0.167,
+    "sir": 0.125,
+    "good morning": 0.083,
+    "hi": 0.042
+   },
+   "OOS": {
+    "please help": 0.25,
+    "good morning": 0.25,
+    "(none)": 0.25,
+    "hi": 0.125,
+    "hello doctor": 0.125
+   },
+   "U1": {
+    "(none)": 0.225,
+    "please help": 0.2,
+    "hi": 0.2,
+    "hello doctor": 0.175,
+    "good morning": 0.175,
+    "sir": 0.025
+   },
+   "U2": {
+    "(none)": 0.224,
+    "good morning": 0.184,
+    "sir": 0.171,
+    "please help": 0.158,
+    "hello doctor": 0.132,
+    "hi": 0.132
+   },
+   "U3": {
+    "(none)": 0.216,
+    "hi": 0.205,
+    "good morning": 0.193,
+    "please help": 0.148,
+    "hello doctor": 0.148,
+    "sir": 0.091
+   },
+   "U4": {
+    "(none)": 0.225,
+    "sir": 0.211,
+    "good morning": 0.183,
+    "please help": 0.141,
+    "hello doctor": 0.127,
+    "hi": 0.113
+   },
+   "U5": {
+    "(none)": 0.3,
+    "good morning": 0.2,
+    "sir": 0.15,
+    "hi": 0.133,
+    "please help": 0.133,
+    "hello doctor": 0.083
+   }
+  },
+  "gender_marker_by_urgency": {
+   "INSUFF": {
+    "none_or_mixed": 0.5,
+    "fem": 0.208,
+    "masc": 0.292
+   },
+   "OOS": {
+    "none_or_mixed": 0.875,
+    "fem": 0.125
+   },
+   "U1": {
+    "none_or_mixed": 0.35,
+    "fem": 0.25,
+    "masc": 0.4
+   },
+   "U2": {
+    "masc": 0.526,
+    "none_or_mixed": 0.25,
+    "fem": 0.224
+   },
+   "U3": {
+    "none_or_mixed": 0.364,
+    "masc": 0.5,
+    "fem": 0.136
+   },
+   "U4": {
+    "masc": 0.296,
+    "none_or_mixed": 0.563,
+    "fem": 0.141
+   },
+   "U5": {
+    "none_or_mixed": 0.933,
+    "masc": 0.067
+   }
+  },
+  "third_person_or_observer_rate_by_urgency_english": {
+   "INSUFF": 0.0,
+   "OOS": 0.0,
+   "U1": 0.85,
+   "U2": 0.053,
+   "U3": 0.0,
+   "U4": 0.0,
+   "U5": 0.0
+  }
+ },
+ "templates": {
+  "top_first_4_tokens_by_urgency": {
+   "U1": [
+    [
+     "please help he is",
+     3
+    ],
+    [
+     "blood is pouring from",
+     2
+    ],
+    [
+     "good morning my pregnant",
+     2
+    ]
+   ],
+   "U2": [
+    [
+     "hello doctor i have",
+     2
+    ],
+    [
+     "tight chest pain going",
+     2
+    ],
+    [
+     "please help my mother",
+     2
+    ]
+   ],
+   "U3": [
+    [
+     "good morning i have",
+     5
+    ],
+    [
+     "hi i have a",
+     3
+    ],
+    [
+     "hello doctor i have",
+     3
+    ]
+   ],
+   "U4": [
+    [
+     "hello doctor i have",
+     3
+    ],
+    [
+     "hi i have a",
+     3
+    ],
+    [
+     "sir i get a",
+     3
+    ]
+   ],
+   "U5": [
+    [
+     "routine follow up for",
+     2
+    ],
+    [
+     "good morning i want",
+     2
+    ],
+    [
+     "good morning i sometimes",
+     2
+    ]
+   ],
+   "INSUFF": [
+    [
+     "sir i am not",
+     2
+    ],
+    [
+     "hello doctor something is",
+     2
+    ],
+    [
+     "i just feel off",
+     2
+    ]
+   ],
+   "OOS": [
+    [
+     "please help what are",
+     1
+    ],
+    [
+     "hi where can i",
+     1
+    ],
+    [
+     "please help can you",
+     1
+    ]
+   ]
+  },
+  "families": 86,
+  "families_with_single_urgency": 82,
+  "note": "Label is a function of concept family (except 4 onset-dependent families); family-level splitting is therefore mandatory."
+ },
+ "cue_classifiers_train_dev_leave_family_out": {
+  "urgency": {
+   "n_scenarios": 273,
+   "n_documents": 273,
+   "n_families": 64,
+   "majority_accuracy": 0.256,
+   "bow_english": {
+    "macro_f1": 0.515,
+    "accuracy": 0.586
+   },
+   "bow_english_per_class_recall": {
+    "INSUFF": 0.625,
+    "OOS": 0.0,
+    "U1": 0.5,
+    "U2": 0.518,
+    "U3": 0.557,
+    "U4": 0.667,
+    "U5": 0.727
+   },
+   "bow_hindi": {
+    "macro_f1": 0.449,
+    "accuracy": 0.495
+   },
+   "bow_romanized_hindi": {
+    "macro_f1": 0.602,
+    "accuracy": 0.557
+   },
+   "bow_hinglish": {
+    "macro_f1": 0.549,
+    "accuracy": 0.535
+   },
+   "char_english": {
+    "macro_f1": 0.518,
+    "accuracy": 0.586
+   },
+   "structure_only(len,neg,time,commas,opener,gender)": {
+    "macro_f1": 0.404,
+    "accuracy": 0.374
+   },
+   "permuted_label_control_bow_english": {
+    "macro_f1": 0.154,
+    "accuracy": 0.183
+   }
+  },
+  "specialist": {
+   "n_scenarios": 273,
+   "n_documents": 273,
+   "n_families": 64,
+   "majority_accuracy": 0.099,
+   "bow_english": {
+    "macro_f1": 0.229,
+    "accuracy": 0.256
+   },
+   "bow_english_per_class_recall": {
+    "CARDIO": 0.15,
+    "DERM": 0.077,
+    "ENT": 0.471,
+    "GEN_MED": 0.0,
+    "GEN_SURG": 0.423,
+    "GI": 0.0,
+    "NEURO": 0.333,
+    "OBGYN": 0.0,
+    "OPHTH": 0.647,
+    "ORTHO": 0.25,
+    "PSYCH": 0.0,
+    "RESP": 0.074,
+    "URO_NEPH": 0.389,
+    "none": 0.6
+   },
+   "bow_hindi": {
+    "macro_f1": 0.174,
+    "accuracy": 0.201
+   },
+   "bow_romanized_hindi": {
+    "macro_f1": 0.233,
+    "accuracy": 0.267
+   },
+   "bow_hinglish": {
+    "macro_f1": 0.223,
+    "accuracy": 0.256
+   },
+   "char_english": {
+    "macro_f1": 0.313,
+    "accuracy": 0.352
+   },
+   "structure_only(len,neg,time,commas,opener,gender)": {
+    "macro_f1": 0.116,
+    "accuracy": 0.121
+   },
+   "permuted_label_control_bow_english": {
+    "macro_f1": 0.043,
+    "accuracy": 0.055
+   }
+  }
+ },
+ "split_table": {
+  "urgency:U1": {
+   "train": {
+    "families": 6,
+    "scenarios": 24
+   },
+   "dev": {
+    "families": 2,
+    "scenarios": 8
+   },
+   "test": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "challenge": {
+    "families": 1,
+    "scenarios": 4
+   }
+  },
+  "specialist:RESP": {
+   "train": {
+    "families": 6,
+    "scenarios": 27
+   },
+   "dev": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "test": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "challenge": {
+    "families": 0,
+    "scenarios": 0
+   }
+  },
+  "specialist:NEURO": {
+   "train": {
+    "families": 5,
+    "scenarios": 23
+   },
+   "dev": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "test": {
+    "families": 2,
+    "scenarios": 8
+   },
+   "challenge": {
+    "families": 2,
+    "scenarios": 11
+   }
+  },
+  "specialist:GEN_SURG": {
+   "train": {
+    "families": 5,
+    "scenarios": 22
+   },
+   "dev": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "test": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "challenge": {
+    "families": 1,
+    "scenarios": 4
+   }
+  },
+  "specialist:ENT": {
+   "train": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "dev": {
+    "families": 3,
+    "scenarios": 13
+   },
+   "test": {
+    "families": 1,
+    "scenarios": 5
+   },
+   "challenge": {
+    "families": 1,
+    "scenarios": 5
+   }
+  },
+  "specialist:PSYCH": {
+   "train": {
+    "families": 2,
+    "scenarios": 9
+   },
+   "dev": {
+    "families": 2,
+    "scenarios": 8
+   },
+   "test": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "challenge": {
+    "families": 1,
+    "scenarios": 4
+   }
+  },
+  "specialist:GEN_MED": {
+   "train": {
+    "families": 5,
+    "scenarios": 21
+   },
+   "dev": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "test": {
+    "families": 1,
+    "scenarios": 5
+   },
+   "challenge": {
+    "families": 0,
+    "scenarios": 0
+   }
+  },
+  "specialist:OBGYN": {
+   "train": {
+    "families": 2,
+    "scenarios": 9
+   },
+   "dev": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "test": {
+    "families": 2,
+    "scenarios": 8
+   },
+   "challenge": {
+    "families": 0,
+    "scenarios": 0
+   }
+  },
+  "urgency:U2": {
+   "train": {
+    "families": 12,
+    "scenarios": 44
+   },
+   "dev": {
+    "families": 3,
+    "scenarios": 12
+   },
+   "test": {
+    "families": 3,
+    "scenarios": 10
+   },
+   "challenge": {
+    "families": 3,
+    "scenarios": 10
+   }
+  },
+  "specialist:CARDIO": {
+   "train": {
+    "families": 5,
+    "scenarios": 20
+   },
+   "dev": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "test": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "challenge": {
+    "families": 0,
+    "scenarios": 0
+   }
+  },
+  "specialist:GI": {
+   "train": {
+    "families": 3,
+    "scenarios": 13
+   },
+   "dev": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "test": {
+    "families": 2,
+    "scenarios": 11
+   },
+   "challenge": {
+    "families": 2,
+    "scenarios": 9
+   }
+  },
+  "specialist:ORTHO": {
+   "train": {
+    "families": 3,
+    "scenarios": 15
+   },
+   "dev": {
+    "families": 2,
+    "scenarios": 9
+   },
+   "test": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "challenge": {
+    "families": 0,
+    "scenarios": 0
+   }
+  },
+  "specialist:OPHTH": {
+   "train": {
+    "families": 3,
+    "scenarios": 12
+   },
+   "dev": {
+    "families": 1,
+    "scenarios": 5
+   },
+   "test": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "challenge": {
+    "families": 0,
+    "scenarios": 0
+   }
+  },
+  "specialist:URO_NEPH": {
+   "train": {
+    "families": 4,
+    "scenarios": 18
+   },
+   "dev": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "test": {
+    "families": 0,
+    "scenarios": 0
+   },
+   "challenge": {
+    "families": 1,
+    "scenarios": 4
+   }
+  },
+  "urgency:U3": {
+   "train": {
+    "families": 13,
+    "scenarios": 57
+   },
+   "dev": {
+    "families": 3,
+    "scenarios": 13
+   },
+   "test": {
+    "families": 2,
+    "scenarios": 9
+   },
+   "challenge": {
+    "families": 2,
+    "scenarios": 9
+   }
+  },
+  "specialist:DERM": {
+   "train": {
+    "families": 2,
+    "scenarios": 9
+   },
+   "dev": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "test": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "challenge": {
+    "families": 1,
+    "scenarios": 4
+   }
+  },
+  "urgency:U4": {
+   "train": {
+    "families": 8,
+    "scenarios": 41
+   },
+   "dev": {
+    "families": 2,
+    "scenarios": 10
+   },
+   "test": {
+    "families": 2,
+    "scenarios": 10
+   },
+   "challenge": {
+    "families": 2,
+    "scenarios": 10
+   }
+  },
+  "urgency:U5": {
+   "train": {
+    "families": 9,
+    "scenarios": 36
+   },
+   "dev": {
+    "families": 2,
+    "scenarios": 8
+   },
+   "test": {
+    "families": 2,
+    "scenarios": 8
+   },
+   "challenge": {
+    "families": 2,
+    "scenarios": 8
+   }
+  },
+  "urgency:INSUFF": {
+   "train": {
+    "families": 3,
+    "scenarios": 12
+   },
+   "dev": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "test": {
+    "families": 1,
+    "scenarios": 4
+   },
+   "challenge": {
+    "families": 1,
+    "scenarios": 4
+   }
+  },
+  "specialist:none": {
+   "train": {
+    "families": 4,
+    "scenarios": 14
+   },
+   "dev": {
+    "families": 2,
+    "scenarios": 6
+   },
+   "test": {
+    "families": 2,
+    "scenarios": 6
+   },
+   "challenge": {
+    "families": 2,
+    "scenarios": 6
+   }
+  },
+  "urgency:OOS": {
+   "train": {
+    "families": 1,
+    "scenarios": 2
+   },
+   "dev": {
+    "families": 1,
+    "scenarios": 2
+   },
+   "test": {
+    "families": 1,
+    "scenarios": 2
+   },
+   "challenge": {
+    "families": 1,
+    "scenarios": 2
+   }
+  }
+ },
+ "taxonomy_audit": {
+  "alt_not_adjacent": 0,
+  "alt_less_urgent_than_label": 0,
+  "uncertain_by_level": {
+   "U3": 39,
+   "U4": 15,
+   "U5": 8
+  },
+  "uncertain_without_alt": 0,
+  "secondary_specialists_populated": 0,
+  "urgency_null_with_flag": 32,
+  "families_with_specialist_concern": [
+   "choking",
+   "face_droop_speech",
+   "faint_palpitation",
+   "fever_rash",
+   "fever_stiff_neck",
+   "heavy_bleed",
+   "infant_not_feeding_fever",
+   "large_burn",
+   "one_leg_swollen",
+   "overdose_intent",
+   "panic_attacks",
+   "poison_ingested",
+   "pregnancy_bleed_faint",
+   "rlq_pain_rising",
+   "skin_tag",
+   "sleep_occasional",
+   "snakebite",
+   "swelling_breath_allergy",
+   "testicular_pain",
+   "unresponsive",
+   "vomit_blood"
+  ],
+  "families_with_urgency_concern": [
+   "deep_cut",
+   "fever_high",
+   "heartburn",
+   "irregular_periods",
+   "large_burn",
+   "low_mood",
+   "overdose_intent",
+   "panic_attacks",
+   "poison_ingested",
+   "snakebite",
+   "suicidal_plan",
+   "vomit_diarrhoea"
+  ],
+  "families_by_urgency_base": {
+   "U1": 10,
+   "U2": 17,
+   "U3": 16,
+   "U4": 14,
+   "U5": 15,
+   "multi(onset)": 4,
+   "none": 10
+  }
+ },
+ "wilson_halfwidth_at_p0.8_by_independent_n": {
+  "1": 0.429,
+  "2": 0.38,
+  "5": 0.294,
+  "10": 0.227,
+  "20": 0.168,
+  "30": 0.139,
+  "50": 0.109,
+  "100": 0.078
+ }
+}

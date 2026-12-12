@@ -1,0 +1,281 @@
+{
+ "n_units": 367,
+ "association_cramers_v": {
+  "person": 0.642,
+  "form": 0.538,
+  "informal_marker": 0.313,
+  "negation": 0.391,
+  "time_expression": 0.509,
+  "length": 0.477,
+  "opener": 0.0,
+  "final_punctuation": 0.699,
+  "ctx_position": 0.0,
+  "casing": 0.0
+ },
+ "distribution_by_class": {
+  "person": {
+   "INSUFF": {
+    "first": 0.167,
+    "neutral": 0.167,
+    "observer": 0.667
+   },
+   "OOS": {
+    "first": 0.25,
+    "neutral": 0.75
+   },
+   "U1": {
+    "first": 0.5,
+    "neutral": 0.5
+   },
+   "U2": {
+    "neutral": 0.053,
+    "observer": 0.947
+   },
+   "U3": {
+    "observer": 1.0
+   },
+   "U4": {
+    "observer": 1.0
+   },
+   "U5": {
+    "observer": 1.0
+   }
+  },
+  "form": {
+   "INSUFF": {
+    "fragment": 0.833,
+    "sentence": 0.167
+   },
+   "OOS": {
+    "fragment": 1.0
+   },
+   "U1": {
+    "fragment": 0.4,
+    "sentence": 0.6
+   },
+   "U2": {
+    "fragment": 0.184,
+    "sentence": 0.816
+   },
+   "U3": {
+    "fragment": 0.318,
+    "sentence": 0.682
+   },
+   "U4": {
+    "sentence": 1.0
+   },
+   "U5": {
+    "fragment": 0.067,
+    "sentence": 0.933
+   }
+  },
+  "informal_marker": {
+   "INSUFF": {
+    "informal": 0.167,
+    "neutral": 0.833
+   },
+   "OOS": {
+    "neutral": 1.0
+   },
+   "U1": {
+    "informal": 0.1,
+    "neutral": 0.9
+   },
+   "U2": {
+    "neutral": 1.0
+   },
+   "U3": {
+    "neutral": 1.0
+   },
+   "U4": {
+    "neutral": 1.0
+   },
+   "U5": {
+    "neutral": 1.0
+   }
+  },
+  "negation": {
+   "INSUFF": {
+    "neg": 0.667,
+    "no_neg": 0.333
+   },
+   "OOS": {
+    "no_neg": 1.0
+   },
+   "U1": {
+    "neg": 0.5,
+    "no_neg": 0.5
+   },
+   "U2": {
+    "neg": 0.053,
+    "no_neg": 0.947
+   },
+   "U3": {
+    "neg": 0.261,
+    "no_neg": 0.739
+   },
+   "U4": {
+    "neg": 0.141,
+    "no_neg": 0.859
+   },
+   "U5": {
+    "neg": 0.2,
+    "no_neg": 0.8
+   }
+  },
+  "time_expression": {
+   "INSUFF": {
+    "no_time": 0.833,
+    "time": 0.167
+   },
+   "OOS": {
+    "no_time": 1.0
+   },
+   "U1": {
+    "no_time": 0.8,
+    "time": 0.2
+   },
+   "U2": {
+    "no_time": 0.737,
+    "time": 0.263
+   },
+   "U3": {
+    "no_time": 0.818,
+    "time": 0.182
+   },
+   "U4": {
+    "no_time": 0.155,
+    "time": 0.845
+   },
+   "U5": {
+    "no_time": 0.6,
+    "time": 0.4
+   }
+  },
+  "length": {
+   "INSUFF": {
+    "len9-14": 0.167,
+    "len<=8": 0.833
+   },
+   "OOS": {
+    "len<=8": 1.0
+   },
+   "U1": {
+    "len9-14": 0.6,
+    "len<=8": 0.4
+   },
+   "U2": {
+    "len15+": 0.421,
+    "len9-14": 0.447,
+    "len<=8": 0.132
+   },
+   "U3": {
+    "len15+": 0.193,
+    "len9-14": 0.625,
+    "len<=8": 0.182
+   },
+   "U4": {
+    "len15+": 0.577,
+    "len9-14": 0.423
+   },
+   "U5": {
+    "len15+": 0.467,
+    "len9-14": 0.533
+   }
+  },
+  "opener": {
+   "INSUFF": {
+    "no_opener": 1.0
+   },
+   "OOS": {
+    "no_opener": 1.0
+   },
+   "U1": {
+    "no_opener": 1.0
+   },
+   "U2": {
+    "no_opener": 1.0
+   },
+   "U3": {
+    "no_opener": 1.0
+   },
+   "U4": {
+    "no_opener": 1.0
+   },
+   "U5": {
+    "no_opener": 1.0
+   }
+  },
+  "final_punctuation": {
+   "INSUFF": {
+    ".": 0.833,
+    "?": 0.167
+   },
+   "OOS": {
+    ".": 0.25,
+    "?": 0.75
+   },
+   "U1": {
+    ".": 1.0
+   },
+   "U2": {
+    ".": 1.0
+   },
+   "U3": {
+    ".": 1.0
+   },
+   "U4": {
+    ".": 1.0
+   },
+   "U5": {
+    ".": 1.0
+   }
+  },
+  "ctx_position": {
+   "INSUFF": {
+    "no_ctx": 1.0
+   },
+   "OOS": {
+    "no_ctx": 1.0
+   },
+   "U1": {
+    "no_ctx": 1.0
+   },
+   "U2": {
+    "no_ctx": 1.0
+   },
+   "U3": {
+    "no_ctx": 1.0
+   },
+   "U4": {
+    "no_ctx": 1.0
+   },
+   "U5": {
+    "no_ctx": 1.0
+   }
+  },
+  "casing": {
+   "INSUFF": {
+    "upper_start": 1.0
+   },
+   "OOS": {
+    "upper_start": 1.0
+   },
+   "U1": {
+    "upper_start": 1.0
+   },
+   "U2": {
+    "upper_start": 1.0
+   },
+   "U3": {
+    "upper_start": 1.0
+   },
+   "U4": {
+    "upper_start": 1.0
+   },
+   "U5": {
+    "upper_start": 1.0
+   }
+  }
+ }
+}

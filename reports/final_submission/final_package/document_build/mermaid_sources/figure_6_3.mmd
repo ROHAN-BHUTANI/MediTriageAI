@@ -1,0 +1,6 @@
+flowchart LR
+  T[Text, max 64 tokens] --> TK[SentencePiece tokenizer, xlm-roberta-base]
+  TK --> EM[Word embeddings: FROZEN, ~192 M parameters]
+  EM --> ENC[12 transformer layers: trainable]
+  ENC --> HD[Classification head: 7 outputs]
+  HD --> O[U1 U2 U3 U4 U5 INSUFF OOS]

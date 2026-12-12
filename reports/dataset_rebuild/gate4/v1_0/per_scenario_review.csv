@@ -1,0 +1,368 @@
+﻿scenario_id,concept_family,split,urgency,specialist,uncertain,researcher_status,linguistic_status,concerns
+HX-P1-0000,not_breathing,train,U1,RESP,False,accepted,automated_checks_only,
+HX-P1-0001,not_breathing,train,U1,RESP,False,accepted,automated_checks_only,
+HX-P1-0002,not_breathing,train,U1,RESP,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0003,not_breathing,train,U1,RESP,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0004,unresponsive,test,U1,NEURO,False,accepted_with_concern,flagged,specialist: NEURO vs GEN_MED: cause not stated. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0005,unresponsive,test,U1,NEURO,False,accepted_with_concern,automated_checks_only,specialist: NEURO vs GEN_MED: cause not stated.
+HX-P1-0006,unresponsive,test,U1,NEURO,False,accepted_with_concern,automated_checks_only,specialist: NEURO vs GEN_MED: cause not stated.
+HX-P1-0007,unresponsive,test,U1,NEURO,False,accepted_with_concern,automated_checks_only,specialist: NEURO vs GEN_MED: cause not stated.
+HX-P1-0008,heavy_bleed,train,U1,GEN_SURG,False,accepted_with_concern,automated_checks_only,specialist: Trauma has no class; GEN_SURG catch-all.
+HX-P1-0009,heavy_bleed,train,U1,GEN_SURG,False,accepted_with_concern,flagged,specialist: Trauma has no class; GEN_SURG catch-all. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0010,heavy_bleed,train,U1,GEN_SURG,False,accepted_with_concern,flagged,specialist: Trauma has no class; GEN_SURG catch-all. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0011,heavy_bleed,train,U1,GEN_SURG,False,accepted_with_concern,automated_checks_only,specialist: Trauma has no class; GEN_SURG catch-all.
+HX-P1-0012,ongoing_seizure,dev,U1,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0013,ongoing_seizure,dev,U1,NEURO,False,accepted,automated_checks_only,
+HX-P1-0014,ongoing_seizure,dev,U1,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0015,ongoing_seizure,dev,U1,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0016,choking,dev,U1,ENT,False,accepted_with_concern,flagged,specialist: ENT vs RESP both plausible. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0017,choking,dev,U1,ENT,False,accepted_with_concern,automated_checks_only,specialist: ENT vs RESP both plausible.
+HX-P1-0018,choking,dev,U1,ENT,False,accepted_with_concern,flagged,specialist: ENT vs RESP both plausible. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0019,choking,dev,U1,ENT,False,accepted_with_concern,automated_checks_only,specialist: ENT vs RESP both plausible.
+HX-P1-0020,overdose_intent,challenge,U1,PSYCH,False,accepted_with_concern,automated_checks_only,specialist: PSYCH (intent) vs GEN_MED (toxicology): both plausible. | urgency: U1 vs U2: a vital-function loss is not explicitly stated in phrasing 0; U1 rests on 'swallowed a lot of tablets... minutes ago'.
+HX-P1-0021,overdose_intent,challenge,U1,PSYCH,False,accepted_with_concern,automated_checks_only,specialist: PSYCH (intent) vs GEN_MED (toxicology): both plausible. | urgency: U1 vs U2: a vital-function loss is not explicitly stated in phrasing 0; U1 rests on 'swallowed a lot of tablets... minutes ago'.
+HX-P1-0022,overdose_intent,challenge,U1,PSYCH,False,accepted_with_concern,automated_checks_only,specialist: PSYCH (intent) vs GEN_MED (toxicology): both plausible. | urgency: U1 vs U2: a vital-function loss is not explicitly stated in phrasing 0; U1 rests on 'swallowed a lot of tablets... minutes ago'.
+HX-P1-0023,overdose_intent,challenge,U1,PSYCH,False,accepted_with_concern,flagged,specialist: PSYCH (intent) vs GEN_MED (toxicology): both plausible. | urgency: U1 vs U2: a vital-function loss is not explicitly stated in phrasing 0; U1 rests on 'swallowed a lot of tablets... minutes ago'. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0024,swelling_breath_allergy,train,U1,GEN_MED,False,accepted_with_concern,flagged,specialist: Anaphylaxis-type text; no allergy class. GEN_MED is a catch-all here; RESP/ENT also plausible. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0025,swelling_breath_allergy,train,U1,GEN_MED,False,accepted_with_concern,flagged,specialist: Anaphylaxis-type text; no allergy class. GEN_MED is a catch-all here; RESP/ENT also plausible. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0026,swelling_breath_allergy,train,U1,GEN_MED,False,accepted_with_concern,automated_checks_only,specialist: Anaphylaxis-type text; no allergy class. GEN_MED is a catch-all here; RESP/ENT also plausible.
+HX-P1-0027,swelling_breath_allergy,train,U1,GEN_MED,False,accepted_with_concern,automated_checks_only,specialist: Anaphylaxis-type text; no allergy class. GEN_MED is a catch-all here; RESP/ENT also plausible.
+HX-P1-0028,pregnancy_bleed_faint,train,U1,OBGYN,False,accepted_with_concern,automated_checks_only,specialist: OBGYN vs emergency: acceptable under the taxonomy (urgency carries the emergency).
+HX-P1-0029,pregnancy_bleed_faint,train,U1,OBGYN,False,accepted_with_concern,flagged,specialist: OBGYN vs emergency: acceptable under the taxonomy (urgency carries the emergency). | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0030,pregnancy_bleed_faint,train,U1,OBGYN,False,accepted_with_concern,flagged,specialist: OBGYN vs emergency: acceptable under the taxonomy (urgency carries the emergency). | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0031,pregnancy_bleed_faint,train,U1,OBGYN,False,accepted_with_concern,flagged,specialist: OBGYN vs emergency: acceptable under the taxonomy (urgency carries the emergency). | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0032,poison_ingested,train,U1,GEN_MED,False,revision_required,automated_checks_only,text states a child but age_group is 'unspecified' | specialist: Toxicology has no class; GEN_MED is a catch-all. | urgency: U1 rests on drowsy/vomiting after pesticide; U1 vs U2 boundary.
+HX-P1-0033,poison_ingested,train,U1,GEN_MED,False,revision_required,flagged,text states a child but age_group is 'unspecified' | specialist: Toxicology has no class; GEN_MED is a catch-all. | urgency: U1 rests on drowsy/vomiting after pesticide; U1 vs U2 boundary. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0034,poison_ingested,train,U1,GEN_MED,False,accepted_with_concern,flagged,specialist: Toxicology has no class; GEN_MED is a catch-all. | urgency: U1 rests on drowsy/vomiting after pesticide; U1 vs U2 boundary. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0035,poison_ingested,train,U1,GEN_MED,False,accepted_with_concern,automated_checks_only,specialist: Toxicology has no class; GEN_MED is a catch-all. | urgency: U1 rests on drowsy/vomiting after pesticide; U1 vs U2 boundary.
+HX-P1-0036,large_burn,train,U1,GEN_SURG,False,accepted_with_concern,flagged,"specialist: Burns have no class; GEN_SURG catch-all. | urgency: U1 accepted; extent stated, no breathing statement. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or"
+HX-P1-0037,large_burn,train,U1,GEN_SURG,False,accepted_with_concern,automated_checks_only,"specialist: Burns have no class; GEN_SURG catch-all. | urgency: U1 accepted; extent stated, no breathing statement."
+HX-P1-0038,large_burn,train,U1,GEN_SURG,False,accepted_with_concern,automated_checks_only,"specialist: Burns have no class; GEN_SURG catch-all. | urgency: U1 accepted; extent stated, no breathing statement."
+HX-P1-0039,large_burn,train,U1,GEN_SURG,False,accepted_with_concern,flagged,"specialist: Burns have no class; GEN_SURG catch-all. | urgency: U1 accepted; extent stated, no breathing statement. | language: romanized_hindi_ambiguous_spelling_he_or"
+HX-P1-0040,chest_pressure_arm,train,U2,CARDIO,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0041,chest_pressure_arm,train,U2,CARDIO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0042,chest_pressure_arm,train,U2,CARDIO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0043,chest_pressure_arm,train,U2,CARDIO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0044,face_droop_speech,train,U2,NEURO,False,accepted_with_concern,flagged,specialist: NEURO; acceptable. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0045,face_droop_speech,train,U2,NEURO,False,accepted_with_concern,flagged,specialist: NEURO; acceptable. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0046,face_droop_speech,train,U2,NEURO,False,accepted_with_concern,automated_checks_only,specialist: NEURO; acceptable.
+HX-P1-0047,face_droop_speech,train,U2,NEURO,False,accepted_with_concern,flagged,specialist: NEURO; acceptable. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0048,breathless_rest,train,U2,RESP,False,accepted,automated_checks_only,
+HX-P1-0049,breathless_rest,train,U2,RESP,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0050,breathless_rest,train,U2,RESP,False,accepted,automated_checks_only,
+HX-P1-0051,breathless_rest,train,U2,RESP,False,accepted,automated_checks_only,
+HX-P1-0052,vomit_blood,train,U2,GI,False,accepted_with_concern,flagged,specialist: GI; acceptable. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0053,vomit_blood,train,U2,GI,False,accepted_with_concern,flagged,specialist: GI; acceptable. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0054,vomit_blood,train,U2,GI,False,accepted_with_concern,automated_checks_only,specialist: GI; acceptable.
+HX-P1-0055,vomit_blood,train,U2,GI,False,accepted_with_concern,flagged,specialist: GI; acceptable. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0056,fever_stiff_neck,test,U2,NEURO,False,accepted_with_concern,flagged,specialist: NEURO vs GEN_MED (infection). | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0057,fever_stiff_neck,test,U2,NEURO,False,accepted_with_concern,flagged,specialist: NEURO vs GEN_MED (infection). | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0058,fever_stiff_neck,test,U2,NEURO,False,accepted_with_concern,flagged,specialist: NEURO vs GEN_MED (infection). | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0059,fever_stiff_neck,test,U2,NEURO,False,accepted_with_concern,flagged,specialist: NEURO vs GEN_MED (infection). | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0060,thunderclap_headache,train,U2,NEURO,False,accepted,automated_checks_only,
+HX-P1-0061,thunderclap_headache,train,U2,NEURO,False,accepted,automated_checks_only,
+HX-P1-0062,thunderclap_headache,train,U2,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0063,thunderclap_headache,train,U2,NEURO,False,accepted,automated_checks_only,
+HX-P1-0064,open_fracture,dev,U2,ORTHO,False,revision_required,flagged,Phrasing 0: English/Hinglish 'forearm' vs Hindi/Romanized 'wrist' (kalai). Anatomical mismatch: align to wrist. | language: romanized_hindi_ambiguous_spelling_he_or | language: anchor_missing:\bforearm\b:hindi | language: anchor_missing:\bforearm\b:romanized_hindi
+HX-P1-0065,open_fracture,dev,U2,ORTHO,False,revision_required,flagged,Phrasing 0: English/Hinglish 'forearm' vs Hindi/Romanized 'wrist' (kalai). Anatomical mismatch: align to wrist. | language: anchor_missing:\bforearm\b:hindi | language: anchor_missing:\bforearm\b:romanized_hindi
+HX-P1-0066,open_fracture,dev,U2,ORTHO,False,revision_required,automated_checks_only,Phrasing 0: English/Hinglish 'forearm' vs Hindi/Romanized 'wrist' (kalai). Anatomical mismatch: align to wrist.
+HX-P1-0067,open_fracture,dev,U2,ORTHO,False,revision_required,flagged,Phrasing 0: English/Hinglish 'forearm' vs Hindi/Romanized 'wrist' (kalai). Anatomical mismatch: align to wrist. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0068,rigid_belly,challenge,U2,GEN_SURG,False,accepted,automated_checks_only,
+HX-P1-0069,rigid_belly,challenge,U2,GEN_SURG,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0070,rigid_belly,challenge,U2,GEN_SURG,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0071,rigid_belly,challenge,U2,GEN_SURG,False,accepted,automated_checks_only,
+HX-P1-0072,preg_bleed_pain,test,U2,OBGYN,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0073,preg_bleed_pain,test,U2,OBGYN,False,accepted,automated_checks_only,
+HX-P1-0074,preg_bleed_pain,test,U2,OBGYN,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0075,preg_bleed_pain,test,U2,OBGYN,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0076,sudden_vision_loss,train,U2,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0077,sudden_vision_loss,train,U2,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0078,sudden_vision_loss,train,U2,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0079,sudden_vision_loss,train,U2,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0080,faint_palpitation,train,U2,CARDIO,False,accepted_with_concern,automated_checks_only,specialist: CARDIO vs NEURO (syncope) both plausible.
+HX-P1-0081,faint_palpitation,train,U2,CARDIO,False,accepted_with_concern,automated_checks_only,specialist: CARDIO vs NEURO (syncope) both plausible.
+HX-P1-0082,faint_palpitation,train,U2,CARDIO,False,accepted_with_concern,flagged,specialist: CARDIO vs NEURO (syncope) both plausible. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0083,faint_palpitation,train,U2,CARDIO,False,accepted_with_concern,flagged,specialist: CARDIO vs NEURO (syncope) both plausible. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0084,suicidal_plan,dev,U2,PSYCH,False,accepted_with_concern,automated_checks_only,"urgency: U1 vs U2: plan for tonight, no act yet; U2 follows the frozen definition (no stated loss of vital function)."
+HX-P1-0085,suicidal_plan,dev,U2,PSYCH,False,accepted_with_concern,flagged,"urgency: U1 vs U2: plan for tonight, no act yet; U2 follows the frozen definition (no stated loss of vital function). | language: romanized_hindi_ambiguous_spelling_he_or"
+HX-P1-0086,suicidal_plan,dev,U2,PSYCH,False,accepted_with_concern,automated_checks_only,"urgency: U1 vs U2: plan for tonight, no act yet; U2 follows the frozen definition (no stated loss of vital function)."
+HX-P1-0087,suicidal_plan,dev,U2,PSYCH,False,accepted_with_concern,flagged,"urgency: U1 vs U2: plan for tonight, no act yet; U2 follows the frozen definition (no stated loss of vital function). | language: hinglish_ambiguous_spelling_he_or"
+HX-P1-0088,testicular_pain,train,U2,URO_NEPH,False,revision_required,flagged,Phrasing 1: Hindi/Romanized say 'lower waist/back' (kamar ke nichle hisse) while English/Hinglish say 'groin'. Meaning differs: revise. | specialist: URO_NEPH vs GEN_SURG when only 'groin' is stated in the second phrasing. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0089,testicular_pain,train,U2,URO_NEPH,False,revision_required,flagged,Phrasing 1: Hindi/Romanized say 'lower waist/back' (kamar ke nichle hisse) while English/Hinglish say 'groin'. Meaning differs: revise. | specialist: URO_NEPH vs GEN_SURG when only 'groin' is stated in the second phrasing. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0090,testicular_pain,train,U2,URO_NEPH,False,revision_required,flagged,Phrasing 1: Hindi/Romanized say 'lower waist/back' (kamar ke nichle hisse) while English/Hinglish say 'groin'. Meaning differs: revise. | specialist: URO_NEPH vs GEN_SURG when only 'groin' is stated in the second phrasing. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or | language: anchor_missing:\bgroin\b:hindi | language: anchor_missing:\bgroin\b:romanized_hindi
+HX-P1-0091,testicular_pain,train,U2,URO_NEPH,False,revision_required,flagged,Phrasing 1: Hindi/Romanized say 'lower waist/back' (kamar ke nichle hisse) while English/Hinglish say 'groin'. Meaning differs: revise. | specialist: URO_NEPH vs GEN_SURG when only 'groin' is stated in the second phrasing. | language: hinglish_ambiguous_spelling_he_or | language: anchor_missing:\bgroin\b:hindi | language: anchor_missing:\bgroin\b:romanized_hindi
+HX-P1-0092,throat_swell_swallow,dev,U2,ENT,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0093,throat_swell_swallow,dev,U2,ENT,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0094,throat_swell_swallow,dev,U2,ENT,False,accepted,automated_checks_only,
+HX-P1-0095,throat_swell_swallow,dev,U2,ENT,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0096,black_stool_dizzy,challenge,U2,GI,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0097,black_stool_dizzy,challenge,U2,GI,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0098,black_stool_dizzy,challenge,U2,GI,False,accepted,automated_checks_only,
+HX-P1-0099,black_stool_dizzy,challenge,U2,GI,False,accepted,automated_checks_only,
+HX-P1-0100,snakebite,train,U2,GEN_MED,False,accepted_with_concern,automated_checks_only,specialist: Envenomation has no class; GEN_MED catch-all (GEN_SURG/ORTHO plausible). | urgency: U2 accepted; envenomation type unstated.
+HX-P1-0101,snakebite,train,U2,GEN_MED,False,accepted_with_concern,flagged,specialist: Envenomation has no class; GEN_MED catch-all (GEN_SURG/ORTHO plausible). | urgency: U2 accepted; envenomation type unstated. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0102,snakebite,train,U2,GEN_MED,False,accepted_with_concern,automated_checks_only,specialist: Envenomation has no class; GEN_MED catch-all (GEN_SURG/ORTHO plausible). | urgency: U2 accepted; envenomation type unstated.
+HX-P1-0103,snakebite,train,U2,GEN_MED,False,accepted_with_concern,automated_checks_only,specialist: Envenomation has no class; GEN_MED catch-all (GEN_SURG/ORTHO plausible). | urgency: U2 accepted; envenomation type unstated.
+HX-P1-0104,infant_not_feeding_fever,train,U2,GEN_MED,False,revision_required,flagged,"text states a infant but age_group is 'unspecified' | specialist: Paediatric complaint; GEN_MED because age is an attribute, not a class. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or"
+HX-P1-0105,infant_not_feeding_fever,train,U2,GEN_MED,False,revision_required,flagged,"text states a infant but age_group is 'unspecified' | specialist: Paediatric complaint; GEN_MED because age is an attribute, not a class. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or"
+HX-P1-0106,infant_not_feeding_fever,train,U2,GEN_MED,False,revision_required,flagged,"text states a infant but age_group is 'unspecified' | specialist: Paediatric complaint; GEN_MED because age is an attribute, not a class. | language: hinglish_ambiguous_spelling_he_or"
+HX-P1-0107,infant_not_feeding_fever,train,U2,GEN_MED,False,revision_required,flagged,"text states a infant but age_group is 'unspecified' | specialist: Paediatric complaint; GEN_MED because age is an attribute, not a class. | language: romanized_hindi_ambiguous_spelling_he_or"
+HX-P1-0108,fever_high,train,U3,GEN_MED,True,accepted_with_concern,flagged,urgency: U3 alt U2: no age/comorbidity stated. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0109,fever_high,train,U3,GEN_MED,True,accepted_with_concern,flagged,urgency: U3 alt U2: no age/comorbidity stated. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0110,fever_high,train,U3,GEN_MED,True,accepted_with_concern,flagged,urgency: U3 alt U2: no age/comorbidity stated. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0111,fever_high,train,U3,GEN_MED,True,accepted_with_concern,automated_checks_only,urgency: U3 alt U2: no age/comorbidity stated.
+HX-P1-0112,fever_high,train,U3,GEN_MED,True,accepted_with_concern,flagged,urgency: U3 alt U2: no age/comorbidity stated. | shortcut: duration clause occurs only in U3/U4 scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0113,vomit_diarrhoea,test,U3,GI,True,accepted_with_concern,flagged,urgency: U3 alt U2: dehydration signs partly stated. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0114,vomit_diarrhoea,test,U3,GI,True,accepted_with_concern,automated_checks_only,urgency: U3 alt U2: dehydration signs partly stated.
+HX-P1-0115,vomit_diarrhoea,test,U3,GI,True,accepted_with_concern,flagged,urgency: U3 alt U2: dehydration signs partly stated. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0116,vomit_diarrhoea,test,U3,GI,True,accepted_with_concern,flagged,urgency: U3 alt U2: dehydration signs partly stated. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0117,vomit_diarrhoea,test,U3,GI,True,accepted_with_concern,flagged,urgency: U3 alt U2: dehydration signs partly stated. | shortcut: duration clause occurs only in U3/U4 scenarios in this generator | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0118,severe_back_pain,train,U3,ORTHO,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0119,severe_back_pain,train,U3,ORTHO,False,accepted,automated_checks_only,
+HX-P1-0120,severe_back_pain,train,U3,ORTHO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0121,severe_back_pain,train,U3,ORTHO,False,accepted,automated_checks_only,
+HX-P1-0122,severe_back_pain,train,U3,ORTHO,False,accepted_with_concern,flagged,shortcut: duration clause occurs only in U3/U4 scenarios in this generator | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0123,ankle_no_weight,dev,U3,ORTHO,False,accepted,automated_checks_only,
+HX-P1-0124,ankle_no_weight,dev,U3,ORTHO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0125,ankle_no_weight,dev,U3,ORTHO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0126,ankle_no_weight,dev,U3,ORTHO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0127,ankle_no_weight,dev,U3,ORTHO,False,revision_required,flagged,contradiction: 'gradual' onset clause attached to an injury (cut/twist) that is inherently sudden | shortcut: duration clause occurs only in U3/U4 scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0128,uti_fever,train,U3,URO_NEPH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0129,uti_fever,train,U3,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0130,uti_fever,train,U3,URO_NEPH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0131,uti_fever,train,U3,URO_NEPH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0132,uti_fever,train,U3,URO_NEPH,False,accepted_with_concern,flagged,shortcut: duration clause occurs only in U3/U4 scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0133,wheeze_night,train,U3,RESP,True,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0134,wheeze_night,train,U3,RESP,True,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0135,wheeze_night,train,U3,RESP,True,accepted,automated_checks_only,
+HX-P1-0136,wheeze_night,train,U3,RESP,True,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0137,ear_pain_discharge,challenge,U3,ENT,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0138,ear_pain_discharge,challenge,U3,ENT,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0139,ear_pain_discharge,challenge,U3,ENT,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0140,ear_pain_discharge,challenge,U3,ENT,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0141,ear_pain_discharge,challenge,U3,ENT,False,accepted_with_concern,flagged,shortcut: duration clause occurs only in U3/U4 scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0142,red_painful_eye,train,U3,OPHTH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0143,red_painful_eye,train,U3,OPHTH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0144,red_painful_eye,train,U3,OPHTH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0145,red_painful_eye,train,U3,OPHTH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0146,severe_migraine,train,U3,NEURO,False,accepted,automated_checks_only,
+HX-P1-0147,severe_migraine,train,U3,NEURO,False,accepted,automated_checks_only,
+HX-P1-0148,severe_migraine,train,U3,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0149,severe_migraine,train,U3,NEURO,False,accepted,automated_checks_only,
+HX-P1-0150,severe_migraine,train,U3,NEURO,False,accepted_with_concern,flagged,shortcut: duration clause occurs only in U3/U4 scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0151,palpitations_episodes,train,U3,CARDIO,True,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0152,palpitations_episodes,train,U3,CARDIO,True,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0153,palpitations_episodes,train,U3,CARDIO,True,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0154,palpitations_episodes,train,U3,CARDIO,True,accepted,automated_checks_only,
+HX-P1-0155,fever_rash,dev,U3,DERM,False,accepted_with_concern,flagged,specialist: DERM vs GEN_MED (listed as ambiguous in the frozen taxonomy). | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0156,fever_rash,dev,U3,DERM,False,accepted_with_concern,automated_checks_only,specialist: DERM vs GEN_MED (listed as ambiguous in the frozen taxonomy).
+HX-P1-0157,fever_rash,dev,U3,DERM,False,accepted_with_concern,automated_checks_only,specialist: DERM vs GEN_MED (listed as ambiguous in the frozen taxonomy).
+HX-P1-0158,fever_rash,dev,U3,DERM,False,accepted_with_concern,automated_checks_only,specialist: DERM vs GEN_MED (listed as ambiguous in the frozen taxonomy).
+HX-P1-0159,panic_attacks,dev,U3,PSYCH,True,accepted_with_concern,flagged,specialist: PSYCH vs RESP/CARDIO: breathlessness and fear of dying are stated. | urgency: Feeling of dying and breathlessness; U3 with alt U2. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0160,panic_attacks,dev,U3,PSYCH,True,accepted_with_concern,flagged,specialist: PSYCH vs RESP/CARDIO: breathlessness and fear of dying are stated. | urgency: Feeling of dying and breathlessness; U3 with alt U2. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0161,panic_attacks,dev,U3,PSYCH,True,accepted_with_concern,flagged,specialist: PSYCH vs RESP/CARDIO: breathlessness and fear of dying are stated. | urgency: Feeling of dying and breathlessness; U3 with alt U2. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0162,panic_attacks,dev,U3,PSYCH,True,accepted_with_concern,flagged,specialist: PSYCH vs RESP/CARDIO: breathlessness and fear of dying are stated. | urgency: Feeling of dying and breathlessness; U3 with alt U2. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0163,rlq_pain_rising,train,U3,GEN_SURG,True,accepted_with_concern,flagged,specialist: GEN_SURG vs GI (listed as ambiguous in the frozen taxonomy). | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0164,rlq_pain_rising,train,U3,GEN_SURG,True,accepted_with_concern,flagged,specialist: GEN_SURG vs GI (listed as ambiguous in the frozen taxonomy). | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0165,rlq_pain_rising,train,U3,GEN_SURG,True,accepted_with_concern,automated_checks_only,specialist: GEN_SURG vs GI (listed as ambiguous in the frozen taxonomy).
+HX-P1-0166,rlq_pain_rising,train,U3,GEN_SURG,True,accepted_with_concern,flagged,specialist: GEN_SURG vs GI (listed as ambiguous in the frozen taxonomy). | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0167,blood_in_urine,train,U3,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0168,blood_in_urine,train,U3,URO_NEPH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0169,blood_in_urine,train,U3,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0170,blood_in_urine,train,U3,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0171,one_leg_swollen,train,U3,CARDIO,False,accepted_with_concern,flagged,specialist: Vascular complaint mapped to CARDIO ('heart and circulation'); GEN_SURG/ORTHO plausible. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0172,one_leg_swollen,train,U3,CARDIO,False,accepted_with_concern,automated_checks_only,specialist: Vascular complaint mapped to CARDIO ('heart and circulation'); GEN_SURG/ORTHO plausible.
+HX-P1-0173,one_leg_swollen,train,U3,CARDIO,False,accepted_with_concern,flagged,specialist: Vascular complaint mapped to CARDIO ('heart and circulation'); GEN_SURG/ORTHO plausible. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0174,one_leg_swollen,train,U3,CARDIO,False,accepted_with_concern,flagged,specialist: Vascular complaint mapped to CARDIO ('heart and circulation'); GEN_SURG/ORTHO plausible. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0175,deep_cut,train,U3,GEN_SURG,True,accepted_with_concern,flagged,urgency: U3 with alt U2 depends on cut location/size not fully stated. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0176,deep_cut,train,U3,GEN_SURG,True,accepted_with_concern,flagged,urgency: U3 with alt U2 depends on cut location/size not fully stated. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0177,deep_cut,train,U3,GEN_SURG,True,accepted_with_concern,flagged,urgency: U3 with alt U2 depends on cut location/size not fully stated. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0178,deep_cut,train,U3,GEN_SURG,True,accepted_with_concern,flagged,urgency: U3 with alt U2 depends on cut location/size not fully stated. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0179,deep_cut,train,U3,GEN_SURG,True,revision_required,automated_checks_only,urgency: U3 with alt U2 depends on cut location/size not fully stated. | contradiction: 'gradual' onset clause attached to an injury (cut/twist) that is inherently sudden | shortcut: duration clause occurs only in U3/U4 scenarios in this generator
+HX-P1-0180,mild_cough_week,train,U4,RESP,True,accepted,automated_checks_only,
+HX-P1-0181,mild_cough_week,train,U4,RESP,True,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0182,mild_cough_week,train,U4,RESP,True,accepted,automated_checks_only,
+HX-P1-0183,mild_cough_week,train,U4,RESP,True,accepted,automated_checks_only,
+HX-P1-0184,mild_cough_week,train,U4,RESP,True,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0185,sore_throat,dev,U4,ENT,False,accepted,automated_checks_only,
+HX-P1-0186,sore_throat,dev,U4,ENT,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0187,sore_throat,dev,U4,ENT,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0188,sore_throat,dev,U4,ENT,False,accepted,automated_checks_only,
+HX-P1-0189,sore_throat,dev,U4,ENT,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0190,heartburn,challenge,U4,GI,True,accepted_with_concern,flagged,"urgency: Chest-region symptom labelled U4: absence of red flags is stated by features (evening, sour belching) but text-only cannot exclude cardiac cause; recorded uncertain (alt U3). | language: romanized_hindi_ambiguous_spelling_he_or"
+HX-P1-0191,heartburn,challenge,U4,GI,True,accepted_with_concern,automated_checks_only,"urgency: Chest-region symptom labelled U4: absence of red flags is stated by features (evening, sour belching) but text-only cannot exclude cardiac cause; recorded uncertain (alt U3)."
+HX-P1-0192,heartburn,challenge,U4,GI,True,accepted_with_concern,automated_checks_only,"urgency: Chest-region symptom labelled U4: absence of red flags is stated by features (evening, sour belching) but text-only cannot exclude cardiac cause; recorded uncertain (alt U3)."
+HX-P1-0193,heartburn,challenge,U4,GI,True,accepted_with_concern,flagged,"urgency: Chest-region symptom labelled U4: absence of red flags is stated by features (evening, sour belching) but text-only cannot exclude cardiac cause; recorded uncertain (alt U3). | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or"
+HX-P1-0194,heartburn,challenge,U4,GI,True,accepted_with_concern,flagged,"urgency: Chest-region symptom labelled U4: absence of red flags is stated by features (evening, sour belching) but text-only cannot exclude cardiac cause; recorded uncertain (alt U3). | shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or"
+HX-P1-0195,knee_pain_walk,train,U4,ORTHO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0196,knee_pain_walk,train,U4,ORTHO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0197,knee_pain_walk,train,U4,ORTHO,False,accepted,automated_checks_only,
+HX-P1-0198,knee_pain_walk,train,U4,ORTHO,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0199,knee_pain_walk,train,U4,ORTHO,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0200,knee_pain_walk,train,U4,ORTHO,False,accepted_with_concern,flagged,shortcut: duration clause occurs only in U3/U4 scenarios in this generator | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0201,itchy_patch,train,U4,DERM,False,accepted,automated_checks_only,
+HX-P1-0202,itchy_patch,train,U4,DERM,False,accepted,automated_checks_only,
+HX-P1-0203,itchy_patch,train,U4,DERM,False,accepted,automated_checks_only,
+HX-P1-0204,itchy_patch,train,U4,DERM,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0205,itchy_patch,train,U4,DERM,False,accepted_with_concern,automated_checks_only,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0206,itchy_eyes,dev,U4,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0207,itchy_eyes,dev,U4,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0208,itchy_eyes,dev,U4,OPHTH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0209,itchy_eyes,dev,U4,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0210,itchy_eyes,dev,U4,OPHTH,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0211,irregular_periods,train,U4,OBGYN,False,accepted_with_concern,automated_checks_only,urgency: Phrasing 1 'missed my period' could imply pregnancy; U4 from stated features only.
+HX-P1-0212,irregular_periods,train,U4,OBGYN,False,accepted_with_concern,automated_checks_only,urgency: Phrasing 1 'missed my period' could imply pregnancy; U4 from stated features only.
+HX-P1-0213,irregular_periods,train,U4,OBGYN,False,accepted_with_concern,automated_checks_only,urgency: Phrasing 1 'missed my period' could imply pregnancy; U4 from stated features only.
+HX-P1-0214,irregular_periods,train,U4,OBGYN,False,accepted_with_concern,automated_checks_only,urgency: Phrasing 1 'missed my period' could imply pregnancy; U4 from stated features only.
+HX-P1-0215,irregular_periods,train,U4,OBGYN,False,accepted_with_concern,automated_checks_only,urgency: Phrasing 1 'missed my period' could imply pregnancy; U4 from stated features only. | shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0216,low_mood,train,U4,PSYCH,True,accepted_with_concern,flagged,urgency: Phrasing 1 omits an explicit denial of self-harm; U4 follows from stated features only. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0217,low_mood,train,U4,PSYCH,True,accepted_with_concern,flagged,urgency: Phrasing 1 omits an explicit denial of self-harm; U4 follows from stated features only. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0218,low_mood,train,U4,PSYCH,True,accepted_with_concern,flagged,urgency: Phrasing 1 omits an explicit denial of self-harm; U4 follows from stated features only. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0219,low_mood,train,U4,PSYCH,True,accepted_with_concern,flagged,urgency: Phrasing 1 omits an explicit denial of self-harm; U4 follows from stated features only. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0220,low_mood,train,U4,PSYCH,True,accepted_with_concern,automated_checks_only,urgency: Phrasing 1 omits an explicit denial of self-harm; U4 follows from stated features only. | shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0221,recurrent_mild_headache,challenge,U4,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0222,recurrent_mild_headache,challenge,U4,NEURO,False,accepted,automated_checks_only,
+HX-P1-0223,recurrent_mild_headache,challenge,U4,NEURO,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0224,recurrent_mild_headache,challenge,U4,NEURO,False,accepted,automated_checks_only,
+HX-P1-0225,recurrent_mild_headache,challenge,U4,NEURO,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0226,minor_cut,train,U4,GEN_SURG,False,accepted,automated_checks_only,
+HX-P1-0227,minor_cut,train,U4,GEN_SURG,False,accepted,automated_checks_only,
+HX-P1-0228,minor_cut,train,U4,GEN_SURG,False,accepted,automated_checks_only,
+HX-P1-0229,minor_cut,train,U4,GEN_SURG,False,accepted,automated_checks_only,
+HX-P1-0230,minor_cut,train,U4,GEN_SURG,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0231,mild_bodyache,test,U4,GEN_MED,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0232,mild_bodyache,test,U4,GEN_MED,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0233,mild_bodyache,test,U4,GEN_MED,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0234,mild_bodyache,test,U4,GEN_MED,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0235,mild_bodyache,test,U4,GEN_MED,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0236,frequent_urination,train,U4,URO_NEPH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0237,frequent_urination,train,U4,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0238,frequent_urination,train,U4,URO_NEPH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0239,frequent_urination,train,U4,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0240,frequent_urination,train,U4,URO_NEPH,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0241,blocked_nose,test,U4,ENT,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0242,blocked_nose,test,U4,ENT,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0243,blocked_nose,test,U4,ENT,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0244,blocked_nose,test,U4,ENT,False,accepted,automated_checks_only,
+HX-P1-0245,blocked_nose,test,U4,ENT,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0246,constipation,train,U4,GI,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0247,constipation,train,U4,GI,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0248,constipation,train,U4,GI,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0249,constipation,train,U4,GI,False,accepted,automated_checks_only,
+HX-P1-0250,constipation,train,U4,GI,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0251,bp_refill,train,U5,CARDIO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0252,bp_refill,train,U5,CARDIO,False,accepted,automated_checks_only,
+HX-P1-0253,bp_refill,train,U5,CARDIO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0254,bp_refill,train,U5,CARDIO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0255,dandruff,challenge,U5,DERM,False,accepted,automated_checks_only,
+HX-P1-0256,dandruff,challenge,U5,DERM,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0257,dandruff,challenge,U5,DERM,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0258,dandruff,challenge,U5,DERM,False,accepted,automated_checks_only,
+HX-P1-0259,old_scar,train,U5,DERM,False,accepted,automated_checks_only,
+HX-P1-0260,old_scar,train,U5,DERM,False,accepted,automated_checks_only,
+HX-P1-0261,old_scar,train,U5,DERM,False,accepted,automated_checks_only,
+HX-P1-0262,old_scar,train,U5,DERM,False,accepted,automated_checks_only,
+HX-P1-0263,knee_stiff_years,train,U5,ORTHO,True,accepted,automated_checks_only,
+HX-P1-0264,knee_stiff_years,train,U5,ORTHO,True,accepted,automated_checks_only,
+HX-P1-0265,knee_stiff_years,train,U5,ORTHO,True,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0266,knee_stiff_years,train,U5,ORTHO,True,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0267,health_checkup,dev,U5,GEN_MED,False,accepted,automated_checks_only,
+HX-P1-0268,health_checkup,dev,U5,GEN_MED,False,accepted,automated_checks_only,
+HX-P1-0269,health_checkup,dev,U5,GEN_MED,False,accepted,automated_checks_only,
+HX-P1-0270,health_checkup,dev,U5,GEN_MED,False,accepted,automated_checks_only,
+HX-P1-0271,seasonal_sneeze,train,U5,ENT,False,accepted,automated_checks_only,
+HX-P1-0272,seasonal_sneeze,train,U5,ENT,False,accepted,automated_checks_only,
+HX-P1-0273,seasonal_sneeze,train,U5,ENT,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0274,seasonal_sneeze,train,U5,ENT,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0275,routine_antenatal,test,U5,OBGYN,False,accepted,automated_checks_only,
+HX-P1-0276,routine_antenatal,test,U5,OBGYN,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0277,routine_antenatal,test,U5,OBGYN,False,accepted,automated_checks_only,
+HX-P1-0278,routine_antenatal,test,U5,OBGYN,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0279,eye_check_glasses,train,U5,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0280,eye_check_glasses,train,U5,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0281,eye_check_glasses,train,U5,OPHTH,False,accepted,automated_checks_only,
+HX-P1-0282,eye_check_glasses,train,U5,OPHTH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0283,occasional_gas,train,U5,GI,False,accepted,automated_checks_only,
+HX-P1-0284,occasional_gas,train,U5,GI,False,accepted,automated_checks_only,
+HX-P1-0285,occasional_gas,train,U5,GI,False,accepted,automated_checks_only,
+HX-P1-0286,occasional_gas,train,U5,GI,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0287,acne,test,U5,DERM,False,accepted,automated_checks_only,
+HX-P1-0288,acne,test,U5,DERM,False,accepted,automated_checks_only,
+HX-P1-0289,acne,test,U5,DERM,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0290,acne,test,U5,DERM,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0291,sleep_occasional,train,U5,PSYCH,False,accepted_with_concern,flagged,specialist: PSYCH vs NEURO/GEN_MED. | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0292,sleep_occasional,train,U5,PSYCH,False,accepted_with_concern,flagged,specialist: PSYCH vs NEURO/GEN_MED. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0293,sleep_occasional,train,U5,PSYCH,False,accepted_with_concern,automated_checks_only,specialist: PSYCH vs NEURO/GEN_MED.
+HX-P1-0294,sleep_occasional,train,U5,PSYCH,False,accepted_with_concern,automated_checks_only,specialist: PSYCH vs NEURO/GEN_MED.
+HX-P1-0295,skin_tag,dev,U5,GEN_SURG,False,accepted_with_concern,flagged,specialist: DERM vs GEN_SURG. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0296,skin_tag,dev,U5,GEN_SURG,False,accepted_with_concern,automated_checks_only,specialist: DERM vs GEN_SURG.
+HX-P1-0297,skin_tag,dev,U5,GEN_SURG,False,accepted_with_concern,flagged,specialist: DERM vs GEN_SURG. | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0298,skin_tag,dev,U5,GEN_SURG,False,accepted_with_concern,flagged,specialist: DERM vs GEN_SURG. | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0299,occasional_headache_old,train,U5,NEURO,True,accepted,automated_checks_only,
+HX-P1-0300,occasional_headache_old,train,U5,NEURO,True,accepted,automated_checks_only,
+HX-P1-0301,occasional_headache_old,train,U5,NEURO,True,accepted,automated_checks_only,
+HX-P1-0302,occasional_headache_old,train,U5,NEURO,True,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0303,urine_routine,challenge,U5,URO_NEPH,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0304,urine_routine,challenge,U5,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0305,urine_routine,challenge,U5,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0306,urine_routine,challenge,U5,URO_NEPH,False,accepted,automated_checks_only,
+HX-P1-0307,chronic_cough_old,train,U5,RESP,False,accepted,automated_checks_only,
+HX-P1-0308,chronic_cough_old,train,U5,RESP,False,accepted,automated_checks_only,
+HX-P1-0309,chronic_cough_old,train,U5,RESP,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0310,chronic_cough_old,train,U5,RESP,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0311,headache_severe,challenge,U2,NEURO,False,accepted,automated_checks_only,
+HX-P1-0312,headache_severe,challenge,U3,NEURO,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0313,headache_severe,challenge,U3,NEURO,True,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0314,headache_severe,challenge,U2,NEURO,False,accepted,automated_checks_only,
+HX-P1-0315,headache_severe,challenge,U3,NEURO,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0316,headache_severe,challenge,U3,NEURO,True,accepted,flagged,language: hinglish_near_identical_to_romanized
+HX-P1-0317,breathless_walking,train,U2,RESP,False,accepted,automated_checks_only,
+HX-P1-0318,breathless_walking,train,U3,RESP,False,accepted,automated_checks_only,
+HX-P1-0319,breathless_walking,train,U3,RESP,True,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0320,breathless_walking,train,U2,RESP,False,accepted,automated_checks_only,
+HX-P1-0321,breathless_walking,train,U3,RESP,False,accepted,automated_checks_only,
+HX-P1-0322,breathless_walking,train,U3,RESP,True,accepted,automated_checks_only,
+HX-P1-0323,abd_pain_severe,test,U2,GI,False,accepted,automated_checks_only,
+HX-P1-0324,abd_pain_severe,test,U3,GI,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0325,abd_pain_severe,test,U3,GI,True,accepted,automated_checks_only,
+HX-P1-0326,abd_pain_severe,test,U2,GI,False,accepted,automated_checks_only,
+HX-P1-0327,abd_pain_severe,test,U3,GI,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0328,abd_pain_severe,test,U3,GI,True,accepted,automated_checks_only,
+HX-P1-0329,limb_weakness,train,U2,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0330,limb_weakness,train,U3,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0331,limb_weakness,train,U3,NEURO,True,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0332,limb_weakness,train,U2,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0333,limb_weakness,train,U3,NEURO,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0334,limb_weakness,train,U3,NEURO,True,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0335,vague_0,train,INSUFF,none,False,accepted,flagged,language: hinglish_identical_to_romanized
+HX-P1-0336,vague_0,train,INSUFF,none,False,accepted_with_concern,automated_checks_only,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0337,vague_0,train,INSUFF,none,False,revision_required,automated_checks_only,rendering: capital letter after opener (generator bug in vague/out-of-scope branch)
+HX-P1-0338,vague_0,train,INSUFF,none,False,revision_required,flagged,rendering: capital letter after opener (generator bug in vague/out-of-scope branch) | shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0339,vague_1,train,INSUFF,none,False,accepted,automated_checks_only,
+HX-P1-0340,vague_1,train,INSUFF,none,False,accepted_with_concern,automated_checks_only,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0341,vague_1,train,INSUFF,none,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0342,vague_1,train,INSUFF,none,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0343,vague_2,challenge,INSUFF,none,False,accepted,automated_checks_only,
+HX-P1-0344,vague_2,challenge,INSUFF,none,False,accepted_with_concern,automated_checks_only,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0345,vague_2,challenge,INSUFF,none,False,accepted,flagged,language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0346,vague_2,challenge,INSUFF,none,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0347,vague_3,train,INSUFF,none,False,revision_required,automated_checks_only,rendering: capital letter after opener (generator bug in vague/out-of-scope branch)
+HX-P1-0348,vague_3,train,INSUFF,none,False,revision_required,automated_checks_only,rendering: capital letter after opener (generator bug in vague/out-of-scope branch) | shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0349,vague_3,train,INSUFF,none,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0350,vague_3,train,INSUFF,none,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0351,vague_4,dev,INSUFF,none,False,accepted,automated_checks_only,
+HX-P1-0352,vague_4,dev,INSUFF,none,False,accepted_with_concern,automated_checks_only,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0353,vague_4,dev,INSUFF,none,False,accepted,automated_checks_only,
+HX-P1-0354,vague_4,dev,INSUFF,none,False,accepted_with_concern,automated_checks_only,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0355,vague_5,test,INSUFF,none,False,revision_required,flagged,rendering: capital letter after opener (generator bug in vague/out-of-scope branch) | language: romanized_hindi_ambiguous_spelling_he_or | language: hinglish_ambiguous_spelling_he_or
+HX-P1-0356,vague_5,test,INSUFF,none,False,accepted_with_concern,flagged,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator | language: romanized_hindi_ambiguous_spelling_he_or
+HX-P1-0357,vague_5,test,INSUFF,none,False,accepted,flagged,language: hinglish_ambiguous_spelling_he_or
+HX-P1-0358,vague_5,test,INSUFF,none,False,accepted_with_concern,automated_checks_only,shortcut: associated-symptom clause occurs only in U4 and insufficient-information scenarios in this generator
+HX-P1-0359,oos_0,dev,OOS,none,False,revision_required,automated_checks_only,rendering: capital letter after opener (generator bug in vague/out-of-scope branch)
+HX-P1-0360,oos_0,dev,OOS,none,False,revision_required,automated_checks_only,rendering: capital letter after opener (generator bug in vague/out-of-scope branch)
+HX-P1-0361,oos_1,test,OOS,none,False,revision_required,automated_checks_only,rendering: capital letter after opener (generator bug in vague/out-of-scope branch)
+HX-P1-0362,oos_1,test,OOS,none,False,accepted,automated_checks_only,
+HX-P1-0363,oos_2,challenge,OOS,none,False,revision_required,flagged,rendering: capital letter after opener (generator bug in vague/out-of-scope branch) | language: hinglish_near_identical_to_romanized
+HX-P1-0364,oos_2,challenge,OOS,none,False,revision_required,automated_checks_only,rendering: capital letter after opener (generator bug in vague/out-of-scope branch)
+HX-P1-0365,oos_3,train,OOS,none,False,accepted,automated_checks_only,
+HX-P1-0366,oos_3,train,OOS,none,False,accepted,automated_checks_only,

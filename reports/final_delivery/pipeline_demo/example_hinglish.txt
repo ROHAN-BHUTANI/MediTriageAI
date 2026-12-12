@@ -1,0 +1,28 @@
+MODEL : XLM-R base encoder -> [CLS] (last_hidden_state[:,0,:]) -> Dropout(0.1) -> Linear(768,13) + Linear(768,5)
+CKPT  : results\xlm_roberta_large\checkpoint.pt  epoch=0 global_step=0  trained=False
+VOCAB : 250002 + 39 custom = 250041; embedding matrix [250041, 768]
+
+TEXT  : Mera bhut dard ho raha hai aur bukhar bhi hai
+TOKENS: ['<s>', '▁Mera', 'bhut', '▁dar', 'd', '▁ho', '▁raha', '▁hai', '▁aur', '▁bu', 'khar', '▁bhi', '▁hai', '</s>']
+IDS   : [0, 40758, 250014, 1011, 71, 739, 8980, 1337, 9090, 373, 121660, 15926, 1337, 2]
+MASK  : [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+SEQ LEN: 14  | custom-token hits: [('bhut', 250014)]
+SHAPES: {"input_ids": [1, 14], "embedding_output": [1, 14, 768], "last_hidden_state": [1, 14, 768], "cls_vector": [1, 768], "logits_specialist": [13], "logits_severity": [5]}
+CLS norm 18.694
+
+SPECIALIST logits/softmax (sorted):
+  CARDIO_PULM    logit=+0.6140  p=0.1226
+  OBGYN          logit=+0.4753  p=0.1067
+  ENT_OPHTHALMO  logit=+0.4451  p=0.1035
+  PSYCH          logit=+0.3904  p=0.0980
+  ONCOLOGY_HEME  logit=+0.2563  p=0.0857
+
+SEVERITY logits/softmax (sorted):
+  S2             logit=+0.1592  p=0.2668
+  S3             logit=-0.0333  p=0.2201
+  S5             logit=-0.2103  p=0.1844
+  S1             logit=-0.2301  p=0.1808
+  S4             logit=-0.4297  p=0.1480
+
+PRED  : specialist=CARDIO_PULM  severity=S2   (252.0 ms, CPU)
+NOT A MEDICAL DECISION. Research mechanics demo.

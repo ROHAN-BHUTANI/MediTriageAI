@@ -1,0 +1,8696 @@
+{
+ "derived_from": "pilot_v1.jsonl",
+ "source_sha256": "f791bd26062b6edd9907fd581a348aedc0fc2e5afda1281c2184c5093fdb2cbe",
+ "version": "0.1.1-pilot-revised",
+ "summary": {
+  "added_phrasing_C_all_languages": 367,
+  "reverted_ambiguous_respelling": 263,
+  "derived_from_explicit_text": 6,
+  "meaning_alignment": 8,
+  "removed_contradictory_gradual_onset_clause": 2,
+  "capitalization_after_opener": 51
+ },
+ "scenarios": [
+  {
+   "scenario_id": "HX-P1-0000",
+   "family": "not_breathing",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0001",
+   "family": "not_breathing",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0002",
+   "family": "not_breathing",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0003",
+   "family": "not_breathing",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0004",
+   "family": "unresponsive",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0005",
+   "family": "unresponsive",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0006",
+   "family": "unresponsive",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0007",
+   "family": "unresponsive",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0008",
+   "family": "heavy_bleed",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0009",
+   "family": "heavy_bleed",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0010",
+   "family": "heavy_bleed",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0011",
+   "family": "heavy_bleed",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0012",
+   "family": "ongoing_seizure",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0013",
+   "family": "ongoing_seizure",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0014",
+   "family": "ongoing_seizure",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0015",
+   "family": "ongoing_seizure",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0016",
+   "family": "choking",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0017",
+   "family": "choking",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0018",
+   "family": "choking",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0019",
+   "family": "choking",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0020",
+   "family": "overdose_intent",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0021",
+   "family": "overdose_intent",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0022",
+   "family": "overdose_intent",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0023",
+   "family": "overdose_intent",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0024",
+   "family": "swelling_breath_allergy",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0025",
+   "family": "swelling_breath_allergy",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "or"
+     ],
+     "new": [
+      "aur",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0026",
+   "family": "swelling_breath_allergy",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0027",
+   "family": "swelling_breath_allergy",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0028",
+   "family": "pregnancy_bleed_faint",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0029",
+   "family": "pregnancy_bleed_faint",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0030",
+   "family": "pregnancy_bleed_faint",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0031",
+   "family": "pregnancy_bleed_faint",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0032",
+   "family": "poison_ingested",
+   "changes": [
+    {
+     "field": "scenario.age_group",
+     "change": "derived_from_explicit_text",
+     "old": "unspecified",
+     "new": "child"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0033",
+   "family": "poison_ingested",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "scenario.age_group",
+     "change": "derived_from_explicit_text",
+     "old": "unspecified",
+     "new": "child"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0034",
+   "family": "poison_ingested",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0035",
+   "family": "poison_ingested",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0036",
+   "family": "large_burn",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0037",
+   "family": "large_burn",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0038",
+   "family": "large_burn",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0039",
+   "family": "large_burn",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0040",
+   "family": "chest_pressure_arm",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0041",
+   "family": "chest_pressure_arm",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0042",
+   "family": "chest_pressure_arm",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 5
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0043",
+   "family": "chest_pressure_arm",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0044",
+   "family": "face_droop_speech",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0045",
+   "family": "face_droop_speech",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0046",
+   "family": "face_droop_speech",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0047",
+   "family": "face_droop_speech",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0048",
+   "family": "breathless_rest",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0049",
+   "family": "breathless_rest",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0050",
+   "family": "breathless_rest",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0051",
+   "family": "breathless_rest",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0052",
+   "family": "vomit_blood",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0053",
+   "family": "vomit_blood",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0054",
+   "family": "vomit_blood",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0055",
+   "family": "vomit_blood",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0056",
+   "family": "fever_stiff_neck",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0057",
+   "family": "fever_stiff_neck",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0058",
+   "family": "fever_stiff_neck",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0059",
+   "family": "fever_stiff_neck",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0060",
+   "family": "thunderclap_headache",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0061",
+   "family": "thunderclap_headache",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0062",
+   "family": "thunderclap_headache",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0063",
+   "family": "thunderclap_headache",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 4
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0064",
+   "family": "open_fracture",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "meaning_alignment",
+     "old": "sticking out of my forearm",
+     "new": "sticking out near my wrist"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "meaning_alignment",
+     "old": "forearm se bone",
+     "new": "wrist ke paas se bone"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0065",
+   "family": "open_fracture",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "meaning_alignment",
+     "old": "sticking out of my forearm",
+     "new": "sticking out near my wrist"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "meaning_alignment",
+     "old": "forearm se bone",
+     "new": "wrist ke paas se bone"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0066",
+   "family": "open_fracture",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0067",
+   "family": "open_fracture",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0068",
+   "family": "rigid_belly",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0069",
+   "family": "rigid_belly",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0070",
+   "family": "rigid_belly",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0071",
+   "family": "rigid_belly",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0072",
+   "family": "preg_bleed_pain",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0073",
+   "family": "preg_bleed_pain",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0074",
+   "family": "preg_bleed_pain",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0075",
+   "family": "preg_bleed_pain",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0076",
+   "family": "sudden_vision_loss",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0077",
+   "family": "sudden_vision_loss",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0078",
+   "family": "sudden_vision_loss",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 10
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0079",
+   "family": "sudden_vision_loss",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0080",
+   "family": "faint_palpitation",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0081",
+   "family": "faint_palpitation",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0082",
+   "family": "faint_palpitation",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0083",
+   "family": "faint_palpitation",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0084",
+   "family": "suicidal_plan",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0085",
+   "family": "suicidal_plan",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0086",
+   "family": "suicidal_plan",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0087",
+   "family": "suicidal_plan",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0088",
+   "family": "testicular_pain",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0089",
+   "family": "testicular_pain",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he",
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai",
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0090",
+   "family": "testicular_pain",
+   "changes": [
+    {
+     "field": "variants.hindi.text",
+     "change": "meaning_alignment",
+     "old": "कमर के निचले हिस्से में",
+     "new": "जाँघ के जोड़ के पास"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "meaning_alignment",
+     "old": "kamar ke nichle hisse mein",
+     "new": "jaangh ke jod ke paas"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0091",
+   "family": "testicular_pain",
+   "changes": [
+    {
+     "field": "variants.hindi.text",
+     "change": "meaning_alignment",
+     "old": "कमर के निचले हिस्से में",
+     "new": "जाँघ के जोड़ के पास"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "meaning_alignment",
+     "old": "kamar ke nichle hisse mein",
+     "new": "jaangh ke jod ke paas"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0092",
+   "family": "throat_swell_swallow",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0093",
+   "family": "throat_swell_swallow",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0094",
+   "family": "throat_swell_swallow",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0095",
+   "family": "throat_swell_swallow",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0096",
+   "family": "black_stool_dizzy",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0097",
+   "family": "black_stool_dizzy",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0098",
+   "family": "black_stool_dizzy",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0099",
+   "family": "black_stool_dizzy",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0100",
+   "family": "snakebite",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0101",
+   "family": "snakebite",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0102",
+   "family": "snakebite",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0103",
+   "family": "snakebite",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0104",
+   "family": "infant_not_feeding_fever",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "scenario.age_group",
+     "change": "derived_from_explicit_text",
+     "old": "unspecified",
+     "new": "infant"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0105",
+   "family": "infant_not_feeding_fever",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "scenario.age_group",
+     "change": "derived_from_explicit_text",
+     "old": "unspecified",
+     "new": "infant"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0106",
+   "family": "infant_not_feeding_fever",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "scenario.age_group",
+     "change": "derived_from_explicit_text",
+     "old": "unspecified",
+     "new": "infant"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0107",
+   "family": "infant_not_feeding_fever",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "scenario.age_group",
+     "change": "derived_from_explicit_text",
+     "old": "unspecified",
+     "new": "infant"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0108",
+   "family": "fever_high",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0109",
+   "family": "fever_high",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0110",
+   "family": "fever_high",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0111",
+   "family": "fever_high",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0112",
+   "family": "fever_high",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0113",
+   "family": "vomit_diarrhoea",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "or"
+     ],
+     "new": [
+      "aur",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0114",
+   "family": "vomit_diarrhoea",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0115",
+   "family": "vomit_diarrhoea",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 4
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0116",
+   "family": "vomit_diarrhoea",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0117",
+   "family": "vomit_diarrhoea",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0118",
+   "family": "severe_back_pain",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0119",
+   "family": "severe_back_pain",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0120",
+   "family": "severe_back_pain",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0121",
+   "family": "severe_back_pain",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0122",
+   "family": "severe_back_pain",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0123",
+   "family": "ankle_no_weight",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0124",
+   "family": "ankle_no_weight",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0125",
+   "family": "ankle_no_weight",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 5
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0126",
+   "family": "ankle_no_weight",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "or"
+     ],
+     "new": [
+      "aur",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0127",
+   "family": "ankle_no_weight",
+   "changes": [
+    {
+     "field": "scenario.onset",
+     "change": "removed_contradictory_gradual_onset_clause",
+     "old": "gradual",
+     "new": null
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0128",
+   "family": "uti_fever",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0129",
+   "family": "uti_fever",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0130",
+   "family": "uti_fever",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0131",
+   "family": "uti_fever",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0132",
+   "family": "uti_fever",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0133",
+   "family": "wheeze_night",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "or"
+     ],
+     "new": [
+      "aur",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "or"
+     ],
+     "new": [
+      "aur",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0134",
+   "family": "wheeze_night",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0135",
+   "family": "wheeze_night",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 6
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0136",
+   "family": "wheeze_night",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0137",
+   "family": "ear_pain_discharge",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0138",
+   "family": "ear_pain_discharge",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0139",
+   "family": "ear_pain_discharge",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0140",
+   "family": "ear_pain_discharge",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0141",
+   "family": "ear_pain_discharge",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0142",
+   "family": "red_painful_eye",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0143",
+   "family": "red_painful_eye",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0144",
+   "family": "red_painful_eye",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0145",
+   "family": "red_painful_eye",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0146",
+   "family": "severe_migraine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0147",
+   "family": "severe_migraine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0148",
+   "family": "severe_migraine",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0149",
+   "family": "severe_migraine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0150",
+   "family": "severe_migraine",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0151",
+   "family": "palpitations_episodes",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0152",
+   "family": "palpitations_episodes",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0153",
+   "family": "palpitations_episodes",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0154",
+   "family": "palpitations_episodes",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 6
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0155",
+   "family": "fever_rash",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0156",
+   "family": "fever_rash",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0157",
+   "family": "fever_rash",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0158",
+   "family": "fever_rash",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0159",
+   "family": "panic_attacks",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0160",
+   "family": "panic_attacks",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0161",
+   "family": "panic_attacks",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 4
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0162",
+   "family": "panic_attacks",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0163",
+   "family": "rlq_pain_rising",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0164",
+   "family": "rlq_pain_rising",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "or"
+     ],
+     "new": [
+      "aur",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0165",
+   "family": "rlq_pain_rising",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0166",
+   "family": "rlq_pain_rising",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0167",
+   "family": "blood_in_urine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0168",
+   "family": "blood_in_urine",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0169",
+   "family": "blood_in_urine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0170",
+   "family": "blood_in_urine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0171",
+   "family": "one_leg_swollen",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0172",
+   "family": "one_leg_swollen",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0173",
+   "family": "one_leg_swollen",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0174",
+   "family": "one_leg_swollen",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0175",
+   "family": "deep_cut",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0176",
+   "family": "deep_cut",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0177",
+   "family": "deep_cut",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0178",
+   "family": "deep_cut",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0179",
+   "family": "deep_cut",
+   "changes": [
+    {
+     "field": "scenario.onset",
+     "change": "removed_contradictory_gradual_onset_clause",
+     "old": "gradual",
+     "new": null
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0180",
+   "family": "mild_cough_week",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0181",
+   "family": "mild_cough_week",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0182",
+   "family": "mild_cough_week",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0183",
+   "family": "mild_cough_week",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0184",
+   "family": "mild_cough_week",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0185",
+   "family": "sore_throat",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0186",
+   "family": "sore_throat",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0187",
+   "family": "sore_throat",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0188",
+   "family": "sore_throat",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0189",
+   "family": "sore_throat",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0190",
+   "family": "heartburn",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0191",
+   "family": "heartburn",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0192",
+   "family": "heartburn",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0193",
+   "family": "heartburn",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0194",
+   "family": "heartburn",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0195",
+   "family": "knee_pain_walk",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0196",
+   "family": "knee_pain_walk",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0197",
+   "family": "knee_pain_walk",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0198",
+   "family": "knee_pain_walk",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0199",
+   "family": "knee_pain_walk",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0200",
+   "family": "knee_pain_walk",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0201",
+   "family": "itchy_patch",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0202",
+   "family": "itchy_patch",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0203",
+   "family": "itchy_patch",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0204",
+   "family": "itchy_patch",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0205",
+   "family": "itchy_patch",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0206",
+   "family": "itchy_eyes",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0207",
+   "family": "itchy_eyes",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0208",
+   "family": "itchy_eyes",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0209",
+   "family": "itchy_eyes",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0210",
+   "family": "itchy_eyes",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0211",
+   "family": "irregular_periods",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0212",
+   "family": "irregular_periods",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0213",
+   "family": "irregular_periods",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0214",
+   "family": "irregular_periods",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0215",
+   "family": "irregular_periods",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0216",
+   "family": "low_mood",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0217",
+   "family": "low_mood",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0218",
+   "family": "low_mood",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0219",
+   "family": "low_mood",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0220",
+   "family": "low_mood",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0221",
+   "family": "recurrent_mild_headache",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0222",
+   "family": "recurrent_mild_headache",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0223",
+   "family": "recurrent_mild_headache",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0224",
+   "family": "recurrent_mild_headache",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0225",
+   "family": "recurrent_mild_headache",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0226",
+   "family": "minor_cut",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0227",
+   "family": "minor_cut",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0228",
+   "family": "minor_cut",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0229",
+   "family": "minor_cut",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0230",
+   "family": "minor_cut",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0231",
+   "family": "mild_bodyache",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0232",
+   "family": "mild_bodyache",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0233",
+   "family": "mild_bodyache",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0234",
+   "family": "mild_bodyache",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0235",
+   "family": "mild_bodyache",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0236",
+   "family": "frequent_urination",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0237",
+   "family": "frequent_urination",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0238",
+   "family": "frequent_urination",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0239",
+   "family": "frequent_urination",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0240",
+   "family": "frequent_urination",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0241",
+   "family": "blocked_nose",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0242",
+   "family": "blocked_nose",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0243",
+   "family": "blocked_nose",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0244",
+   "family": "blocked_nose",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0245",
+   "family": "blocked_nose",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0246",
+   "family": "constipation",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0247",
+   "family": "constipation",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0248",
+   "family": "constipation",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0249",
+   "family": "constipation",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0250",
+   "family": "constipation",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0251",
+   "family": "bp_refill",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0252",
+   "family": "bp_refill",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0253",
+   "family": "bp_refill",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0254",
+   "family": "bp_refill",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0255",
+   "family": "dandruff",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0256",
+   "family": "dandruff",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0257",
+   "family": "dandruff",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0258",
+   "family": "dandruff",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0259",
+   "family": "old_scar",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0260",
+   "family": "old_scar",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0261",
+   "family": "old_scar",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0262",
+   "family": "old_scar",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0263",
+   "family": "knee_stiff_years",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0264",
+   "family": "knee_stiff_years",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0265",
+   "family": "knee_stiff_years",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0266",
+   "family": "knee_stiff_years",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0267",
+   "family": "health_checkup",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0268",
+   "family": "health_checkup",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0269",
+   "family": "health_checkup",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0270",
+   "family": "health_checkup",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0271",
+   "family": "seasonal_sneeze",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0272",
+   "family": "seasonal_sneeze",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0273",
+   "family": "seasonal_sneeze",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0274",
+   "family": "seasonal_sneeze",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0275",
+   "family": "routine_antenatal",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0276",
+   "family": "routine_antenatal",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0277",
+   "family": "routine_antenatal",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0278",
+   "family": "routine_antenatal",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0279",
+   "family": "eye_check_glasses",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0280",
+   "family": "eye_check_glasses",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0281",
+   "family": "eye_check_glasses",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0282",
+   "family": "eye_check_glasses",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 4
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0283",
+   "family": "occasional_gas",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0284",
+   "family": "occasional_gas",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0285",
+   "family": "occasional_gas",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0286",
+   "family": "occasional_gas",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0287",
+   "family": "acne",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0288",
+   "family": "acne",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0289",
+   "family": "acne",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0290",
+   "family": "acne",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 5
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0291",
+   "family": "sleep_occasional",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0292",
+   "family": "sleep_occasional",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0293",
+   "family": "sleep_occasional",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0294",
+   "family": "sleep_occasional",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0295",
+   "family": "skin_tag",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0296",
+   "family": "skin_tag",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0297",
+   "family": "skin_tag",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0298",
+   "family": "skin_tag",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "or"
+     ],
+     "new": [
+      "hai",
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0299",
+   "family": "occasional_headache_old",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0300",
+   "family": "occasional_headache_old",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0301",
+   "family": "occasional_headache_old",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0302",
+   "family": "occasional_headache_old",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0303",
+   "family": "urine_routine",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0304",
+   "family": "urine_routine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0305",
+   "family": "urine_routine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 4
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0306",
+   "family": "urine_routine",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0307",
+   "family": "chronic_cough_old",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0308",
+   "family": "chronic_cough_old",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0309",
+   "family": "chronic_cough_old",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0310",
+   "family": "chronic_cough_old",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0311",
+   "family": "headache_severe",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0312",
+   "family": "headache_severe",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0313",
+   "family": "headache_severe",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0314",
+   "family": "headache_severe",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0315",
+   "family": "headache_severe",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0316",
+   "family": "headache_severe",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0317",
+   "family": "breathless_walking",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0318",
+   "family": "breathless_walking",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0319",
+   "family": "breathless_walking",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0320",
+   "family": "breathless_walking",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0321",
+   "family": "breathless_walking",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0322",
+   "family": "breathless_walking",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0323",
+   "family": "abd_pain_severe",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0324",
+   "family": "abd_pain_severe",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0325",
+   "family": "abd_pain_severe",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0326",
+   "family": "abd_pain_severe",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0327",
+   "family": "abd_pain_severe",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0328",
+   "family": "abd_pain_severe",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0329",
+   "family": "limb_weakness",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0330",
+   "family": "limb_weakness",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0331",
+   "family": "limb_weakness",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or",
+      "he"
+     ],
+     "new": [
+      "aur",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0332",
+   "family": "limb_weakness",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0333",
+   "family": "limb_weakness",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0334",
+   "family": "limb_weakness",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "or"
+     ],
+     "new": [
+      "aur"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0335",
+   "family": "vague_0",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0336",
+   "family": "vague_0",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Doctor sahab, Meri tabiyat theak nahin h",
+     "new": "Doctor sahab, meri tabiyat theak nahin h"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help kijiye, Meri tabiyat theek n",
+     "new": "Please help kijiye, meri tabiyat theek n"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0337",
+   "family": "vague_0",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Something is not right wit",
+     "new": "Hello doctor, something is not right wit"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Kripya madad kijiye, Kuch theek nahin la",
+     "new": "Kripya madad kijiye, kuch theek nahin la"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help kijiye, Kuch theek nahi lag ",
+     "new": "Please help kijiye, kuch theek nahi lag "
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0338",
+   "family": "vague_0",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Something is not right wit",
+     "new": "Hello doctor, something is not right wit"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hi, Kuch theak nahi lag raha. Tiredness ",
+     "new": "Hi, kuch theak nahi lag raha. Tiredness "
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 8
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0339",
+   "family": "vague_1",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Kripya madad kijiye, Subah se achha nhi ",
+     "new": "Kripya madad kijiye, subah se achha nhi "
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Doctor sahab, Subah se achha nahi lag ra",
+     "new": "Doctor sahab, subah se achha nahi lag ra"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0340",
+   "family": "vague_1",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0341",
+   "family": "vague_1",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 6
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0342",
+   "family": "vague_1",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Kripya madad kijiye, Aaj bas ajeeb sa la",
+     "new": "Kripya madad kijiye, aaj bas ajeeb sa la"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help kijiye, Aaj bas weird sa fee",
+     "new": "Please help kijiye, aaj bas weird sa fee"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0343",
+   "family": "vague_2",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Kripya madad kijiye, Muje pareshaani hai",
+     "new": "Kripya madad kijiye, muje pareshaani hai"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Doctor sahab, Mujhe problem hai, please ",
+     "new": "Doctor sahab, mujhe problem hai, please "
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0344",
+   "family": "vague_2",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Doctor sahab, Mujhe pareshaani hai, krip",
+     "new": "Doctor sahab, mujhe pareshaani hai, krip"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0345",
+   "family": "vague_2",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Sir, Mujhey doctor ko dikhana he.",
+     "new": "Sir, mujhey doctor ko dikhana he."
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help kijiye, Mujhe doctor ko dikh",
+     "new": "Please help kijiye, mujhe doctor ko dikh"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0346",
+   "family": "vague_2",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Muje doctor ko dikhana hai",
+     "new": "Hello doctor, muje doctor ko dikhana hai"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0347",
+   "family": "vague_3",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Hi, My body feels strange.",
+     "new": "Hi, my body feels strange."
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Sir, Sharir ajeeb sa lag rahaa hai.",
+     "new": "Sir, sharir ajeeb sa lag rahaa hai."
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hi, Body ajeeb si lag rahee hai.",
+     "new": "Hi, body ajeeb si lag rahee hai."
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0348",
+   "family": "vague_3",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help, My body feels strange. I al",
+     "new": "Please help, my body feels strange. I al"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Doctor sahab, Sharir ajeeb sa lag raha h",
+     "new": "Doctor sahab, sharir ajeeb sa lag raha h"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Body ajeeb si lag rahi hai",
+     "new": "Hello doctor, body ajeeb si lag rahi hai"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0349",
+   "family": "vague_3",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Namaste doctor, Pata nahin mujhey kya hu",
+     "new": "Namaste doctor, pata nahin mujhey kya hu"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Pata nahi muje kya hua he.",
+     "new": "Hello doctor, pata nahi muje kya hua he."
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0350",
+   "family": "vague_3",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Kripya madad kijiye, Pata nhi mujhe kya ",
+     "new": "Kripya madad kijiye, pata nhi mujhe kya "
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Pata nahi mujhe kya hua ha",
+     "new": "Hello doctor, pata nahi mujhe kya hua ha"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0351",
+   "family": "vague_4",
+   "changes": [
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0352",
+   "family": "vague_4",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Sir, Mujhe bura lag raha hai, koi madad ",
+     "new": "Sir, mujhe bura lag raha hai, koi madad "
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help kijiye, Mujhe bura lag raha ",
+     "new": "Please help kijiye, mujhe bura lag raha "
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0353",
+   "family": "vague_4",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Kripya madad kijiye, Main theek nahin ho",
+     "new": "Kripya madad kijiye, main theek nahin ho"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 3
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0354",
+   "family": "vague_4",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Main theak nahi hoon. Tire",
+     "new": "Hello doctor, main theak nahi hoon. Tire"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0355",
+   "family": "vague_5",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Sir, Something hurts, I can't say exactl",
+     "new": "Sir, something hurts, I can't say exactl"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0356",
+   "family": "vague_5",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Sir, Kahin darad he, thik se bata nahin ",
+     "new": "Sir, kahin darad he, thik se bata nahin "
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help kijiye, Kahin pain hai, exac",
+     "new": "Please help kijiye, kahin pain hai, exac"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he",
+      "he"
+     ],
+     "new": [
+      "hai",
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0357",
+   "family": "vague_5",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Kuch discomfort sa he.",
+     "new": "Hello doctor, kuch discomfort sa he."
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "reverted_ambiguous_respelling",
+     "old": [
+      "he"
+     ],
+     "new": [
+      "hai"
+     ]
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0358",
+   "family": "vague_5",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Kripya madad kijiye, Kuch bechaini si ha",
+     "new": "Kripya madad kijiye, kuch bechaini si ha"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Sir, Kuch discomfort sa hai. Tiredness b",
+     "new": "Sir, kuch discomfort sa hai. Tiredness b"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0359",
+   "family": "oos_0",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help, What are the OPD timings to",
+     "new": "Please help, what are the OPD timings to"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help kijiye, Kal OPD ka timing ky",
+     "new": "Please help kijiye, kal OPD ka timing ky"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0360",
+   "family": "oos_0",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Hi, Where can I pay my hospital bill?",
+     "new": "Hi, where can I pay my hospital bill?"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hi, Hospital ka bill kahan pay karna hai",
+     "new": "Hi, hospital ka bill kahan pay karna hai"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0361",
+   "family": "oos_1",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help, Can you tell me the parking",
+     "new": "Please help, can you tell me the parking"
+    },
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Sir, Hospital mein parking ka shulk kitn",
+     "new": "Sir, hospital mein parking ka shulk kitn"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Hospital mein parking char",
+     "new": "Hello doctor, hospital mein parking char"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0362",
+   "family": "oos_1",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hi, Mujhe apni appointment ki date chang",
+     "new": "Hi, mujhe apni appointment ki date chang"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 2
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0363",
+   "family": "oos_2",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Good morning, How do I get my medical re",
+     "new": "Good morning, how do I get my medical re"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Sir, Muje apni medical report ki copy ka",
+     "new": "Sir, muje apni medical report ki copy ka"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0364",
+   "family": "oos_2",
+   "changes": [
+    {
+     "field": "variants.english.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Is the pharmacy open on Su",
+     "new": "Hello doctor, is the pharmacy open on Su"
+    },
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Please help kijiye, Kya Sunday ko pharma",
+     "new": "Please help kijiye, kya Sunday ko pharma"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0365",
+   "family": "oos_3",
+   "changes": [
+    {
+     "field": "variants.hinglish.text",
+     "change": "capitalization_after_opener",
+     "old": "Hello doctor, Registration counter kis f",
+     "new": "Hello doctor, registration counter kis f"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  },
+  {
+   "scenario_id": "HX-P1-0366",
+   "family": "oos_3",
+   "changes": [
+    {
+     "field": "variants.romanized_hindi.text",
+     "change": "capitalization_after_opener",
+     "old": "Namaste doctor, Kya aapke paas muft ambu",
+     "new": "Namaste doctor, kya aapke paas muft ambu"
+    },
+    {
+     "field": "extra_variants",
+     "change": "added_phrasing_C_all_languages",
+     "old": null,
+     "new": "C",
+     "attempts": 1
+    }
+   ],
+   "label_changed": false,
+   "split_changed": false
+  }
+ ]
+}

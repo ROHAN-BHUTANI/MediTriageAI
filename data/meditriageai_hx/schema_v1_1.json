@@ -1,0 +1,370 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MediTriageAI-HX scenario record (v1.1, additive over 1.0.0-pilot-frozen)",
+  "version": "1.1.0-pilot-revised",
+  "type": "object",
+  "required": [
+    "scenario_id",
+    "dataset_version",
+    "synthetic",
+    "variants",
+    "scenario",
+    "labels",
+    "quality",
+    "provenance"
+  ],
+  "properties": {
+    "scenario_id": {
+      "type": "string"
+    },
+    "dataset_version": {
+      "type": "string"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "generation_batch",
+        "generator_model",
+        "generator_version",
+        "generated_at",
+        "annotation_method",
+        "review_status"
+      ],
+      "properties": {
+        "generation_batch": {
+          "type": "string"
+        },
+        "generator_model": {
+          "type": "string"
+        },
+        "generator_version": {
+          "type": "string"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "source_scenario": {
+          "type": "string"
+        },
+        "annotation_method": {
+          "type": "string"
+        },
+        "review_status": {
+          "enum": [
+            "generated",
+            "automated_qa_passed",
+            "researcher_reviewed",
+            "clinician_reviewed",
+            "rejected"
+          ]
+        }
+      }
+    },
+    "variants": {
+      "type": "object",
+      "required": [
+        "english",
+        "hindi",
+        "romanized_hindi",
+        "hinglish"
+      ],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^.*$": {
+          "$ref": "#/$defs/variant"
+        }
+      }
+    },
+    "scenario": {
+      "type": "object",
+      "properties": {
+        "stated_symptoms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "onset": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "associated_symptoms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "severity_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "context": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "age_group": {
+          "enum": [
+            "unspecified",
+            "infant",
+            "child"
+          ]
+        },
+        "missing_information": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ambiguity_flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "age_basis": {
+          "enum": [
+            "explicit_in_text",
+            "not_stated"
+          ]
+        }
+      }
+    },
+    "labels": {
+      "type": "object",
+      "required": [
+        "primary_specialist",
+        "urgency",
+        "rationale",
+        "label_confidence",
+        "insufficient_information",
+        "out_of_scope",
+        "uncertain"
+      ],
+      "properties": {
+        "primary_specialist": {
+          "enum": [
+            "GEN_MED",
+            "CARDIO",
+            "RESP",
+            "NEURO",
+            "GI",
+            "GEN_SURG",
+            "ORTHO",
+            "ENT",
+            "OPHTH",
+            "DERM",
+            "OBGYN",
+            "PSYCH",
+            "URO_NEPH",
+            null
+          ]
+        },
+        "secondary_specialists": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "urgency": {
+          "enum": [
+            "U1",
+            "U2",
+            "U3",
+            "U4",
+            "U5",
+            null
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "label_confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "insufficient_information": {
+          "type": "boolean"
+        },
+        "out_of_scope": {
+          "type": "boolean"
+        },
+        "uncertain": {
+          "type": "boolean"
+        },
+        "alternative_urgency": {
+          "enum": [
+            "U1",
+            "U2",
+            "U3",
+            "U4",
+            "U5",
+            null
+          ]
+        }
+      }
+    },
+    "quality": {
+      "type": "object",
+      "properties": {
+        "automated_qa": {
+          "enum": [
+            "not_run",
+            "passed",
+            "failed"
+          ]
+        },
+        "researcher_review": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "clinician_review": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "null unless a qualified clinician actually reviewed"
+        },
+        "duplicate_similarity": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "translation_consistency": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "contradiction_flags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "split_group": {
+          "enum": [
+            "train",
+            "dev",
+            "test",
+            "challenge"
+          ]
+        }
+      }
+    },
+    "concept_family": {
+      "type": "string"
+    },
+    "extra_variants": {
+      "type": "object",
+      "description": "Additional authored phrasings linked to the same scenario_id",
+      "properties": {
+        "english": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "phrasing_id"
+            ]
+          }
+        },
+        "hindi": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "phrasing_id"
+            ]
+          }
+        },
+        "romanized_hindi": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "phrasing_id"
+            ]
+          }
+        },
+        "hinglish": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "phrasing_id"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "variant": {
+      "type": "object",
+      "required": [
+        "text"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_spelling": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "normalized_spelling": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language_composition": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "code_switching_pattern": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "variation_metadata": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

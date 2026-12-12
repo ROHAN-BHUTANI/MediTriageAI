@@ -1,0 +1,44 @@
+{
+ "urgency": {
+  "U1": 40,
+  "U2": 76,
+  "U3": 88,
+  "U4": 71,
+  "U5": 60,
+  "INSUFF": 24,
+  "OOS": 8
+ },
+ "specialist": {
+  "RESP": 27,
+  "NEURO": 46,
+  "GEN_SURG": 30,
+  "ENT": 27,
+  "PSYCH": 21,
+  "GEN_MED": 30,
+  "OBGYN": 17,
+  "CARDIO": 20,
+  "GI": 33,
+  "ORTHO": 24,
+  "OPHTH": 17,
+  "URO_NEPH": 22,
+  "DERM": 21,
+  "none": 32
+ },
+ "age_group": {
+  "unspecified": 361,
+  "child": 2,
+  "infant": 4
+ },
+ "uncertain": 62,
+ "researcher_review_status": {
+  "accepted": 216,
+  "accepted_with_concern": 151
+ },
+ "linguistic_review_status": {
+  "automated_checks_only": 363,
+  "flagged": 4
+ },
+ "automated_qa": {
+  "passed": 367
+ }
+}

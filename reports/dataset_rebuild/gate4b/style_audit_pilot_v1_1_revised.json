@@ -1,0 +1,306 @@
+{
+ "n_units": 734,
+ "association_cramers_v": {
+  "person": 0.55,
+  "form": 0.322,
+  "informal_marker": 0.0,
+  "negation": 0.234,
+  "time_expression": 0.39,
+  "length": 0.42,
+  "opener": 0.0,
+  "final_punctuation": 0.863,
+  "ctx_position": 0.255,
+  "casing": 0.0
+ },
+ "distribution_by_class": {
+  "person": {
+   "INSUFF": {
+    "first": 0.917,
+    "neutral": 0.083
+   },
+   "OOS": {
+    "first": 0.5,
+    "neutral": 0.5
+   },
+   "U1": {
+    "first": 0.175,
+    "neutral": 0.1,
+    "observer": 0.725
+   },
+   "U2": {
+    "first": 0.743,
+    "neutral": 0.191,
+    "observer": 0.066
+   },
+   "U3": {
+    "first": 0.767,
+    "neutral": 0.233
+   },
+   "U4": {
+    "first": 0.824,
+    "neutral": 0.176
+   },
+   "U5": {
+    "first": 0.867,
+    "neutral": 0.133
+   }
+  },
+  "form": {
+   "INSUFF": {
+    "fragment": 0.458,
+    "sentence": 0.542
+   },
+   "OOS": {
+    "fragment": 0.812,
+    "sentence": 0.188
+   },
+   "U1": {
+    "fragment": 0.075,
+    "sentence": 0.925
+   },
+   "U2": {
+    "fragment": 0.132,
+    "sentence": 0.868
+   },
+   "U3": {
+    "fragment": 0.159,
+    "sentence": 0.841
+   },
+   "U4": {
+    "fragment": 0.127,
+    "sentence": 0.873
+   },
+   "U5": {
+    "fragment": 0.175,
+    "sentence": 0.825
+   }
+  },
+  "informal_marker": {
+   "INSUFF": {
+    "informal": 0.729,
+    "neutral": 0.271
+   },
+   "OOS": {
+    "informal": 0.688,
+    "neutral": 0.312
+   },
+   "U1": {
+    "informal": 0.725,
+    "neutral": 0.275
+   },
+   "U2": {
+    "informal": 0.75,
+    "neutral": 0.25
+   },
+   "U3": {
+    "informal": 0.761,
+    "neutral": 0.239
+   },
+   "U4": {
+    "informal": 0.789,
+    "neutral": 0.211
+   },
+   "U5": {
+    "informal": 0.708,
+    "neutral": 0.292
+   }
+  },
+  "negation": {
+   "INSUFF": {
+    "neg": 0.375,
+    "no_neg": 0.625
+   },
+   "OOS": {
+    "no_neg": 1.0
+   },
+   "U1": {
+    "neg": 0.425,
+    "no_neg": 0.575
+   },
+   "U2": {
+    "neg": 0.184,
+    "no_neg": 0.816
+   },
+   "U3": {
+    "neg": 0.21,
+    "no_neg": 0.79
+   },
+   "U4": {
+    "neg": 0.451,
+    "no_neg": 0.549
+   },
+   "U5": {
+    "neg": 0.317,
+    "no_neg": 0.683
+   }
+  },
+  "time_expression": {
+   "INSUFF": {
+    "no_time": 0.729,
+    "time": 0.271
+   },
+   "OOS": {
+    "no_time": 0.625,
+    "time": 0.375
+   },
+   "U1": {
+    "no_time": 0.787,
+    "time": 0.212
+   },
+   "U2": {
+    "no_time": 0.717,
+    "time": 0.283
+   },
+   "U3": {
+    "no_time": 0.585,
+    "time": 0.415
+   },
+   "U4": {
+    "no_time": 0.19,
+    "time": 0.81
+   },
+   "U5": {
+    "no_time": 0.525,
+    "time": 0.475
+   }
+  },
+  "length": {
+   "INSUFF": {
+    "len9-14": 0.562,
+    "len<=8": 0.438
+   },
+   "OOS": {
+    "len9-14": 0.438,
+    "len<=8": 0.562
+   },
+   "U1": {
+    "len15+": 0.613,
+    "len9-14": 0.388
+   },
+   "U2": {
+    "len15+": 0.671,
+    "len9-14": 0.296,
+    "len<=8": 0.033
+   },
+   "U3": {
+    "len15+": 0.619,
+    "len9-14": 0.324,
+    "len<=8": 0.057
+   },
+   "U4": {
+    "len15+": 0.803,
+    "len9-14": 0.197
+   },
+   "U5": {
+    "len15+": 0.758,
+    "len9-14": 0.242
+   }
+  },
+  "opener": {
+   "INSUFF": {
+    "no_opener": 0.292,
+    "opener": 0.708
+   },
+   "OOS": {
+    "no_opener": 0.312,
+    "opener": 0.688
+   },
+   "U1": {
+    "no_opener": 0.275,
+    "opener": 0.725
+   },
+   "U2": {
+    "no_opener": 0.25,
+    "opener": 0.75
+   },
+   "U3": {
+    "no_opener": 0.239,
+    "opener": 0.761
+   },
+   "U4": {
+    "no_opener": 0.211,
+    "opener": 0.789
+   },
+   "U5": {
+    "no_opener": 0.292,
+    "opener": 0.708
+   }
+  },
+  "final_punctuation": {
+   "INSUFF": {
+    ".": 0.979,
+    "?": 0.021
+   },
+   "OOS": {
+    ".": 0.188,
+    "?": 0.812
+   },
+   "U1": {
+    ".": 1.0
+   },
+   "U2": {
+    ".": 1.0
+   },
+   "U3": {
+    ".": 1.0
+   },
+   "U4": {
+    ".": 1.0
+   },
+   "U5": {
+    ".": 1.0
+   }
+  },
+  "ctx_position": {
+   "INSUFF": {
+    "no_ctx": 1.0
+   },
+   "OOS": {
+    "no_ctx": 1.0
+   },
+   "U1": {
+    "ctx_last": 0.5,
+    "no_ctx": 0.5
+   },
+   "U2": {
+    "ctx_last": 0.447,
+    "no_ctx": 0.553
+   },
+   "U3": {
+    "ctx_last": 0.364,
+    "no_ctx": 0.636
+   },
+   "U4": {
+    "ctx_last": 0.394,
+    "no_ctx": 0.606
+   },
+   "U5": {
+    "ctx_last": 0.5,
+    "no_ctx": 0.5
+   }
+  },
+  "casing": {
+   "INSUFF": {
+    "upper_start": 1.0
+   },
+   "OOS": {
+    "upper_start": 1.0
+   },
+   "U1": {
+    "upper_start": 1.0
+   },
+   "U2": {
+    "upper_start": 1.0
+   },
+   "U3": {
+    "upper_start": 1.0
+   },
+   "U4": {
+    "upper_start": 1.0
+   },
+   "U5": {
+    "upper_start": 1.0
+   }
+  }
+ }
+}

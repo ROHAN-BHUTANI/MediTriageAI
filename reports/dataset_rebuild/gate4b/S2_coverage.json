@@ -1,0 +1,236 @@
+{
+ "seed": 20261213,
+ "n_families": 86,
+ "n_clusters": 53,
+ "auto_merged_pairs_cosine>=0.50": [],
+ "manual_groups": [
+  [
+   "thunderclap_headache",
+   "severe_migraine",
+   "recurrent_mild_headache",
+   "occasional_headache_old",
+   "headache_severe"
+  ],
+  [
+   "mild_cough_week",
+   "chronic_cough_old"
+  ],
+  [
+   "fever_high",
+   "fever_stiff_neck",
+   "fever_rash",
+   "infant_not_feeding_fever"
+  ],
+  [
+   "breathless_rest",
+   "breathless_walking",
+   "wheeze_night"
+  ],
+  [
+   "heavy_bleed",
+   "deep_cut",
+   "minor_cut"
+  ],
+  [
+   "pregnancy_bleed_faint",
+   "preg_bleed_pain",
+   "routine_antenatal"
+  ],
+  [
+   "rigid_belly",
+   "rlq_pain_rising",
+   "abd_pain_severe"
+  ],
+  [
+   "knee_pain_walk",
+   "knee_stiff_years"
+  ],
+  [
+   "blood_in_urine",
+   "urine_routine",
+   "frequent_urination",
+   "uti_fever"
+  ],
+  [
+   "sore_throat",
+   "throat_swell_swallow"
+  ],
+  [
+   "faint_palpitation",
+   "palpitations_episodes",
+   "panic_attacks"
+  ],
+  [
+   "vomit_blood",
+   "vomit_diarrhoea",
+   "black_stool_dizzy"
+  ],
+  [
+   "blocked_nose",
+   "seasonal_sneeze",
+   "itchy_eyes"
+  ],
+  [
+   "vague_0",
+   "vague_1",
+   "vague_2"
+  ],
+  [
+   "vague_3",
+   "vague_4",
+   "vague_5"
+  ],
+  [
+   "oos_0",
+   "oos_1"
+  ],
+  [
+   "oos_2",
+   "oos_3"
+  ]
+ ],
+ "search_score": 70,
+ "partition_families": {
+  "eval": 25,
+  "dev": 16,
+  "train": 45
+ },
+ "partition_scenarios": {
+  "train": 189,
+  "dev": 72,
+  "eval": 106
+ },
+ "by_specialist": {
+  "CARDIO": {
+   "train": 3,
+   "dev": 2,
+   "eval": 0
+  },
+  "DERM": {
+   "train": 3,
+   "dev": 1,
+   "eval": 1
+  },
+  "ENT": {
+   "train": 4,
+   "dev": 1,
+   "eval": 1
+  },
+  "GEN_MED": {
+   "train": 3,
+   "dev": 1,
+   "eval": 3
+  },
+  "GEN_SURG": {
+   "train": 2,
+   "dev": 3,
+   "eval": 2
+  },
+  "GI": {
+   "train": 5,
+   "dev": 1,
+   "eval": 1
+  },
+  "NEURO": {
+   "train": 2,
+   "dev": 6,
+   "eval": 2
+  },
+  "OBGYN": {
+   "train": 3,
+   "dev": 0,
+   "eval": 1
+  },
+  "OPHTH": {
+   "train": 2,
+   "dev": 0,
+   "eval": 2
+  },
+  "ORTHO": {
+   "train": 2,
+   "dev": 1,
+   "eval": 2
+  },
+  "PSYCH": {
+   "train": 4,
+   "dev": 0,
+   "eval": 1
+  },
+  "RESP": {
+   "train": 3,
+   "dev": 0,
+   "eval": 3
+  },
+  "URO_NEPH": {
+   "train": 4,
+   "dev": 0,
+   "eval": 1
+  },
+  "none": {
+   "train": 5,
+   "dev": 0,
+   "eval": 5
+  }
+ },
+ "by_urgency": {
+  "INSUFF": {
+   "train": 3,
+   "dev": 0,
+   "eval": 3
+  },
+  "OOS": {
+   "train": 2,
+   "dev": 0,
+   "eval": 2
+  },
+  "U1": {
+   "train": 5,
+   "dev": 2,
+   "eval": 3
+  },
+  "U2": {
+   "train": 9,
+   "dev": 5,
+   "eval": 7
+  },
+  "U3": {
+   "train": 9,
+   "dev": 5,
+   "eval": 6
+  },
+  "U4": {
+   "train": 8,
+   "dev": 3,
+   "eval": 3
+  },
+  "U5": {
+   "train": 9,
+   "dev": 2,
+   "eval": 4
+  }
+ },
+ "s1_for_comparison": {
+  "families_per_partition": {
+   "test": 11,
+   "dev": 14,
+   "challenge": 11,
+   "train": 50
+  },
+  "specialists_with_no_test_family": [
+   "CARDIO",
+   "GEN_SURG",
+   "OPHTH",
+   "ORTHO",
+   "PSYCH",
+   "RESP",
+   "URO_NEPH"
+  ],
+  "specialists_with_no_eval_family_s2": [
+   "CARDIO"
+  ]
+ },
+ "clusters_spanning_partitions": 0,
+ "max_cosine_between_families": 0.271,
+ "max_eval_families_per_cell": "see by_specialist / by_urgency; every cell has <=3 independent families => per-class recall CIs are wide (Wilson half-width >=0.29 at n=5)",
+ "evaluation_feasibility": "NOT reliable for 13-way specialist classification: 4-10 families per specialist in total, so eval holds 1-3 families per specialist. Urgency (7 classes) is evaluable only descriptively. S2 is a development protocol; a sealed fresh challenge set must be generated (see GATE4B_DATASET_REDESIGN.md)."
+}

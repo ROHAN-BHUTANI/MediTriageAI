@@ -1,0 +1,2218 @@
+{
+ "HX-P1-0000": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.271,
+  "translation_consistency": 0.442
+ },
+ "HX-P1-0001": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.295,
+  "translation_consistency": 0.423
+ },
+ "HX-P1-0002": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.33,
+  "translation_consistency": 0.441
+ },
+ "HX-P1-0003": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.342,
+  "translation_consistency": -0.026
+ },
+ "HX-P1-0004": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.159,
+  "translation_consistency": 0.275
+ },
+ "HX-P1-0005": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.346,
+  "translation_consistency": 0.085
+ },
+ "HX-P1-0006": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.25,
+  "translation_consistency": 0.383
+ },
+ "HX-P1-0007": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.283,
+  "translation_consistency": 0.288
+ },
+ "HX-P1-0008": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.275,
+  "translation_consistency": 0.257
+ },
+ "HX-P1-0009": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.303,
+  "translation_consistency": 0.34
+ },
+ "HX-P1-0010": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.155,
+  "translation_consistency": 0.306
+ },
+ "HX-P1-0011": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.331,
+  "translation_consistency": 0.222
+ },
+ "HX-P1-0012": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.33,
+  "translation_consistency": 0.423
+ },
+ "HX-P1-0013": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.32,
+  "translation_consistency": 0.312
+ },
+ "HX-P1-0014": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.183,
+  "translation_consistency": 0.276
+ },
+ "HX-P1-0015": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.434,
+  "translation_consistency": 0.169
+ },
+ "HX-P1-0016": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.271,
+  "translation_consistency": 0.13
+ },
+ "HX-P1-0017": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.323,
+  "translation_consistency": 0.214
+ },
+ "HX-P1-0018": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.237,
+  "translation_consistency": 0.07
+ },
+ "HX-P1-0019": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.421,
+  "translation_consistency": 0.022
+ },
+ "HX-P1-0020": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.211,
+  "translation_consistency": 0.489
+ },
+ "HX-P1-0021": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.301,
+  "translation_consistency": 0.371
+ },
+ "HX-P1-0022": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.147,
+  "translation_consistency": 0.708
+ },
+ "HX-P1-0023": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.279,
+  "translation_consistency": 0.484
+ },
+ "HX-P1-0024": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.23,
+  "translation_consistency": 0.554
+ },
+ "HX-P1-0025": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.312,
+  "translation_consistency": 0.465
+ },
+ "HX-P1-0026": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.182,
+  "translation_consistency": 0.438
+ },
+ "HX-P1-0027": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.34,
+  "translation_consistency": 0.35
+ },
+ "HX-P1-0028": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.274,
+  "translation_consistency": 0.649
+ },
+ "HX-P1-0029": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.402,
+  "translation_consistency": 0.511
+ },
+ "HX-P1-0030": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.215,
+  "translation_consistency": 0.235
+ },
+ "HX-P1-0031": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.302,
+  "translation_consistency": 0.24
+ },
+ "HX-P1-0032": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.168,
+  "translation_consistency": 0.608
+ },
+ "HX-P1-0033": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.318,
+  "translation_consistency": 0.515
+ },
+ "HX-P1-0034": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.167,
+  "translation_consistency": 0.471
+ },
+ "HX-P1-0035": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.308,
+  "translation_consistency": 0.256
+ },
+ "HX-P1-0036": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.136,
+  "translation_consistency": 0.208
+ },
+ "HX-P1-0037": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.36,
+  "translation_consistency": 0.052
+ },
+ "HX-P1-0038": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.175,
+  "translation_consistency": 0.586
+ },
+ "HX-P1-0039": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.3,
+  "translation_consistency": 0.339
+ },
+ "HX-P1-0040": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.283,
+  "translation_consistency": 0.543
+ },
+ "HX-P1-0041": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.342,
+  "translation_consistency": 0.559
+ },
+ "HX-P1-0042": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.2,
+  "translation_consistency": 0.529
+ },
+ "HX-P1-0043": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.315,
+  "translation_consistency": 0.435
+ },
+ "HX-P1-0044": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.248,
+  "translation_consistency": 0.232
+ },
+ "HX-P1-0045": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.312,
+  "translation_consistency": 0.302
+ },
+ "HX-P1-0046": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.274,
+  "translation_consistency": 0.609
+ },
+ "HX-P1-0047": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.273,
+  "translation_consistency": 0.559
+ },
+ "HX-P1-0048": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.188,
+  "translation_consistency": 0.327
+ },
+ "HX-P1-0049": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.258,
+  "translation_consistency": 0.383
+ },
+ "HX-P1-0050": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.209,
+  "translation_consistency": 0.149
+ },
+ "HX-P1-0051": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.319,
+  "translation_consistency": 0.251
+ },
+ "HX-P1-0052": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.142,
+  "translation_consistency": 0.508
+ },
+ "HX-P1-0053": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.354,
+  "translation_consistency": 0.448
+ },
+ "HX-P1-0054": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.248,
+  "translation_consistency": 0.521
+ },
+ "HX-P1-0055": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.38,
+  "translation_consistency": 0.38
+ },
+ "HX-P1-0056": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.27,
+  "translation_consistency": 0.474
+ },
+ "HX-P1-0057": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.319,
+  "translation_consistency": 0.367
+ },
+ "HX-P1-0058": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.211,
+  "translation_consistency": 0.44
+ },
+ "HX-P1-0059": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.309,
+  "translation_consistency": 0.29
+ },
+ "HX-P1-0060": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.287,
+  "translation_consistency": 0.682
+ },
+ "HX-P1-0061": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.269,
+  "translation_consistency": 0.575
+ },
+ "HX-P1-0062": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.19,
+  "translation_consistency": 0.651
+ },
+ "HX-P1-0063": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.319,
+  "translation_consistency": 0.562
+ },
+ "HX-P1-0064": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.267,
+  "translation_consistency": 0.609
+ },
+ "HX-P1-0065": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.317,
+  "translation_consistency": 0.455
+ },
+ "HX-P1-0066": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.271,
+  "translation_consistency": 0.131
+ },
+ "HX-P1-0067": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.3,
+  "translation_consistency": 0.399
+ },
+ "HX-P1-0068": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.404,
+  "translation_consistency": 0.377
+ },
+ "HX-P1-0069": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.39,
+  "translation_consistency": 0.363
+ },
+ "HX-P1-0070": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.247,
+  "translation_consistency": 0.334
+ },
+ "HX-P1-0071": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.319,
+  "translation_consistency": 0.42
+ },
+ "HX-P1-0072": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.284,
+  "translation_consistency": 0.466
+ },
+ "HX-P1-0073": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.411,
+  "translation_consistency": 0.44
+ },
+ "HX-P1-0074": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.176,
+  "translation_consistency": 0.736
+ },
+ "HX-P1-0075": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.402,
+  "translation_consistency": 0.456
+ },
+ "HX-P1-0076": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.165,
+  "translation_consistency": 0.463
+ },
+ "HX-P1-0077": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.281,
+  "translation_consistency": 0.482
+ },
+ "HX-P1-0078": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.274,
+  "translation_consistency": 0.144
+ },
+ "HX-P1-0079": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.346,
+  "translation_consistency": 0.103
+ },
+ "HX-P1-0080": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.274,
+  "translation_consistency": 0.336
+ },
+ "HX-P1-0081": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.333,
+  "translation_consistency": 0.204
+ },
+ "HX-P1-0082": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.241,
+  "translation_consistency": 0.347
+ },
+ "HX-P1-0083": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.352,
+  "translation_consistency": 0.302
+ },
+ "HX-P1-0084": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.248,
+  "translation_consistency": 0.454
+ },
+ "HX-P1-0085": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.34,
+  "translation_consistency": 0.385
+ },
+ "HX-P1-0086": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.153,
+  "translation_consistency": 0.171
+ },
+ "HX-P1-0087": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.343,
+  "translation_consistency": 0.234
+ },
+ "HX-P1-0088": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.197,
+  "translation_consistency": 0.675
+ },
+ "HX-P1-0089": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.273,
+  "translation_consistency": 0.459
+ },
+ "HX-P1-0090": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.269,
+  "translation_consistency": 0.518
+ },
+ "HX-P1-0091": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.299,
+  "translation_consistency": 0.555
+ },
+ "HX-P1-0092": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.25,
+  "translation_consistency": 0.43
+ },
+ "HX-P1-0093": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.284,
+  "translation_consistency": 0.418
+ },
+ "HX-P1-0094": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.184,
+  "translation_consistency": 0.491
+ },
+ "HX-P1-0095": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.319,
+  "translation_consistency": 0.472
+ },
+ "HX-P1-0096": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.218,
+  "translation_consistency": 0.372
+ },
+ "HX-P1-0097": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.263,
+  "translation_consistency": 0.298
+ },
+ "HX-P1-0098": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.228,
+  "translation_consistency": 0.398
+ },
+ "HX-P1-0099": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.284,
+  "translation_consistency": 0.463
+ },
+ "HX-P1-0100": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.267,
+  "translation_consistency": 0.328
+ },
+ "HX-P1-0101": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.308,
+  "translation_consistency": 0.347
+ },
+ "HX-P1-0102": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.188,
+  "translation_consistency": 0.585
+ },
+ "HX-P1-0103": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.233,
+  "translation_consistency": 0.441
+ },
+ "HX-P1-0104": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.176,
+  "translation_consistency": 0.572
+ },
+ "HX-P1-0105": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.299,
+  "translation_consistency": 0.425
+ },
+ "HX-P1-0106": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.157,
+  "translation_consistency": 0.399
+ },
+ "HX-P1-0107": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.308,
+  "translation_consistency": 0.405
+ },
+ "HX-P1-0108": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.216,
+  "translation_consistency": 0.442
+ },
+ "HX-P1-0109": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.297,
+  "translation_consistency": 0.484
+ },
+ "HX-P1-0110": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.136,
+  "translation_consistency": 0.497
+ },
+ "HX-P1-0111": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.331,
+  "translation_consistency": 0.568
+ },
+ "HX-P1-0112": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.272,
+  "translation_consistency": 0.576
+ },
+ "HX-P1-0113": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.207,
+  "translation_consistency": 0.392
+ },
+ "HX-P1-0114": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.278,
+  "translation_consistency": 0.379
+ },
+ "HX-P1-0115": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.167,
+  "translation_consistency": 0.644
+ },
+ "HX-P1-0116": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.356,
+  "translation_consistency": 0.511
+ },
+ "HX-P1-0117": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.407,
+  "translation_consistency": 0.504
+ },
+ "HX-P1-0118": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.2,
+  "translation_consistency": 0.346
+ },
+ "HX-P1-0119": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.39,
+  "translation_consistency": 0.37
+ },
+ "HX-P1-0120": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.221,
+  "translation_consistency": 0.552
+ },
+ "HX-P1-0121": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.315,
+  "translation_consistency": 0.418
+ },
+ "HX-P1-0122": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.272,
+  "translation_consistency": 0.232
+ },
+ "HX-P1-0123": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.225,
+  "translation_consistency": 0.331
+ },
+ "HX-P1-0124": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.312,
+  "translation_consistency": 0.279
+ },
+ "HX-P1-0125": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.216,
+  "translation_consistency": 0.224
+ },
+ "HX-P1-0126": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.336,
+  "translation_consistency": 0.306
+ },
+ "HX-P1-0127": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.348,
+  "translation_consistency": 0.389
+ },
+ "HX-P1-0128": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.278,
+  "translation_consistency": 0.706
+ },
+ "HX-P1-0129": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.377,
+  "translation_consistency": 0.583
+ },
+ "HX-P1-0130": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.153,
+  "translation_consistency": 0.686
+ },
+ "HX-P1-0131": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.338,
+  "translation_consistency": 0.633
+ },
+ "HX-P1-0132": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.301,
+  "translation_consistency": 0.659
+ },
+ "HX-P1-0133": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.222,
+  "translation_consistency": 0.445
+ },
+ "HX-P1-0134": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.272,
+  "translation_consistency": 0.345
+ },
+ "HX-P1-0135": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.163,
+  "translation_consistency": 0.521
+ },
+ "HX-P1-0136": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.3,
+  "translation_consistency": 0.58
+ },
+ "HX-P1-0137": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.216,
+  "translation_consistency": 0.469
+ },
+ "HX-P1-0138": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.411,
+  "translation_consistency": 0.501
+ },
+ "HX-P1-0139": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.234,
+  "translation_consistency": 0.16
+ },
+ "HX-P1-0140": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.296,
+  "translation_consistency": 0.135
+ },
+ "HX-P1-0141": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.293,
+  "translation_consistency": 0.202
+ },
+ "HX-P1-0142": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.243,
+  "translation_consistency": 0.509
+ },
+ "HX-P1-0143": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.378,
+  "translation_consistency": 0.382
+ },
+ "HX-P1-0144": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.191,
+  "translation_consistency": 0.582
+ },
+ "HX-P1-0145": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.299,
+  "translation_consistency": 0.352
+ },
+ "HX-P1-0146": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.211,
+  "translation_consistency": 0.684
+ },
+ "HX-P1-0147": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.319,
+  "translation_consistency": 0.579
+ },
+ "HX-P1-0148": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.245,
+  "translation_consistency": 0.682
+ },
+ "HX-P1-0149": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.303,
+  "translation_consistency": 0.614
+ },
+ "HX-P1-0150": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.407,
+  "translation_consistency": 0.543
+ },
+ "HX-P1-0151": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.152,
+  "translation_consistency": 0.325
+ },
+ "HX-P1-0152": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.352,
+  "translation_consistency": 0.362
+ },
+ "HX-P1-0153": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.238,
+  "translation_consistency": 0.507
+ },
+ "HX-P1-0154": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.344,
+  "translation_consistency": 0.4
+ },
+ "HX-P1-0155": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.274,
+  "translation_consistency": 0.576
+ },
+ "HX-P1-0156": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.38,
+  "translation_consistency": 0.549
+ },
+ "HX-P1-0157": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.27,
+  "translation_consistency": 0.734
+ },
+ "HX-P1-0158": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.377,
+  "translation_consistency": 0.572
+ },
+ "HX-P1-0159": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.163,
+  "translation_consistency": 0.278
+ },
+ "HX-P1-0160": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.354,
+  "translation_consistency": 0.262
+ },
+ "HX-P1-0161": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.225,
+  "translation_consistency": 0.666
+ },
+ "HX-P1-0162": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.275,
+  "translation_consistency": 0.461
+ },
+ "HX-P1-0163": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.172,
+  "translation_consistency": 0.501
+ },
+ "HX-P1-0164": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.243,
+  "translation_consistency": 0.424
+ },
+ "HX-P1-0165": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.222,
+  "translation_consistency": 0.668
+ },
+ "HX-P1-0166": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.342,
+  "translation_consistency": 0.417
+ },
+ "HX-P1-0167": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.17,
+  "translation_consistency": 0.391
+ },
+ "HX-P1-0168": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.273,
+  "translation_consistency": 0.475
+ },
+ "HX-P1-0169": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.248,
+  "translation_consistency": 0.795
+ },
+ "HX-P1-0170": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.326,
+  "translation_consistency": 0.623
+ },
+ "HX-P1-0171": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.178,
+  "translation_consistency": 0.76
+ },
+ "HX-P1-0172": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.378,
+  "translation_consistency": 0.653
+ },
+ "HX-P1-0173": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.194,
+  "translation_consistency": 0.448
+ },
+ "HX-P1-0174": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.434,
+  "translation_consistency": 0.375
+ },
+ "HX-P1-0175": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.219,
+  "translation_consistency": 0.5
+ },
+ "HX-P1-0176": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.306,
+  "translation_consistency": 0.393
+ },
+ "HX-P1-0177": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.18,
+  "translation_consistency": 0.607
+ },
+ "HX-P1-0178": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.293,
+  "translation_consistency": 0.495
+ },
+ "HX-P1-0179": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.293,
+  "translation_consistency": 0.345
+ },
+ "HX-P1-0180": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.198,
+  "translation_consistency": 0.46
+ },
+ "HX-P1-0181": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.379,
+  "translation_consistency": 0.401
+ },
+ "HX-P1-0182": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.222,
+  "translation_consistency": 0.491
+ },
+ "HX-P1-0183": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.4,
+  "translation_consistency": 0.494
+ },
+ "HX-P1-0184": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.264,
+  "translation_consistency": 0.571
+ },
+ "HX-P1-0185": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.222,
+  "translation_consistency": 0.489
+ },
+ "HX-P1-0186": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.344,
+  "translation_consistency": 0.302
+ },
+ "HX-P1-0187": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.173,
+  "translation_consistency": 0.356
+ },
+ "HX-P1-0188": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.421,
+  "translation_consistency": 0.238
+ },
+ "HX-P1-0189": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.286,
+  "translation_consistency": 0.285
+ },
+ "HX-P1-0190": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.198,
+  "translation_consistency": 0.41
+ },
+ "HX-P1-0191": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.284,
+  "translation_consistency": 0.43
+ },
+ "HX-P1-0192": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.232,
+  "translation_consistency": 0.779
+ },
+ "HX-P1-0193": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.345,
+  "translation_consistency": 0.529
+ },
+ "HX-P1-0194": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.349,
+  "translation_consistency": 0.573
+ },
+ "HX-P1-0195": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.25,
+  "translation_consistency": 0.554
+ },
+ "HX-P1-0196": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.315,
+  "translation_consistency": 0.471
+ },
+ "HX-P1-0197": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.157,
+  "translation_consistency": 0.319
+ },
+ "HX-P1-0198": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.289,
+  "translation_consistency": 0.25
+ },
+ "HX-P1-0199": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.336,
+  "translation_consistency": 0.304
+ },
+ "HX-P1-0200": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.219,
+  "translation_consistency": 0.518
+ },
+ "HX-P1-0201": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.271,
+  "translation_consistency": 0.574
+ },
+ "HX-P1-0202": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.365,
+  "translation_consistency": 0.346
+ },
+ "HX-P1-0203": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.235,
+  "translation_consistency": 0.628
+ },
+ "HX-P1-0204": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.266,
+  "translation_consistency": 0.474
+ },
+ "HX-P1-0205": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.384,
+  "translation_consistency": 0.526
+ },
+ "HX-P1-0206": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.225,
+  "translation_consistency": 0.622
+ },
+ "HX-P1-0207": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.34,
+  "translation_consistency": 0.417
+ },
+ "HX-P1-0208": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.222,
+  "translation_consistency": 0.538
+ },
+ "HX-P1-0209": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.327,
+  "translation_consistency": 0.423
+ },
+ "HX-P1-0210": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.336,
+  "translation_consistency": 0.389
+ },
+ "HX-P1-0211": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.214,
+  "translation_consistency": 0.452
+ },
+ "HX-P1-0212": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.4,
+  "translation_consistency": 0.419
+ },
+ "HX-P1-0213": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.284,
+  "translation_consistency": 0.5
+ },
+ "HX-P1-0214": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.35,
+  "translation_consistency": 0.452
+ },
+ "HX-P1-0215": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.328,
+  "translation_consistency": 0.51
+ },
+ "HX-P1-0216": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.191,
+  "translation_consistency": 0.264
+ },
+ "HX-P1-0217": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.292,
+  "translation_consistency": 0.17
+ },
+ "HX-P1-0218": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.24,
+  "translation_consistency": 0.458
+ },
+ "HX-P1-0219": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.326,
+  "translation_consistency": 0.354
+ },
+ "HX-P1-0220": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.248,
+  "translation_consistency": 0.412
+ },
+ "HX-P1-0221": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.157,
+  "translation_consistency": 0.192
+ },
+ "HX-P1-0222": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.229,
+  "translation_consistency": 0.311
+ },
+ "HX-P1-0223": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.187,
+  "translation_consistency": 0.731
+ },
+ "HX-P1-0224": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.293,
+  "translation_consistency": 0.628
+ },
+ "HX-P1-0225": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.274,
+  "translation_consistency": 0.411
+ },
+ "HX-P1-0226": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.222,
+  "translation_consistency": 0.488
+ },
+ "HX-P1-0227": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.319,
+  "translation_consistency": 0.429
+ },
+ "HX-P1-0228": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.275,
+  "translation_consistency": 0.54
+ },
+ "HX-P1-0229": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.352,
+  "translation_consistency": 0.391
+ },
+ "HX-P1-0230": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.384,
+  "translation_consistency": 0.335
+ },
+ "HX-P1-0231": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.245,
+  "translation_consistency": 0.351
+ },
+ "HX-P1-0232": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.355,
+  "translation_consistency": 0.346
+ },
+ "HX-P1-0233": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.232,
+  "translation_consistency": 0.408
+ },
+ "HX-P1-0234": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.365,
+  "translation_consistency": 0.424
+ },
+ "HX-P1-0235": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.274,
+  "translation_consistency": 0.592
+ },
+ "HX-P1-0236": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.278,
+  "translation_consistency": 0.635
+ },
+ "HX-P1-0237": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.377,
+  "translation_consistency": 0.568
+ },
+ "HX-P1-0238": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.235,
+  "translation_consistency": 0.336
+ },
+ "HX-P1-0239": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.323,
+  "translation_consistency": 0.245
+ },
+ "HX-P1-0240": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.349,
+  "translation_consistency": 0.455
+ },
+ "HX-P1-0241": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.197,
+  "translation_consistency": 0.395
+ },
+ "HX-P1-0242": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.339,
+  "translation_consistency": 0.332
+ },
+ "HX-P1-0243": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.222,
+  "translation_consistency": 0.304
+ },
+ "HX-P1-0244": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.388,
+  "translation_consistency": 0.335
+ },
+ "HX-P1-0245": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.262,
+  "translation_consistency": 0.525
+ },
+ "HX-P1-0246": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.273,
+  "translation_consistency": 0.537
+ },
+ "HX-P1-0247": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.368,
+  "translation_consistency": 0.444
+ },
+ "HX-P1-0248": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.196,
+  "translation_consistency": 0.721
+ },
+ "HX-P1-0249": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.293,
+  "translation_consistency": 0.595
+ },
+ "HX-P1-0250": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.303,
+  "translation_consistency": 0.467
+ },
+ "HX-P1-0251": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.254,
+  "translation_consistency": 0.432
+ },
+ "HX-P1-0252": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.261,
+  "translation_consistency": 0.336
+ },
+ "HX-P1-0253": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.129,
+  "translation_consistency": 0.309
+ },
+ "HX-P1-0254": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.324,
+  "translation_consistency": 0.303
+ },
+ "HX-P1-0255": {
+  "automated_qa": "passed",
+  "flags": [
+   "low_translation_cos:hindi:0.21"
+  ],
+  "duplicate_similarity": 0.231,
+  "translation_consistency": 0.419
+ },
+ "HX-P1-0256": {
+  "automated_qa": "passed",
+  "flags": [
+   "low_translation_cos:hindi:0.29"
+  ],
+  "duplicate_similarity": 0.299,
+  "translation_consistency": 0.251
+ },
+ "HX-P1-0257": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.188,
+  "translation_consistency": 0.585
+ },
+ "HX-P1-0258": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.327,
+  "translation_consistency": 0.262
+ },
+ "HX-P1-0259": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.136,
+  "translation_consistency": 0.307
+ },
+ "HX-P1-0260": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.34,
+  "translation_consistency": 0.23
+ },
+ "HX-P1-0261": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.119,
+  "translation_consistency": 0.422
+ },
+ "HX-P1-0262": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.275,
+  "translation_consistency": 0.52
+ },
+ "HX-P1-0263": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.21,
+  "translation_consistency": 0.378
+ },
+ "HX-P1-0264": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.338,
+  "translation_consistency": 0.313
+ },
+ "HX-P1-0265": {
+  "automated_qa": "passed",
+  "flags": [
+   "low_translation_cos:hindi:0.15"
+  ],
+  "duplicate_similarity": 0.261,
+  "translation_consistency": 0.597
+ },
+ "HX-P1-0266": {
+  "automated_qa": "passed",
+  "flags": [
+   "low_translation_cos:hindi:0.45"
+  ],
+  "duplicate_similarity": 0.317,
+  "translation_consistency": 0.474
+ },
+ "HX-P1-0267": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.167,
+  "translation_consistency": 0.525
+ },
+ "HX-P1-0268": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.331,
+  "translation_consistency": 0.518
+ },
+ "HX-P1-0269": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.227,
+  "translation_consistency": 0.49
+ },
+ "HX-P1-0270": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.318,
+  "translation_consistency": 0.438
+ },
+ "HX-P1-0271": {
+  "automated_qa": "passed",
+  "flags": [
+   "low_translation_cos:hindi:0.48"
+  ],
+  "duplicate_similarity": 0.269,
+  "translation_consistency": 0.512
+ },
+ "HX-P1-0272": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.308,
+  "translation_consistency": 0.464
+ },
+ "HX-P1-0273": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.155,
+  "translation_consistency": 0.729
+ },
+ "HX-P1-0274": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.388,
+  "translation_consistency": 0.585
+ },
+ "HX-P1-0275": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.264,
+  "translation_consistency": 0.558
+ },
+ "HX-P1-0276": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.291,
+  "translation_consistency": 0.557
+ },
+ "HX-P1-0277": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.272,
+  "translation_consistency": 0.472
+ },
+ "HX-P1-0278": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.317,
+  "translation_consistency": 0.384
+ },
+ "HX-P1-0279": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.155,
+  "translation_consistency": 0.723
+ },
+ "HX-P1-0280": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.34,
+  "translation_consistency": 0.547
+ },
+ "HX-P1-0281": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.228,
+  "translation_consistency": 0.524
+ },
+ "HX-P1-0282": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.291,
+  "translation_consistency": 0.391
+ },
+ "HX-P1-0283": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.142,
+  "translation_consistency": 0.322
+ },
+ "HX-P1-0284": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.34,
+  "translation_consistency": 0.294
+ },
+ "HX-P1-0285": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.269,
+  "translation_consistency": 0.522
+ },
+ "HX-P1-0286": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.308,
+  "translation_consistency": 0.447
+ },
+ "HX-P1-0287": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.231,
+  "translation_consistency": 0.692
+ },
+ "HX-P1-0288": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.369,
+  "translation_consistency": 0.621
+ },
+ "HX-P1-0289": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.195,
+  "translation_consistency": 0.375
+ },
+ "HX-P1-0290": {
+  "automated_qa": "passed",
+  "flags": [
+   "low_translation_cos:hindi:0.44"
+  ],
+  "duplicate_similarity": 0.444,
+  "translation_consistency": 0.274
+ },
+ "HX-P1-0291": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.217,
+  "translation_consistency": 0.345
+ },
+ "HX-P1-0292": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.316,
+  "translation_consistency": 0.333
+ },
+ "HX-P1-0293": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.218,
+  "translation_consistency": 0.421
+ },
+ "HX-P1-0294": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.287,
+  "translation_consistency": 0.433
+ },
+ "HX-P1-0295": {
+  "automated_qa": "passed",
+  "flags": [
+   "low_translation_cos:hindi:0.50"
+  ],
+  "duplicate_similarity": 0.261,
+  "translation_consistency": 0.562
+ },
+ "HX-P1-0296": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.269,
+  "translation_consistency": 0.51
+ },
+ "HX-P1-0297": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.256,
+  "translation_consistency": 0.288
+ },
+ "HX-P1-0298": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.342,
+  "translation_consistency": 0.166
+ },
+ "HX-P1-0299": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.235,
+  "translation_consistency": 0.414
+ },
+ "HX-P1-0300": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.27,
+  "translation_consistency": 0.458
+ },
+ "HX-P1-0301": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.195,
+  "translation_consistency": 0.541
+ },
+ "HX-P1-0302": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.444,
+  "translation_consistency": 0.298
+ },
+ "HX-P1-0303": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.231,
+  "translation_consistency": 0.599
+ },
+ "HX-P1-0304": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.255,
+  "translation_consistency": 0.598
+ },
+ "HX-P1-0305": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.125,
+  "translation_consistency": 0.365
+ },
+ "HX-P1-0306": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.238,
+  "translation_consistency": 0.376
+ },
+ "HX-P1-0307": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.26,
+  "translation_consistency": 0.645
+ },
+ "HX-P1-0308": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.289,
+  "translation_consistency": 0.558
+ },
+ "HX-P1-0309": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.256,
+  "translation_consistency": 0.388
+ },
+ "HX-P1-0310": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.345,
+  "translation_consistency": 0.357
+ },
+ "HX-P1-0311": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.403,
+  "translation_consistency": 0.582
+ },
+ "HX-P1-0312": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.406,
+  "translation_consistency": 0.491
+ },
+ "HX-P1-0313": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.339,
+  "translation_consistency": 0.854
+ },
+ "HX-P1-0314": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.32,
+  "translation_consistency": 0.145
+ },
+ "HX-P1-0315": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.348,
+  "translation_consistency": 0.166
+ },
+ "HX-P1-0316": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.22,
+  "translation_consistency": 0.351
+ },
+ "HX-P1-0317": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.282,
+  "translation_consistency": 0.34
+ },
+ "HX-P1-0318": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.203,
+  "translation_consistency": 0.181
+ },
+ "HX-P1-0319": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.105,
+  "translation_consistency": 0.32
+ },
+ "HX-P1-0320": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.226,
+  "translation_consistency": 0.362
+ },
+ "HX-P1-0321": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.28,
+  "translation_consistency": 0.399
+ },
+ "HX-P1-0322": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.148,
+  "translation_consistency": 0.576
+ },
+ "HX-P1-0323": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.404,
+  "translation_consistency": 0.193
+ },
+ "HX-P1-0324": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.406,
+  "translation_consistency": 0.436
+ },
+ "HX-P1-0325": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.342,
+  "translation_consistency": 0.696
+ },
+ "HX-P1-0326": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.403,
+  "translation_consistency": 0.194
+ },
+ "HX-P1-0327": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.333,
+  "translation_consistency": 0.075
+ },
+ "HX-P1-0328": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.22,
+  "translation_consistency": 0.094
+ },
+ "HX-P1-0329": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.32,
+  "translation_consistency": 0.487
+ },
+ "HX-P1-0330": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.326,
+  "translation_consistency": 0.46
+ },
+ "HX-P1-0331": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.256,
+  "translation_consistency": 0.467
+ },
+ "HX-P1-0332": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.274,
+  "translation_consistency": 0.393
+ },
+ "HX-P1-0333": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.286,
+  "translation_consistency": 0.294
+ },
+ "HX-P1-0334": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.283,
+  "translation_consistency": 0.289
+ },
+ "HX-P1-0335": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.358,
+  "translation_consistency": 0.145
+ },
+ "HX-P1-0336": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.622,
+  "translation_consistency": 0.497
+ },
+ "HX-P1-0337": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.303,
+  "translation_consistency": 0.032
+ },
+ "HX-P1-0338": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.381,
+  "translation_consistency": 0.309
+ },
+ "HX-P1-0339": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.358,
+  "translation_consistency": 0.19
+ },
+ "HX-P1-0340": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.356,
+  "translation_consistency": 0.397
+ },
+ "HX-P1-0341": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.111,
+  "translation_consistency": 0.246
+ },
+ "HX-P1-0342": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.408,
+  "translation_consistency": 0.378
+ },
+ "HX-P1-0343": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.222,
+  "translation_consistency": 0.508
+ },
+ "HX-P1-0344": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.296,
+  "translation_consistency": 0.455
+ },
+ "HX-P1-0345": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.219,
+  "translation_consistency": 0.384
+ },
+ "HX-P1-0346": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.343,
+  "translation_consistency": 0.657
+ },
+ "HX-P1-0347": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.146,
+  "translation_consistency": 0.543
+ },
+ "HX-P1-0348": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.277,
+  "translation_consistency": 0.607
+ },
+ "HX-P1-0349": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.169,
+  "translation_consistency": 0.153
+ },
+ "HX-P1-0350": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.357,
+  "translation_consistency": 0.397
+ },
+ "HX-P1-0351": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.158,
+  "translation_consistency": 0.333
+ },
+ "HX-P1-0352": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.381,
+  "translation_consistency": 0.268
+ },
+ "HX-P1-0353": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.184,
+  "translation_consistency": 0.199
+ },
+ "HX-P1-0354": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.622,
+  "translation_consistency": 0.62
+ },
+ "HX-P1-0355": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.158,
+  "translation_consistency": 0.269
+ },
+ "HX-P1-0356": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.299,
+  "translation_consistency": 0.4
+ },
+ "HX-P1-0357": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.244,
+  "translation_consistency": 0.507
+ },
+ "HX-P1-0358": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.321,
+  "translation_consistency": 0.613
+ },
+ "HX-P1-0359": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.195,
+  "translation_consistency": 0.503
+ },
+ "HX-P1-0360": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.133,
+  "translation_consistency": 0.813
+ },
+ "HX-P1-0361": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.205,
+  "translation_consistency": 0.76
+ },
+ "HX-P1-0362": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.22,
+  "translation_consistency": 0.636
+ },
+ "HX-P1-0363": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.195,
+  "translation_consistency": 0.54
+ },
+ "HX-P1-0364": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.217,
+  "translation_consistency": 0.408
+ },
+ "HX-P1-0365": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.105,
+  "translation_consistency": 0.567
+ },
+ "HX-P1-0366": {
+  "automated_qa": "passed",
+  "flags": [],
+  "duplicate_similarity": 0.094,
+  "translation_consistency": 0.645
+ }
+}
