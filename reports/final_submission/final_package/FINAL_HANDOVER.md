@@ -11,9 +11,15 @@
 | Certificate (1 page, unchanged copy of report page 4) | `MediTriageAI_Internship_Certificate.pdf` |
 | Viva deck (16 slides + notes) | `MediTriageAI_Final_Viva_Presentation.pptx` |
 | Research paper | `MediTriageAI_Final_Research_Paper.md` |
+| Diagrams: all 10 in one PDF (12 pages) | `MediTriageAI_Complete_Architecture_Diagrams.pdf` |
 | Diagrams: editable source / preview | `diagrams/*.drawio` / `diagrams/*.png`; list in `diagrams/DIAGRAM_INVENTORY.md` |
+| Exact demo commands | `DEMO_COMMANDS.md` |
+| Runtime check of both apps | `FINAL_API_RUNTIME_VERIFICATION.md` |
 | Viva preparation | `viva_preparation/`, `STRICT_EVALUATOR_QA.md`, `VIVA_PRESENTATION_SCRIPT.md` |
 | Starting point | `README.md` in the repository root |
+
+## Runtime verification (12 December 2026)
+Both applications were started and tested for real: FastAPI endpoints (valid and invalid requests), the React page (normal and invalid input) and Streamlit (English, Hindi, Hinglish, emergency, insufficient and invalid input; response explanation unchanged-output check; offline fallback). The live Anthropic call was **NOT TESTED** (no key, no authorisation). Details: `FINAL_API_RUNTIME_VERIFICATION.md`.
 
 ## Run the demo
 From the repository root in PowerShell: `python -m pip install -r requirements.txt`, then
@@ -25,7 +31,7 @@ From the repository root in PowerShell: `python -m pip install -r requirements.t
 - The XLM-R model in the app is untrained; the trained checkpoint is not integrated.
 - Track A and Track B are separate. Track B needs local credentialed-data files.
 - The optional live API call in the response explanation was never tested with a real key. Templates are offline and deterministic.
-- Diagram PNGs were rendered by script from the same specification, not exported by draw.io.
+- The diagram PNGs and the combined diagram PDF were drawn by script from the diagram files, not exported by draw.io.
 
 ## Cleaned up and kept
 Removed 58 regenerable items (preview images, intermediate report builds, caches, about 29 MB), each logged first in `FINAL_CLEANUP_LOG.md`. Kept: all datasets, results, checkpoints, source, tests, original report and certificate, earlier decks, the superseded 36-page report (marked superseded), and all backups in `previous_versions/`.
@@ -38,6 +44,6 @@ One local commit, not pushed. The hash cannot be written inside the commit itsel
 2. `MediTriageAI_Internship_Certificate.pdf`
 3. `MediTriageAI_Final_Viva_Presentation.pptx`
 4. `MediTriageAI_Final_Research_Paper.md`
-5. The `diagrams/` folder (`.drawio` and `.png`)
+5. `MediTriageAI_Complete_Architecture_Diagrams.pdf` (and the `diagrams/` folder with the editable `.drawio` files, if asked)
 6. The repository (or a zip of it without `data/`, `results/` checkpoints and `node_modules`)
 Keep for the viva only: `viva_preparation/`.

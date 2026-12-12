@@ -5,7 +5,7 @@ R = Path(__file__).resolve().parents[3]
 F = R / "reports/final_submission/final_package"
 docs = [R/"README.md", R/"DEMO_README.md", R/"prototype/README.md", R/"dashboard/README.md",
         R/"frontend/README.md", F/"FINAL_PACKAGE_INDEX.md", F/"diagrams/DIAGRAM_INVENTORY.md",
-        F/"FINAL_HANDOVER.md", F/"FINAL_SUBMISSION_CONSISTENCY_REPORT.md"]
+        F/"FINAL_HANDOVER.md", F/"DEMO_COMMANDS.md", F/"FINAL_API_RUNTIME_VERIFICATION.md", F/"FINAL_SUBMISSION_CONSISTENCY_REPORT.md"]
 bad = 0
 for d in docs:
     if not d.exists():

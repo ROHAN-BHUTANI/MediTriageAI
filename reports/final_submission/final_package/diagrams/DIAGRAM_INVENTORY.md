@@ -1,5 +1,7 @@
 # Diagram inventory
 
+**Single PDF for submission:** [`../MediTriageAI_Complete_Architecture_Diagrams.pdf`](../MediTriageAI_Complete_Architecture_Diagrams.pdf) (12 pages: cover, contents and all 10 diagrams, each with a short explanation). It is drawn directly from the `.drawio` XML by `render_drawio_pdf.py` and is **not a draw.io export**; arrows are re-routed by a simple rule and may differ slightly from draw.io's own routing. The `.drawio` files remain the editable source. Regenerate it with `python render_drawio_pdf.py` in this folder.
+
 Each diagram has an editable `.drawio` file (open it at https://app.diagrams.net or in draw.io Desktop) and a matching `.png` preview.
 
 **How they are made.** `make_diagrams.py` holds one description of every diagram and writes both the `.drawio` XML and the PNG from it, so the two always show the same boxes and arrows. In draw.io the arrows are re-routed automatically, so they may look slightly different from the PNG. draw.io Desktop is not installed on this machine, so the PNGs were drawn by the script and were **not** exported by draw.io itself. `validate_drawio.py` checks every `.drawio` file (valid XML, unique ids, no dangling arrows, no overlapping boxes, PNG present). To edit a diagram, open the `.drawio` file, change it, and export a new PNG from draw.io; if you change `make_diagrams.py` instead, run `python make_diagrams.py` and then `python validate_drawio.py`.

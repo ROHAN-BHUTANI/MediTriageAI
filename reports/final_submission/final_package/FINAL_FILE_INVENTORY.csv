@@ -15,7 +15,7 @@ EXPERIMENT_TEMPLATE.yaml,HISTORICAL ARCHIVE,950,unclassified: kept
 LICENSE,REQUIRED FOR FINAL SUBMISSION,1070,
 PROJECT_STATUS.md,REQUIRED FOR FINAL SUBMISSION,2139,root documentation
 pytest.ini,REQUIRED FOR REPRODUCIBILITY,24,
-README.md,REQUIRED FOR DEMONSTRATION,8396,
+README.md,REQUIRED FOR DEMONSTRATION,8939,
 RELEASE_CHECKLIST.md,REQUIRED FOR FINAL SUBMISSION,598,root documentation
 RELEASE_NOTES.md,REQUIRED FOR FINAL SUBMISSION,1749,root documentation
 repository_statistics.json,HISTORICAL ARCHIVE,158,unclassified: kept
@@ -2051,35 +2051,39 @@ reports/final_submission/experiments/results.json,REQUIRED FOR FINAL SUBMISSION,
 reports/final_submission/final_package/API_DOCUMENTATION.md,REQUIRED FOR FINAL SUBMISSION,2485,final package
 reports/final_submission/final_package/build_inventory.py,REQUIRED FOR FINAL SUBMISSION,4534,final package
 reports/final_submission/final_package/build_viva_deck.py,REQUIRED FOR FINAL SUBMISSION,23033,final package
-reports/final_submission/final_package/check_links.py,REQUIRED FOR FINAL SUBMISSION,962,final package
+reports/final_submission/final_package/check_links.py,REQUIRED FOR FINAL SUBMISSION,1043,final package
 reports/final_submission/final_package/CLAIMS_AND_EVIDENCE_MATRIX.md,REQUIRED FOR FINAL SUBMISSION,7520,final package
 reports/final_submission/final_package/DATASET_AND_METHODOLOGY.md,REQUIRED FOR FINAL SUBMISSION,6730,final package
 reports/final_submission/final_package/DATA_CARD.md,REQUIRED FOR FINAL SUBMISSION,2504,final package
+reports/final_submission/final_package/DEMO_COMMANDS.md,REQUIRED FOR FINAL SUBMISSION,3587,final package
 reports/final_submission/final_package/DEMO_README.md,REQUIRED FOR FINAL SUBMISSION,5606,final package
 reports/final_submission/final_package/DEMO_SCRIPT.md,REQUIRED FOR FINAL SUBMISSION,5959,final package
 reports/final_submission/final_package/EDITORIAL_REVIEW_REPORT.md,REQUIRED FOR FINAL SUBMISSION,5233,final package
 reports/final_submission/final_package/EXPERIMENTAL_RESULTS.md,REQUIRED FOR FINAL SUBMISSION,8337,final package
-reports/final_submission/final_package/FINAL_CLEANUP_LOG.md,REQUIRED FOR FINAL SUBMISSION,10287,final package
+reports/final_submission/final_package/FINAL_API_RUNTIME_VERIFICATION.md,REQUIRED FOR FINAL SUBMISSION,5616,final package
+reports/final_submission/final_package/FINAL_CLEANUP_LOG.md,REQUIRED FOR FINAL SUBMISSION,10788,final package
 reports/final_submission/final_package/FINAL_DELIVERY_CHECKLIST.md,REQUIRED FOR FINAL SUBMISSION,1048,final package
 reports/final_submission/final_package/FINAL_DOCUMENT_VERIFICATION.md,REQUIRED FOR FINAL SUBMISSION,7034,final package
 reports/final_submission/final_package/FINAL_FEATURE_INVENTORY.md,REQUIRED FOR FINAL SUBMISSION,1617,final package
-reports/final_submission/final_package/FINAL_FILE_INVENTORY.csv,REQUIRED FOR FINAL SUBMISSION,361262,final package
+reports/final_submission/final_package/FINAL_FILE_INVENTORY.csv,REQUIRED FOR FINAL SUBMISSION,350863,final package
 reports/final_submission/final_package/FINAL_FILE_INVENTORY.md,REQUIRED FOR FINAL SUBMISSION,3603,final package
+reports/final_submission/final_package/FINAL_HANDOVER.md,REQUIRED FOR FINAL SUBMISSION,3799,final package
 reports/final_submission/final_package/FINAL_INTERNSHIP_PROJECT_REPORT.docx,REQUIRED FOR FINAL SUBMISSION,2917837,final package
 reports/final_submission/final_package/FINAL_INTERNSHIP_PROJECT_REPORT.md,REQUIRED FOR FINAL SUBMISSION,37621,final package
 reports/final_submission/final_package/FINAL_INTERNSHIP_PROJECT_REPORT.pdf,REQUIRED FOR FINAL SUBMISSION,3721555,final package
 reports/final_submission/final_package/FINAL_LITERATURE_REVIEW_AUDIT.md,REQUIRED FOR FINAL SUBMISSION,4312,final package
 reports/final_submission/final_package/FINAL_MANUSCRIPT_CHANGELOG.md,REQUIRED FOR FINAL SUBMISSION,2693,final package
-reports/final_submission/final_package/FINAL_PACKAGE_INDEX.md,REQUIRED FOR FINAL SUBMISSION,1648,final package
+reports/final_submission/final_package/FINAL_PACKAGE_INDEX.md,REQUIRED FOR FINAL SUBMISSION,1869,final package
 reports/final_submission/final_package/FINAL_PROJECT_REPORT.md,REQUIRED FOR FINAL SUBMISSION,30488,final package
 reports/final_submission/final_package/FINAL_REPORT_CHANGELOG.md,REQUIRED FOR FINAL SUBMISSION,7614,final package
 reports/final_submission/final_package/FINAL_REPOSITORY_AUDIT.md,REQUIRED FOR FINAL SUBMISSION,6033,final package
 reports/final_submission/final_package/FINAL_SETUP_CHECKLIST.md,REQUIRED FOR FINAL SUBMISSION,3517,final package
 reports/final_submission/final_package/FINAL_SUBMISSION_CHECKLIST.md,REQUIRED FOR FINAL SUBMISSION,10750,final package
-reports/final_submission/final_package/FINAL_SUBMISSION_CONSISTENCY_REPORT.md,REQUIRED FOR FINAL SUBMISSION,3247,final package
+reports/final_submission/final_package/FINAL_SUBMISSION_CONSISTENCY_REPORT.md,REQUIRED FOR FINAL SUBMISSION,3685,final package
 reports/final_submission/final_package/FINAL_VERIFICATION_REPORT.md,REQUIRED FOR FINAL SUBMISSION,3643,final package
 reports/final_submission/final_package/HISTORICAL_CLAIMS_AUDIT.md,REQUIRED FOR FINAL SUBMISSION,8499,final package
-reports/final_submission/final_package/inventory_summary.json,REQUIRED FOR FINAL SUBMISSION,2974,final package
+reports/final_submission/final_package/inventory_summary.json,REQUIRED FOR FINAL SUBMISSION,2927,final package
+reports/final_submission/final_package/MediTriageAI_Complete_Architecture_Diagrams.pdf,REQUIRED FOR FINAL SUBMISSION,113070,final package
 reports/final_submission/final_package/MediTriageAI_Final_Internship_Report.docx,REQUIRED FOR FINAL SUBMISSION,2878922,final package
 reports/final_submission/final_package/MediTriageAI_Final_Internship_Report.pdf,REQUIRED FOR FINAL SUBMISSION,2894980,final package
 reports/final_submission/final_package/MediTriageAI_Final_Presentation.pptx,REQUIRED FOR FINAL SUBMISSION,65168,final package
@@ -2087,7 +2091,7 @@ reports/final_submission/final_package/MediTriageAI_Final_Research_Paper.md,REQU
 reports/final_submission/final_package/MediTriageAI_Final_Viva_Presentation.pptx,REQUIRED FOR FINAL SUBMISSION,403700,final package
 reports/final_submission/final_package/MediTriageAI_Internship_Certificate.pdf,REQUIRED FOR FINAL SUBMISSION,1495945,final package
 reports/final_submission/final_package/ORIGINAL_INVENTORY_AND_HASHES.md,REQUIRED FOR FINAL SUBMISSION,7856,final package
-reports/final_submission/final_package/README.md,REQUIRED FOR FINAL SUBMISSION,8396,final package
+reports/final_submission/final_package/README.md,REQUIRED FOR FINAL SUBMISSION,8939,final package
 reports/final_submission/final_package/RESEARCH_LIMITATIONS.md,REQUIRED FOR FINAL SUBMISSION,4092,final package
 reports/final_submission/final_package/REVISED_REPORT_CHANGELOG.md,REQUIRED FOR FINAL SUBMISSION,2278,final package
 reports/final_submission/final_package/SETUP_AND_RUN_GUIDE.md,REQUIRED FOR FINAL SUBMISSION,2803,final package
@@ -2100,18 +2104,20 @@ reports/final_submission/final_package/XLMR_EXPERIMENTAL_RESULTS.md,REQUIRED FOR
 reports/final_submission/final_package/XLMR_FEASIBILITY_REPORT.md,REQUIRED FOR FINAL SUBMISSION,2982,final package
 reports/final_submission/final_package/XLMR_LIMITATIONS.md,REQUIRED FOR FINAL SUBMISSION,2172,final package
 reports/final_submission/final_package/XLMR_TRAINING_REPORT.md,REQUIRED FOR FINAL SUBMISSION,3814,final package
+reports/final_submission/final_package/~$MediTriageAI_Final_Viva_Presentation.pptx,TEMPORARY-GENERATED-REDUNDANT,165,generated/lock
 reports/final_submission/final_package/diagrams/DATA_PREPARATION_WORKFLOW.drawio,REQUIRED FOR FINAL SUBMISSION,9445,final package
 reports/final_submission/final_package/diagrams/DATA_PREPARATION_WORKFLOW.png,REQUIRED FOR FINAL SUBMISSION,243777,final package
-reports/final_submission/final_package/diagrams/DIAGRAM_INVENTORY.md,REQUIRED FOR FINAL SUBMISSION,2427,final package
+reports/final_submission/final_package/diagrams/DIAGRAM_INVENTORY.md,REQUIRED FOR FINAL SUBMISSION,2974,final package
 reports/final_submission/final_package/diagrams/FASTAPI_REACT_ARCHITECTURE.drawio,REQUIRED FOR FINAL SUBMISSION,6962,final package
 reports/final_submission/final_package/diagrams/FASTAPI_REACT_ARCHITECTURE.png,REQUIRED FOR FINAL SUBMISSION,220162,final package
-reports/final_submission/final_package/diagrams/make_diagrams.py,REQUIRED FOR FINAL SUBMISSION,32205,final package
+reports/final_submission/final_package/diagrams/make_diagrams.py,REQUIRED FOR FINAL SUBMISSION,32173,final package
 reports/final_submission/final_package/diagrams/MEDITRIAGEAI_HX_ACTUAL_ARCHITECTURE.drawio,REQUIRED FOR FINAL SUBMISSION,7225,final package
 reports/final_submission/final_package/diagrams/MEDITRIAGEAI_HX_ACTUAL_ARCHITECTURE.png,REQUIRED FOR FINAL SUBMISSION,232416,final package
 reports/final_submission/final_package/diagrams/ORIGINAL_PROPOSED_ARCHITECTURE.drawio,REQUIRED FOR FINAL SUBMISSION,10378,final package
 reports/final_submission/final_package/diagrams/ORIGINAL_PROPOSED_ARCHITECTURE.png,REQUIRED FOR FINAL SUBMISSION,345036,final package
-reports/final_submission/final_package/diagrams/OVERALL_SYSTEM_ARCHITECTURE.drawio,REQUIRED FOR FINAL SUBMISSION,11503,final package
-reports/final_submission/final_package/diagrams/OVERALL_SYSTEM_ARCHITECTURE.png,REQUIRED FOR FINAL SUBMISSION,304587,final package
+reports/final_submission/final_package/diagrams/OVERALL_SYSTEM_ARCHITECTURE.drawio,REQUIRED FOR FINAL SUBMISSION,11475,final package
+reports/final_submission/final_package/diagrams/OVERALL_SYSTEM_ARCHITECTURE.png,REQUIRED FOR FINAL SUBMISSION,300081,final package
+reports/final_submission/final_package/diagrams/render_drawio_pdf.py,REQUIRED FOR FINAL SUBMISSION,17265,final package
 reports/final_submission/final_package/diagrams/REQUEST_TO_RESPONSE_WORKFLOW.drawio,REQUIRED FOR FINAL SUBMISSION,9545,final package
 reports/final_submission/final_package/diagrams/REQUEST_TO_RESPONSE_WORKFLOW.png,REQUIRED FOR FINAL SUBMISSION,225117,final package
 reports/final_submission/final_package/diagrams/RESPONSE_ENHANCEMENT_ARCHITECTURE.drawio,REQUIRED FOR FINAL SUBMISSION,7892,final package
@@ -3081,10 +3087,6 @@ src/transforms/synonym_replacement.py,REQUIRED FOR REPRODUCIBILITY,1893,source
 src/transforms/typo_injection.py,REQUIRED FOR REPRODUCIBILITY,1279,source
 src/transforms/whitespace_variation.py,REQUIRED FOR REPRODUCIBILITY,1003,source
 src/transforms/__init__.py,REQUIRED FOR REPRODUCIBILITY,234,source
-temp_test_checkpoints/best_model.pt,HISTORICAL ARCHIVE,3332805577,unclassified: kept
-temp_test_checkpoints/best_model.pt.sha256,HISTORICAL ARCHIVE,64,unclassified: kept
-temp_test_checkpoints/latest_model.pt,HISTORICAL ARCHIVE,3332807751,unclassified: kept
-temp_test_checkpoints/latest_model.pt.sha256,HISTORICAL ARCHIVE,64,unclassified: kept
 tests/conftest.py,REQUIRED FOR REPRODUCIBILITY,788,tests
 tests/test_aces.py,REQUIRED FOR REPRODUCIBILITY,3625,tests
 tests/test_alc_fs.py,REQUIRED FOR REPRODUCIBILITY,4201,tests

@@ -290,7 +290,7 @@ d.node("tf", 520, 90, 250, 90, ["TF-IDF baseline", "word 1-2-gram + balanced LR"
 d.node("xl", 520, 200, 250, 80, ["XLM-R-base fine-tuning", "CPU, one seed, frozen embeddings"], "exp", size=11)
 d.node("rs", 820, 120, 240, 120, ["Metrics and predictions", "results/xlmr_base_hx_urgency/", "experiments/results.json"], "data", size=11)
 d.node("ft", 1100, 120, 260, 120, ["Fine-tuned XLM-R checkpoint", "NOT loaded by any application"], "untrained", size=11)
-d.edge("hx", "split"); d.edge("split", "tf"); d.edge("split", "xl"); d.edge("tf", "rs"); d.edge("xl", "rs"); d.edge("rs", "ft", "checkpoint saved, not loaded", dashed=True)
+d.edge("hx", "split"); d.edge("split", "tf"); d.edge("split", "xl"); d.edge("tf", "rs"); d.edge("xl", "rs"); d.edge("rs", "ft", dashed=True)
 d.group("g2", 20, 310, 980, 330, "Track A: Streamlit research prototype (prototype/app.py, localhost:8791)")
 d.node("in", 40, 400, 120, 100, ["User", "complaint text"], "data", size=11)
 d.node("saf", 190, 400, 190, 100, ["Input checks and", "red-flag screen", "prototype/safety.py"], "rule", size=11)

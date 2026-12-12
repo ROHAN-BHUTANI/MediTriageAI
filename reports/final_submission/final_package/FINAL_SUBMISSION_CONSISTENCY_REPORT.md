@@ -26,6 +26,8 @@ Each line says what was checked and how. "Run" means the check was executed in t
 - Disclosure: draw.io Desktop is not installed, so the PNGs were rendered by `diagrams/make_diagrams.py` from the same specification, not exported by draw.io.
 - The original proposal diagram is labelled historical. No diagram shows the trained XLM-R checkpoint as loaded by an app.
 
+- Addendum (12 December, later): the combined `MediTriageAI_Complete_Architecture_Diagrams.pdf` (12 pages: cover, contents, 10 diagrams) is drawn from the .drawio XML by `diagrams/render_drawio_pdf.py`. One edge label in the overall diagram was removed (it did not fit its gap) and the .drawio and PNG were regenerated. All pages were viewed for clipping; the validator still prints ALL VALID.
+
 ## Links (run: `check_links.py`)
 Relative links in the root README, DEMO_README, prototype/dashboard/frontend READMEs, package index, diagram inventory, handover and this report were checked. Result is recorded in `FINAL_HANDOVER.md`.
 
