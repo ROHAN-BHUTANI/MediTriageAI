@@ -11,6 +11,8 @@ Owner: Rohan Bhutani (Graphic Era, B.Tech CSE). Org rule: education and research
 5. Check saved checkpoints before any retraining.
 6. Never overwrite historical experiments or final submission documents without permission.
 
+Research archive (recovered evidence, committed): [RESEARCH_ARCHIVE_INDEX.md](RESEARCH_ARCHIVE_INDEX.md) (map of streams, documents and manuscripts), [EXPERIMENT_INDEX.csv](EXPERIMENT_INDEX.csv) (45 experiments with status and caveats), [CHECKPOINT_MANIFEST.csv](CHECKPOINT_MANIFEST.csv) (paths, bytes, SHA-256, training status), [LITERATURE_INDEX.csv](LITERATURE_INDEX.csv) (historical leads kept separate from verified citations), [FINAL_RESEARCH_HANDOVER.md](FINAL_RESEARCH_HANDOVER.md) (viva plan, exclusions, cleanup log). The old `origin/main` literature survey, master context capsule, SUMMARY_OF_EVENTS, STATE_SUMMARY and zoo results are now also under `archive/origin_main/`, per-version zoo reports under `archive/commit_208e2b3/`, removed cleanup files under `archive/cleanup_f460b7c/`, old-workspace evidence under `archive/old_workspace/`. `archive/RESTORE_MANIFEST.csv` lists every file considered. Do not edit `archive/` contents; add new evidence next to the index files instead.
+
 Viva structure: (1) Stream C is the primary live demonstration; (2) Stream D is the major experimental research contribution; (3) Stream A is model research and negative findings; (4) Stream B is architecture and optimization research.
 
 ## Never mix these

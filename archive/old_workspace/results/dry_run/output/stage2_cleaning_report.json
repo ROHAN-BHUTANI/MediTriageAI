@@ -1,0 +1,18 @@
+{
+  "initial_rows": 575,
+  "dropped": {
+    "missing_raw_text": 0,
+    "missing_department": 0,
+    "invalid_text": 0,
+    "duplicate_text_per_dept": 2
+  },
+  "final_rows": 573,
+  "total_dropped": 2,
+  "department_distribution": {
+    "ORTHO": 199,
+    "NEURO": 199,
+    "PEDS": 80,
+    "CARDIO_PULM": 80,
+    "OBGYN": 15
+  }
+}

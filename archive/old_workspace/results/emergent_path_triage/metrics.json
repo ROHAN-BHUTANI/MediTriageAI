@@ -1,0 +1,228 @@
+{
+  "model_display_name": "E-PATH-CO-REASON (Emergent Path Triage)",
+  "model_short_name": "emergent_path_triage",
+  "is_novel_contribution": true,
+  "specialist_macro_f1": 0.045434098065677005,
+  "severity_macro_f1": 0.003139717425431711,
+  "specialist_per_class_f1": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.2222222222222222,
+    "3": 0.3684210526315789,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0
+  },
+  "severity_per_class_f1": {
+    "S1": 0.0,
+    "S2": 0.015698587127158554,
+    "S3": 0.0,
+    "S4": 0.0,
+    "S5": 0.0
+  },
+  "severity_exact_match_rate": 0.19230769230769232,
+  "severity_adjacent_confusion_rate": 0.4230769230769231,
+  "severity_distant_confusion_rate": 0.38461538461538464,
+  "severity_confusion_matrix": [
+    [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0
+    ]
+  ],
+  "train_time_seconds": 0.0,
+  "evaluated_at": "2026-08-05T15:25:17Z",
+  "n_test_rows": 800,
+  "classification_report_specialist": {
+    "accuracy": 0.185,
+    "macro_avg": {
+      "precision": 0.07590065612043634,
+      "recall": 0.0941197642506861,
+      "f1": 0.045434098065677005
+    },
+    "weighted_avg": {
+      "precision": 0.2719356357927787,
+      "recall": 0.185,
+      "f1": 0.13589912280701755
+    },
+    "per_class": [
+      {
+        "class": "0",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 27
+      },
+      {
+        "class": "1",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 26
+      },
+      {
+        "class": "2",
+        "precision": 0.1251700680272109,
+        "recall": 0.989247311827957,
+        "f1": 0.2222222222222222,
+        "support": 93
+      },
+      {
+        "class": "3",
+        "precision": 0.8615384615384616,
+        "recall": 0.23430962343096234,
+        "f1": 0.3684210526315789,
+        "support": 239
+      },
+      {
+        "class": "4",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      {
+        "class": "5",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 48
+      },
+      {
+        "class": "6",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      {
+        "class": "7",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      {
+        "class": "8",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 136
+      },
+      {
+        "class": "9",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 201
+      },
+      {
+        "class": "10",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      {
+        "class": "11",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      {
+        "class": "12",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      }
+    ]
+  },
+  "classification_report_severity": {
+    "accuracy": 0.19230769230769232,
+    "macro_avg": {
+      "precision": 0.0015822784810126584,
+      "recall": 0.2,
+      "f1": 0.003139717425431711
+    },
+    "weighted_avg": {
+      "precision": 0.0015214216163583253,
+      "recall": 0.19230769230769232,
+      "f1": 0.003018959062915106
+    },
+    "per_class": [
+      {
+        "class": "S1",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      {
+        "class": "S2",
+        "precision": 0.007911392405063292,
+        "recall": 1.0,
+        "f1": 0.015698587127158554,
+        "support": 5
+      },
+      {
+        "class": "S3",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 6
+      },
+      {
+        "class": "S4",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      {
+        "class": "S5",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      }
+    ]
+  }
+}

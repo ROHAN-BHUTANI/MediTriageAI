@@ -1,0 +1,76 @@
+{
+ "n_visits": 105834,
+ "n_labelled": 42824,
+ "share_labelled": 0.40463367159891905,
+ "labelled_by_split": {
+  "0": 30029,
+  "1": 6417,
+  "2": 6378
+ },
+ "admit_service_present_but_unmapped": 36,
+ "ed_dispo_of_labelled": {
+  "Inpatient": 26065,
+  "Observation": 14506,
+  "ICU": 2253
+ },
+ "ed_dispo_of_unlabelled": {
+  "Discharge": 62807,
+  "Inpatient": 160,
+  "Observation": 40,
+  "ICU": 3
+ },
+ "labelled_share_by_urgency": {
+  "Low": 0.04669373549883991,
+  "Medium": 0.3628760632528401,
+  "High": 0.6560641850614971,
+  "Critical": 0.9285714285714286
+ },
+ "urgency_mix_labelled": {
+  "Low": 0.011278722211843825,
+  "Medium": 0.5937324864561928,
+  "High": 0.3761675695871474,
+  "Critical": 0.018821221744815993
+ },
+ "urgency_mix_unlabelled": {
+  "Low": 0.15649896841771146,
+  "Medium": 0.7084907157594033,
+  "High": 0.13402634502459926,
+  "Critical": 0.0009839707982859864
+ },
+ "age_mean_labelled": 62.18162712497665,
+ "age_mean_unlabelled": 48.02953499444533,
+ "hr_mean_labelled": 89.40105602541938,
+ "hr_mean_unlabelled": 84.49620031796502,
+ "spo2_mean_labelled": 97.75397530633244,
+ "spo2_mean_unlabelled": 98.67081683601266,
+ "test_class_counts": [
+  737,
+  1556,
+  38,
+  2082,
+  117,
+  206,
+  46,
+  631,
+  134,
+  0,
+  93,
+  55,
+  683
+ ],
+ "all_class_counts": [
+  4735,
+  10670,
+  253,
+  13809,
+  753,
+  1355,
+  263,
+  4272,
+  874,
+  0,
+  588,
+  409,
+  4843
+ ]
+}

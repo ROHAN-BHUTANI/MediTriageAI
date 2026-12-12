@@ -1,0 +1,13 @@
+NHAMCS adults with usable triage level: 25072 visits, 442 hospital-year clusters, critical share 0.189
+C:\Users\bhuta\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+embedded 11860 strings in 75s
+V_vitals_only {'valB': {'auroc': 0.713, 'qwk': 0.428, 'macro_f1': 0.375}, 'nhamcs': {'auroc': 0.652, 'qwk': 0.168, 'macro_f1': 0.208}} (164s)
+T_tfidf_only {'valB': {'auroc': 0.84, 'qwk': 0.559, 'macro_f1': 0.486}, 'nhamcs': {'auroc': 0.693, 'qwk': 0.208, 'macro_f1': 0.27}} (217s)
+A_vitals+tfidf {'valB': {'auroc': 0.869, 'qwk': 0.653, 'macro_f1': 0.542}, 'nhamcs': {'auroc': 0.735, 'qwk': 0.256, 'macro_f1': 0.263}} (300s)
+C_vitals+tfidf+retrieval {'valB': {'auroc': 0.871, 'qwk': 0.66, 'macro_f1': 0.541}, 'nhamcs': {'auroc': 0.749, 'qwk': 0.279, 'macro_f1': 0.269}} (391s)
+zero-shot A_vitals+tfidf 0.05 {'miss': 0.075, 'flag': 0.762, 'ppv': 0.23}
+zero-shot A_vitals+tfidf 0.1 {'miss': 0.137, 'flag': 0.638, 'ppv': 0.256}
+zero-shot C_vitals+tfidf+retrieval 0.05 {'miss': 0.025, 'flag': 0.881, 'ppv': 0.21}
+zero-shot C_vitals+tfidf+retrieval 0.1 {'miss': 0.072, 'flag': 0.754, 'ppv': 0.233}
+wrote nhamcs_shift.json (480s)

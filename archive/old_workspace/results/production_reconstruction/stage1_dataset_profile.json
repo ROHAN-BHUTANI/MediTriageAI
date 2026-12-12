@@ -1,0 +1,71 @@
+{
+  "total_rows": 7621350,
+  "total_columns": 7,
+  "columns": [
+    "id",
+    "split",
+    "dataset_source",
+    "language",
+    "raw_text",
+    "department",
+    "triage_level"
+  ],
+  "dtypes": {
+    "id": "str",
+    "split": "str",
+    "dataset_source": "str",
+    "language": "str",
+    "raw_text": "str",
+    "department": "str",
+    "triage_level": "str"
+  },
+  "missing_counts": {
+    "id": 0,
+    "split": 0,
+    "dataset_source": 0,
+    "language": 0,
+    "raw_text": 10700,
+    "department": 1942787,
+    "triage_level": 7508752
+  },
+  "department_distribution": {
+    "ORTHO": 2217202,
+    "nan": 1942787,
+    "ENT_OPHTHALMO": 1800442,
+    "PEDS": 925896,
+    "NEURO": 529638,
+    "ED": 125703,
+    "CARDIO_PULM": 77036,
+    "GEN_MED": 1202,
+    "SURGERY": 988,
+    "RENAL_URO": 228,
+    "GI": 120,
+    "PSYCH": 51,
+    "ONCOLOGY_HEME": 31,
+    "OBGYN": 26
+  },
+  "triage_level_distribution": {
+    "nan": 7508752,
+    "3": 54311,
+    "4": 30281,
+    "2": 20665,
+    "5": 5976,
+    "1": 1365
+  },
+  "language_distribution": {
+    "en": 7577426,
+    "hi-en": 43924
+  },
+  "split_distribution": {
+    "train": 6098131,
+    "test": 763134,
+    "val": 760085
+  },
+  "text_length_stats": {
+    "mean": 157.10723170819838,
+    "std": 473.0000967685224,
+    "min": 1,
+    "max": 95400,
+    "median": 81.0
+  }
+}

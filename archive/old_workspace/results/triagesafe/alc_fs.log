@@ -1,0 +1,33 @@
+MC-MED patients 60837 crit share 0.24013347140720284 full-visit miss C@0.05 0.063 json {'point': 0.06297694909920541, 'lo': 0.0600254809231234, 'hi': 0.06600567023419711}
+mcmed 25 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.25, 'C|0.05|marginal': 1.0, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+mcmed 50 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.443, 'C|0.05|marginal': 0.998, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+mcmed 75 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.466, 'C|0.05|marginal': 0.892, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+mcmed 100 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.391, 'C|0.05|marginal': 0.772, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+mcmed 150 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.466, 'C|0.05|marginal': 0.768, 'C|0.05|pac10': 0.998, 'C|0.05|pac05': 1.0}
+mcmed 200 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.432, 'C|0.05|marginal': 0.714, 'C|0.05|pac10': 0.951, 'C|0.05|pac05': 0.999}
+mcmed 300 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.468, 'C|0.05|marginal': 0.683, 'C|0.05|pac10': 0.957, 'C|0.05|pac05': 0.977}
+mcmed 500 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.474, 'C|0.05|marginal': 0.644, 'C|0.05|pac10': 0.934, 'C|0.05|pac05': 0.974}
+mcmed 1000 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.496, 'C|0.05|marginal': 0.61, 'C|0.05|pac10': 0.923, 'C|0.05|pac05': 0.965}
+mcmed 2500 {'C|0.05|source': 0.0, 'C|0.05|naive': 0.502, 'C|0.05|marginal': 0.571, 'C|0.05|pac10': 0.915, 'C|0.05|pac05': 0.958}
+NHAMCS zero-shot miss C@0.05 0.0248 json 0.024847336281322383
+nhamcs-visit 25 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.205, 'C|0.05|marginal': 1.0, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+nhamcs-visit 50 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.384, 'C|0.05|marginal': 1.0, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+nhamcs-visit 75 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.49, 'C|0.05|marginal': 0.982, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+nhamcs-visit 100 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.457, 'C|0.05|marginal': 0.867, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+nhamcs-visit 150 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.423, 'C|0.05|marginal': 0.759, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+nhamcs-visit 200 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.447, 'C|0.05|marginal': 0.742, 'C|0.05|pac10': 0.986, 'C|0.05|pac05': 1.0}
+nhamcs-visit 300 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.449, 'C|0.05|marginal': 0.694, 'C|0.05|pac10': 0.936, 'C|0.05|pac05': 0.98}
+nhamcs-visit 500 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.464, 'C|0.05|marginal': 0.652, 'C|0.05|pac10': 0.942, 'C|0.05|pac05': 0.969}
+nhamcs-visit 1000 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.481, 'C|0.05|marginal': 0.616, 'C|0.05|pac10': 0.932, 'C|0.05|pac05': 0.968}
+nhamcs-visit 2500 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.487, 'C|0.05|marginal': 0.569, 'C|0.05|pac10': 0.915, 'C|0.05|pac05': 0.959}
+nhamcs-cluster 25 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.325, 'C|0.05|marginal': 0.91, 'C|0.05|pac10': 1.0, 'C|0.05|pac05': 1.0}
+nhamcs-cluster 50 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.35, 'C|0.05|marginal': 0.894, 'C|0.05|pac10': 0.996, 'C|0.05|pac05': 1.0}
+nhamcs-cluster 75 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.368, 'C|0.05|marginal': 0.842, 'C|0.05|pac10': 0.994, 'C|0.05|pac05': 1.0}
+nhamcs-cluster 100 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.373, 'C|0.05|marginal': 0.778, 'C|0.05|pac10': 0.984, 'C|0.05|pac05': 0.996}
+nhamcs-cluster 150 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.38, 'C|0.05|marginal': 0.699, 'C|0.05|pac10': 0.965, 'C|0.05|pac05': 0.993}
+nhamcs-cluster 200 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.402, 'C|0.05|marginal': 0.666, 'C|0.05|pac10': 0.949, 'C|0.05|pac05': 0.984}
+nhamcs-cluster 300 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.427, 'C|0.05|marginal': 0.621, 'C|0.05|pac10': 0.905, 'C|0.05|pac05': 0.964}
+nhamcs-cluster 500 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.432, 'C|0.05|marginal': 0.584, 'C|0.05|pac10': 0.889, 'C|0.05|pac05': 0.934}
+nhamcs-cluster 1000 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.457, 'C|0.05|marginal': 0.562, 'C|0.05|pac10': 0.854, 'C|0.05|pac05': 0.911}
+nhamcs-cluster 2500 {'C|0.05|source': 1.0, 'C|0.05|naive': 0.471, 'C|0.05|marginal': 0.526, 'C|0.05|pac10': 0.836, 'C|0.05|pac05': 0.899}
+wrote alc_fs.json

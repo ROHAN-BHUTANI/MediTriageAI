@@ -1,0 +1,11 @@
+{
+  "total_output_rows": 66,
+  "styles_breakdown": {
+    "syntactic": 17,
+    "conversational": 17,
+    "lexical": 14,
+    "abbreviated_notation": 3
+  },
+  "average_variants_per_sample": 3.4,
+  "random_seed": 42
+}

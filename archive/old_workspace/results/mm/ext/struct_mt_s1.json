@@ -1,0 +1,35 @@
+{
+ "name": "struct_mt",
+ "seed": 1,
+ "val_best": 0.29176545049183,
+ "epochs_run": 13,
+ "conditions": {
+  "complete": {
+   "urg_macro_f1": 0.4271520986086185,
+   "critical_recall": 0.3602941176470588,
+   "under_triage_rate": 0.6040440235474789,
+   "spec_macro_f1": 0.14282036140065377
+  },
+  "txt30": {
+   "urg_macro_f1": 0.4271520986086185,
+   "critical_recall": 0.3602941176470588,
+   "under_triage_rate": 0.6040440235474789,
+   "spec_macro_f1": 0.14282036140065377
+  },
+  "txt50": {
+   "urg_macro_f1": 0.4271520986086185,
+   "critical_recall": 0.3602941176470588,
+   "under_triage_rate": 0.6040440235474789,
+   "spec_macro_f1": 0.14282036140065377
+  },
+  "both": {
+   "urg_macro_f1": 0.3961775634732434,
+   "critical_recall": 0.25,
+   "under_triage_rate": 0.7203736882518557,
+   "spec_macro_f1": 0.133040984875497
+  }
+ },
+ "repro_urg_macro_f1_diff_vs_original": 0.0,
+ "repro_spec_macro_f1_diff_vs_original": 0.0,
+ "train_seconds": 22.450453996658325
+}

@@ -1,0 +1,5 @@
+NHAMCS adults with usable triage level: 25072 visits, 442 hospital-year clusters, critical share 0.189
+V_vitals_only {'valB': {'auroc': 0.713, 'qwk': 0.428, 'macro_f1': 0.375}, 'nhamcs': {'auroc': 0.652, 'qwk': 0.168, 'macro_f1': 0.208}} (67s)
+T_tfidf_only {'valB': {'auroc': 0.84, 'qwk': 0.559, 'macro_f1': 0.486}, 'nhamcs': {'auroc': 0.693, 'qwk': 0.208, 'macro_f1': 0.27}} (121s)
+A_vitals+tfidf {'valB': {'auroc': 0.869, 'qwk': 0.653, 'macro_f1': 0.542}, 'nhamcs': {'auroc': 0.735, 'qwk': 0.256, 'macro_f1': 0.263}} (211s)
+C_vitals+tfidf+retrieval {'valB': {'auroc': 0.871, 'qwk': 0.66, 'macro_f1': 0.541}, 'nhamcs': {'auroc': 0.749, 'qwk': 0.279, 'macro_f1': 0.269}} (373s)

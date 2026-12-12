@@ -1,0 +1,93 @@
+{
+  "all_passed": false,
+  "validators": [
+    {
+      "validator": "duplicate",
+      "passed": false,
+      "duplicate_count": 29,
+      "duplicate_ids": [
+        "syn_OBGYN_da094d4f-034",
+        "syn_OBGYN_44d9facc-9d3",
+        "syn_OBGYN_678c8d5e-661",
+        "syn_OBGYN_722282a8-7fe",
+        "syn_OBGYN_3794555f-56b",
+        "syn_OBGYN_2edfc57f-bc0",
+        "syn_OBGYN_0ace73f2-3e7",
+        "syn_OBGYN_afde4797-757",
+        "syn_OBGYN_bc5bca4a-899",
+        "syn_OBGYN_d0ebc5cf-9ae",
+        "syn_OBGYN_7656eae9-e76",
+        "syn_OBGYN_5bab1412-ee9",
+        "syn_OBGYN_d80c3d2a-54b",
+        "syn_OBGYN_05c0f92d-379",
+        "syn_OBGYN_d021923e-46f",
+        "syn_OBGYN_abf66887-dcf",
+        "syn_OBGYN_021fa791-32b",
+        "syn_OBGYN_9117ab40-188",
+        "syn_OBGYN_20ec72bb-200",
+        "syn_OBGYN_72c7aab7-ff2"
+      ]
+    },
+    {
+      "validator": "contradiction",
+      "passed": true,
+      "contradiction_count": 0
+    },
+    {
+      "validator": "balance",
+      "passed": true,
+      "target_size": 100,
+      "department_counts": {
+        "ORTHO": 100,
+        "CARDIO_PULM": 100,
+        "NEURO": 100,
+        "PEDS": 100,
+        "OBGYN": 100
+      },
+      "imbalanced_departments": {}
+    },
+    {
+      "validator": "language",
+      "passed": true,
+      "language_counts": {
+        "en": 319,
+        "hi-en": 181
+      }
+    },
+    {
+      "validator": "phenotype",
+      "passed": true,
+      "clusters_per_department": {
+        "CARDIO_PULM": 8,
+        "NEURO": 14,
+        "OBGYN": 3,
+        "ORTHO": 14,
+        "PEDS": 8
+      }
+    },
+    {
+      "validator": "provenance",
+      "passed": true,
+      "augmented_samples": 40,
+      "synthetic_samples": 460,
+      "provenance_columns": [
+        "_provenance_original_id",
+        "_provenance_plugin",
+        "_provenance_seed",
+        "_provenance_timestamp",
+        "_provenance_source_id",
+        "_provenance_prompt_hash",
+        "_provenance_provider",
+        "_provenance_generation_id"
+      ]
+    },
+    {
+      "validator": "embedding_similarity",
+      "passed": false,
+      "threshold": 0.95,
+      "near_duplicates_found": 16,
+      "pairs_checked": 23275,
+      "sample_size": 500
+    }
+  ]
+}

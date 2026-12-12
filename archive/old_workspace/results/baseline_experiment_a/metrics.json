@@ -1,0 +1,141 @@
+{
+  "experiment_name": "BASELINE_EXPERIMENT_A",
+  "model_architecture": "XLM-RoBERTa Base Text-Only (Dual-Head Architecture, Severity Active)",
+  "backbone_model": "xlm-roberta-base",
+  "dataset_source": "MIMIC-IV-ED v2.2 (data/mimic_iv_ed/splits/)",
+  "train_sha256": "6e3b3c52851bc7745be24f5c0e9cbcfeabbb7a3805ddc1f40d65d26584501418",
+  "val_sha256": "1c1f2a9b1b57c5ec955c24e371d3042a933279d3845255088f9474315a50fd94",
+  "train_samples_evaluated": 1000,
+  "val_samples_evaluated": 1000,
+  "epochs": 1,
+  "seed": 42,
+  "batch_size": 32,
+  "effective_batch_size": 64,
+  "encoder_learning_rate": 2e-05,
+  "classifier_learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "max_seq_length": 32,
+  "hardware": {
+    "gpu_name": "None (CPU)",
+    "cuda_available": false,
+    "pytorch_version": "2.4.1+cpu",
+    "transformers_version": "4.44.2"
+  },
+  "timings": {
+    "train_duration_seconds": 114.61,
+    "val_duration_seconds": 29.88,
+    "total_duration_seconds": 144.48
+  },
+  "training_metrics": {
+    "epoch_1_train_loss": 1.280188,
+    "class_distribution_train": {
+      "S1": 66,
+      "S2": 341,
+      "S3": 538,
+      "S4": 54,
+      "S5": 1
+    },
+    "class_distribution_train_pct": {
+      "S1": 6.6,
+      "S2": 34.1,
+      "S3": 53.8,
+      "S4": 5.4,
+      "S5": 0.1
+    }
+  },
+  "validation_metrics": {
+    "val_loss": 1.216363,
+    "accuracy": 0.548,
+    "balanced_accuracy": 0.2,
+    "macro_precision": 0.1096,
+    "macro_recall": 0.2,
+    "macro_f1": 0.1416,
+    "weighted_f1": 0.388,
+    "per_class": {
+      "S1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 50,
+        "predicted_count": 0
+      },
+      "S2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 327,
+        "predicted_count": 0
+      },
+      "S3": {
+        "precision": 0.548,
+        "recall": 1.0,
+        "f1": 0.708,
+        "support": 548,
+        "predicted_count": 1000
+      },
+      "S4": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 72,
+        "predicted_count": 0
+      },
+      "S5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3,
+        "predicted_count": 0
+      }
+    },
+    "confusion_matrix_5x5": [
+      [
+        0,
+        0,
+        50,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        327,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        548,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    ],
+    "calibration": {
+      "ece": 0.1584,
+      "brier_score": 0.6312
+    }
+  },
+  "s5_critical_audit": {
+    "s5_val_support": 3,
+    "s5_predicted_count": 0,
+    "s5_precision": 0.0,
+    "s5_recall": 0.0,
+    "s5_f1": 0.0
+  },
+  "timestamp_utc": "2026-09-01T16:45:02.996371+00:00"
+}

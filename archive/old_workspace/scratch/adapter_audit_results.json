@@ -1,0 +1,1140 @@
+{
+  "chatdoctor_healthcaremagic": {
+    "dataset": "chatdoctor_healthcaremagic",
+    "init_status": "PASS",
+    "version": "1.0.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 4,
+      "file_list": [
+        "SOURCE_URL.txt",
+        "data\\train-00000-of-00001-5e7cb295b9cff0bf.parquet",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\data\\train-00000-of-00001-5e7cb295b9cff0bf.parquet.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\chatdoctor_healthcaremagic\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\chatdoctor_healthcaremagic\\data\\train-00000-of-00001-5e7cb295b9cff0bf.parquet",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\chatdoctor_healthcaremagic\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\chatdoctor_healthcaremagic\\.cache\\huggingface\\download\\data\\train-00000-of-00001-5e7cb295b9cff0bf.parquet.metadata"
+      ]
+    },
+    "records_attempted": 112165,
+    "records_emitted": 112156,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "dataset_source",
+      "raw_text",
+      "department",
+      "triage_level",
+      "language",
+      "id"
+    ],
+    "null_counts": {
+      "dataset_source": 0,
+      "raw_text": 0,
+      "department": 0,
+      "triage_level": 112156,
+      "language": 0,
+      "id": 0
+    },
+    "department_counts": {
+      "ENT_OPHTHALMO": 22551,
+      "CARDIO_PULM": 15708,
+      "OBGYN": 14299,
+      "ORTHO": 12960,
+      "PEDS": 13031,
+      "GI": 8861,
+      "RENAL_URO": 8599,
+      "NEURO": 7667,
+      "GEN_MED": 5699,
+      "PSYCH": 1132,
+      "ONCOLOGY_HEME": 865,
+      "SURGERY": 784
+    },
+    "triage_counts": {
+      "NULL": 112156
+    },
+    "language_counts": {
+      "en": 112156
+    },
+    "intra_duplicates": 154,
+    "sample_records": [
+      {
+        "dataset_source": "chatdoctor_healthcaremagic",
+        "raw_text": "I woke up this morning feeling the whole room is spinning when i was sitting down. I went to the bathroom walking unsteadily, as i tried to focus i fe... [TRUNCATED]",
+        "department": "NEURO",
+        "triage_level": null,
+        "language": "en",
+        "id": "chatdoctor_healthcaremagic::train-00000-of-00001-5e7cb295b9cff0bf.parquet::0"
+      },
+      {
+        "dataset_source": "chatdoctor_healthcaremagic",
+        "raw_text": "My baby has been pooing 5-6 times a day for a week. In the last few days it has increased to 7 and they are very watery with green stringy bits in the... [TRUNCATED]",
+        "department": "PEDS",
+        "triage_level": null,
+        "language": "en",
+        "id": "chatdoctor_healthcaremagic::train-00000-of-00001-5e7cb295b9cff0bf.parquet::1"
+      },
+      {
+        "dataset_source": "chatdoctor_healthcaremagic",
+        "raw_text": "Hello, My husband is taking Oxycodone due to a broken leg/surgery. He has been taking this pain medication for one month. We are trying to conceive ou... [TRUNCATED]",
+        "department": "PEDS",
+        "triage_level": null,
+        "language": "en",
+        "id": "chatdoctor_healthcaremagic::train-00000-of-00001-5e7cb295b9cff0bf.parquet::2"
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "data/*.parquet",
+      "actual_all_files": [
+        "SOURCE_URL.txt",
+        "data\\train-00000-of-00001-5e7cb295b9cff0bf.parquet",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\data\\train-00000-of-00001-5e7cb295b9cff0bf.parquet.metadata"
+      ],
+      "adapter_selected": [
+        "data\\train-00000-of-00001-5e7cb295b9cff0bf.parquet"
+      ]
+    }
+  },
+  "chatdoctor_icliniq": {
+    "dataset": "chatdoctor_icliniq",
+    "init_status": "PASS",
+    "version": "1.0.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 4,
+      "file_list": [
+        "SOURCE_URL.txt",
+        "data\\train-00000-of-00001-7f15f39e4c3a7ee9.parquet",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\data\\train-00000-of-00001-7f15f39e4c3a7ee9.parquet.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\chatdoctor_icliniq\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\chatdoctor_icliniq\\data\\train-00000-of-00001-7f15f39e4c3a7ee9.parquet",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\chatdoctor_icliniq\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\chatdoctor_icliniq\\.cache\\huggingface\\download\\data\\train-00000-of-00001-7f15f39e4c3a7ee9.parquet.metadata"
+      ]
+    },
+    "records_attempted": 7321,
+    "records_emitted": 7321,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "tracking_id",
+      "seed_id",
+      "dataset_source",
+      "raw_text",
+      "raw_medical_specialty",
+      "raw_severity",
+      "language",
+      "text",
+      "department",
+      "routing_confidence",
+      "triage_level",
+      "severity_label_source",
+      "is_perturbed",
+      "variant_index",
+      "split",
+      "extraction_timestamp",
+      "original_schema_version"
+    ],
+    "null_counts": {
+      "tracking_id": 0,
+      "seed_id": 0,
+      "dataset_source": 0,
+      "raw_text": 0,
+      "raw_medical_specialty": 7321,
+      "raw_severity": 7321,
+      "language": 0,
+      "text": 0,
+      "department": 0,
+      "routing_confidence": 0,
+      "triage_level": 7321,
+      "severity_label_source": 0,
+      "is_perturbed": 0,
+      "variant_index": 0,
+      "split": 7321,
+      "extraction_timestamp": 0,
+      "original_schema_version": 0
+    },
+    "department_counts": {
+      "ENT_OPHTHALMO": 1996,
+      "OBGYN": 1350,
+      "PEDS": 766,
+      "CARDIO_PULM": 614,
+      "RENAL_URO": 578,
+      "ORTHO": 471,
+      "GEN_MED": 541,
+      "NEURO": 392,
+      "GI": 451,
+      "PSYCH": 86,
+      "ONCOLOGY_HEME": 41,
+      "SURGERY": 35
+    },
+    "triage_counts": {
+      "NULL": 7321
+    },
+    "language_counts": {
+      "en": 7321
+    },
+    "intra_duplicates": 0,
+    "sample_records": [
+      {
+        "tracking_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::0::0",
+        "seed_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::0",
+        "dataset_source": "chatdoctor_icliniq",
+        "raw_text": "Hello doctor,I had mumps five months ago and after that, I started to have an infection in my left testes. It was swollen and now it has shrunk to alm... [TRUNCATED]",
+        "raw_medical_specialty": null,
+        "raw_severity": null,
+        "language": "en",
+        "text": "Hello doctor,I had mumps five months ago and after that, I started to have an infection in my left testes. It was swollen and now it has shrunk to alm... [TRUNCATED]",
+        "department": "RENAL_URO",
+        "routing_confidence": "high",
+        "triage_level": null,
+        "severity_label_source": "native",
+        "is_perturbed": "False",
+        "variant_index": "0",
+        "split": null,
+        "extraction_timestamp": "2026-08-11T12:26:51.447764+00:00",
+        "original_schema_version": "1.0.0"
+      },
+      {
+        "tracking_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::1::0",
+        "seed_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::1",
+        "dataset_source": "chatdoctor_icliniq",
+        "raw_text": "Hello doctor,I am trying to conceive but my husband and I did cocaine a week ago. How long should my husband and I wait to safely continue to try to g... [TRUNCATED]",
+        "raw_medical_specialty": null,
+        "raw_severity": null,
+        "language": "en",
+        "text": "Hello doctor,I am trying to conceive but my husband and I did cocaine a week ago. How long should my husband and I wait to safely continue to try to g... [TRUNCATED]",
+        "department": "OBGYN",
+        "routing_confidence": "high",
+        "triage_level": null,
+        "severity_label_source": "native",
+        "is_perturbed": "False",
+        "variant_index": "0",
+        "split": null,
+        "extraction_timestamp": "2026-08-11T12:26:51.447764+00:00",
+        "original_schema_version": "1.0.0"
+      },
+      {
+        "tracking_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::2::0",
+        "seed_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::2",
+        "dataset_source": "chatdoctor_icliniq",
+        "raw_text": "Hello doctor,I am currently on the Yaz contraceptive pill. I skipped my sugar pills for around four months and had a breakthrough period this month. I... [TRUNCATED]",
+        "raw_medical_specialty": null,
+        "raw_severity": null,
+        "language": "en",
+        "text": "Hello doctor,I am currently on the Yaz contraceptive pill. I skipped my sugar pills for around four months and had a breakthrough period this month. I... [TRUNCATED]",
+        "department": "OBGYN",
+        "routing_confidence": "high",
+        "triage_level": null,
+        "severity_label_source": "native",
+        "is_perturbed": "False",
+        "variant_index": "0",
+        "split": null,
+        "extraction_timestamp": "2026-08-11T12:26:51.447764+00:00",
+        "original_schema_version": "1.0.0"
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "data/*.parquet",
+      "actual_all_files": [
+        "SOURCE_URL.txt",
+        "data\\train-00000-of-00001-7f15f39e4c3a7ee9.parquet",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\data\\train-00000-of-00001-7f15f39e4c3a7ee9.parquet.metadata"
+      ],
+      "adapter_selected": [
+        "data\\train-00000-of-00001-7f15f39e4c3a7ee9.parquet"
+      ]
+    }
+  },
+  "fedmml_ed_triage": {
+    "dataset": "fedmml_ed_triage",
+    "init_status": "PASS",
+    "version": "1.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 4,
+      "file_list": [
+        "fedmml_ed_triage_dataset.csv",
+        "SOURCE_URL.txt",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\fedmml_ed_triage_dataset.csv.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\fedmml_ed_triage\\fedmml_ed_triage_dataset.csv",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\fedmml_ed_triage\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\fedmml_ed_triage\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\fedmml_ed_triage\\.cache\\huggingface\\download\\fedmml_ed_triage_dataset.csv.metadata"
+      ]
+    },
+    "records_attempted": 87234,
+    "records_emitted": 87234,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "dataset_source",
+      "raw_text",
+      "department",
+      "triage_level",
+      "language"
+    ],
+    "null_counts": {
+      "dataset_source": 0,
+      "raw_text": 0,
+      "department": 0,
+      "triage_level": 0,
+      "language": 0
+    },
+    "department_counts": {
+      "ED": 87234
+    },
+    "triage_counts": {
+      "3": 41389,
+      "4": 23199,
+      "2": 16789,
+      "5": 4933,
+      "1": 924
+    },
+    "language_counts": {
+      "en": 87234
+    },
+    "intra_duplicates": 3057,
+    "sample_records": [
+      {
+        "dataset_source": "fedmml_ed_triage",
+        "raw_text": "Chief Complaint: Back pain\nPatient: 59 year old F\nVitals: BP: 122.0/88.0, HR: 80.0, RR: 16.0, Temp: 38.2, SpO2: 97.2, Pain: 6.0",
+        "department": "ED",
+        "triage_level": "3",
+        "language": "en"
+      },
+      {
+        "dataset_source": "fedmml_ed_triage",
+        "raw_text": "Chief Complaint: Medication question\nClinical Notes: 67yo M requesting Medication question. Patient ambulatory, no acute distress. Non-urgent visit.\nP... [TRUNCATED]",
+        "department": "ED",
+        "triage_level": "5",
+        "language": "en"
+      },
+      {
+        "dataset_source": "fedmml_ed_triage",
+        "raw_text": "Chief Complaint: Cold symptoms\nClinical Notes: 58yo F here for Cold symptoms. Patient stable, minimal distress. Routine evaluation indicated.\nPatient:... [TRUNCATED]",
+        "department": "ED",
+        "triage_level": "4",
+        "language": "en"
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "fedmml_ed_triage_dataset.csv",
+      "actual_all_files": [
+        "fedmml_ed_triage_dataset.csv",
+        "SOURCE_URL.txt",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\fedmml_ed_triage_dataset.csv.metadata"
+      ],
+      "adapter_selected": [
+        "fedmml_ed_triage_dataset.csv"
+      ]
+    }
+  },
+  "kaggle_medical_triage": {
+    "dataset": "kaggle_medical_triage",
+    "init_status": "PASS",
+    "version": "2.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 6,
+      "file_list": [
+        "SOURCE_URL.txt",
+        "data\\train-00000-of-00001.parquet",
+        "data\\validation-00000-of-00001.parquet",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\data\\train-00000-of-00001.parquet.metadata",
+        ".cache\\huggingface\\download\\data\\validation-00000-of-00001.parquet.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\kaggle_medical_triage\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\kaggle_medical_triage\\data\\train-00000-of-00001.parquet",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\kaggle_medical_triage\\data\\validation-00000-of-00001.parquet",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\kaggle_medical_triage\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\kaggle_medical_triage\\.cache\\huggingface\\download\\data\\train-00000-of-00001.parquet.metadata",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\kaggle_medical_triage\\.cache\\huggingface\\download\\data\\validation-00000-of-00001.parquet.metadata"
+      ]
+    },
+    "records_attempted": 0,
+    "records_emitted": 1112,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "dataset_source",
+      "raw_text",
+      "department",
+      "triage_level",
+      "language",
+      "raw_severity"
+    ],
+    "null_counts": {
+      "dataset_source": 0,
+      "raw_text": 0,
+      "department": 0,
+      "triage_level": 0,
+      "language": 0,
+      "raw_severity": 1112
+    },
+    "department_counts": {
+      "Cardiology": 180,
+      "Emergency Medicine": 150,
+      "Neurology": 150,
+      "Dermatology": 120,
+      "Orthopedics": 120,
+      "Gastroenterology": 100,
+      "Pulmonology": 100,
+      "Mental Health": 100,
+      "Urology": 80,
+      "Endocrinology": 12
+    },
+    "triage_counts": {
+      "Routine": 547,
+      "Urgent": 381,
+      "Emergency": 95,
+      "Observation": 89
+    },
+    "language_counts": {
+      "en": 1112
+    },
+    "intra_duplicates": 0,
+    "sample_records": [
+      {
+        "dataset_source": "kaggle_medical_triage",
+        "raw_text": "Chief Complaint: I've been having crushing chest pain in the center of my chest for the last hour. It feels like an elephant is sitting on my chest. T... [TRUNCATED]",
+        "department": "Cardiology",
+        "triage_level": "Emergency",
+        "language": "en",
+        "raw_severity": null
+      },
+      {
+        "dataset_source": "kaggle_medical_triage",
+        "raw_text": "Chief Complaint: I've been having crushing chest pain in the center of my chest for the last hour. It feels like an elephant is sitting on my chest. T... [TRUNCATED]",
+        "department": "Cardiology",
+        "triage_level": "Emergency",
+        "language": "en",
+        "raw_severity": null
+      },
+      {
+        "dataset_source": "kaggle_medical_triage",
+        "raw_text": "Chief Complaint: I'm having really bad chest pain that feels like an elephant sitting on my chest. The pain is radiating down my left arm and into my ... [TRUNCATED]",
+        "department": "Cardiology",
+        "triage_level": "Emergency",
+        "language": "en",
+        "raw_severity": null
+      }
+    ],
+    "suspicious_behaviors": [
+      "Adapter found 2 parquet files but only reads parquet_files[0]!"
+    ],
+    "raw_vs_adapter": {
+      "expected": "medical_data.json OR triage.csv OR *.parquet",
+      "actual_all_files": [
+        "SOURCE_URL.txt",
+        "data\\train-00000-of-00001.parquet",
+        "data\\validation-00000-of-00001.parquet",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\data\\train-00000-of-00001.parquet.metadata",
+        ".cache\\huggingface\\download\\data\\validation-00000-of-00001.parquet.metadata"
+      ],
+      "adapter_selected": [
+        "data\\train-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "meddialog_en": {
+    "dataset": "meddialog_en",
+    "init_status": "PASS",
+    "version": "2.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 13,
+      "file_list": [
+        ".gitattributes",
+        "merged-MedDialog.json",
+        "README.md",
+        "data\\dev-00000-of-00001.parquet",
+        "data\\test-00000-of-00001.parquet",
+        "data\\train-00000-of-00001.parquet",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\.gitattributes.metadata",
+        ".cache\\huggingface\\download\\merged-MedDialog.json.metadata",
+        ".cache\\huggingface\\download\\README.md.metadata",
+        ".cache\\huggingface\\download\\data\\dev-00000-of-00001.parquet.metadata",
+        ".cache\\huggingface\\download\\data\\test-00000-of-00001.parquet.metadata",
+        ".cache\\huggingface\\download\\data\\train-00000-of-00001.parquet.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\.gitattributes",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\merged-MedDialog.json",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\README.md",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\data\\dev-00000-of-00001.parquet",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\data\\test-00000-of-00001.parquet",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\data\\train-00000-of-00001.parquet",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\.cache\\huggingface\\download\\.gitattributes.metadata",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\.cache\\huggingface\\download\\merged-MedDialog.json.metadata",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\.cache\\huggingface\\download\\README.md.metadata",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\.cache\\huggingface\\download\\data\\dev-00000-of-00001.parquet.metadata",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\.cache\\huggingface\\download\\data\\test-00000-of-00001.parquet.metadata",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\meddialog_en\\.cache\\huggingface\\download\\data\\train-00000-of-00001.parquet.metadata"
+      ]
+    },
+    "records_attempted": 0,
+    "records_emitted": 2725990,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "dataset_source",
+      "raw_text",
+      "department",
+      "triage_level",
+      "language"
+    ],
+    "null_counts": {
+      "dataset_source": 0,
+      "raw_text": 0,
+      "department": 0,
+      "triage_level": 2725990,
+      "language": 0
+    },
+    "department_counts": {
+      "GEN_MED": 2725709,
+      "ONCOLOGY_HEME": 64,
+      "PEDS": 98,
+      "ENT_OPHTHALMO": 62,
+      "SURGERY": 6,
+      "ORTHO": 21,
+      "OBGYN": 5,
+      "PSYCH": 6,
+      "CARDIO_PULM": 6,
+      "NEURO": 4,
+      "GI": 6,
+      "RENAL_URO": 3
+    },
+    "triage_counts": {
+      "NULL": 2725990
+    },
+    "language_counts": {
+      "en": 2725990
+    },
+    "intra_duplicates": 109096,
+    "sample_records": [
+      {
+        "dataset_source": "meddialog_en",
+        "raw_text": "\u5f3a\u5236\u6027\u810a\u67f1\u708e\uff0c\u665a\u4e0a\u7761\u89c9\u7ffb\u8eab\u65f6\u8170\u9ab6\u9aa8\u533a\u57df\u75bc\u75db\uff0c\u5176\u4ed6\u8eab\u4f53\u4efb\u4f55\u90e8\u4f4d\u5747\u4e0d\u75bc\u75db\u3002\n\u75c5\u4eba\uff1a\u5f3a\u5236\u6027\u810a\u67f1\u708e\uff0c\u665a\u4e0a\u7761\u89c9\u7ffb\u8eab\u65f6\u8170\u9ab6\u9aa8\u533a\u57df\u75bc\u75db\uff0c\u5176\u4ed6\u8eab\u4f53\u4efb\u4f55\u90e8\u4f4d\u5747\u4e0d\u75bc\u75db\u3002",
+        "department": "GEN_MED",
+        "triage_level": null,
+        "language": "en"
+      },
+      {
+        "dataset_source": "meddialog_en",
+        "raw_text": "\u5148\u5929\u6027\u9acb\u5173\u8282\u53d1\u80b2\u4e0d\u826f\uff0c\u534a\u8131\u4f4d.\uff0c\u53f3\u4fa7\u9acb\u548c\u819d\u75bc\u75db\u4e0d\u80fd\u968f\u610f\u884c\u8d70.\u62cd\u8fc7x\u7247,\u4e3a\u5148\u5929\u6027\u9acb\u5173\u8282\u53d1\u80b2\u4e0d\u826f\uff0c\u534a\u8131\u4f4d.\n\u75c5\u4eba\uff1a\u5148\u5929\u6027\u9acb\u5173\u8282\u53d1\u80b2\u4e0d\u826f\uff0c\u534a\u8131\u4f4d.\uff0c\u53f3\u4fa7\u9acb\u548c\u819d\u75bc\u75db\u4e0d\u80fd\u968f\u610f\u884c\u8d70.\u62cd\u8fc7x\u7247,\u4e3a\u5148\u5929\u6027\u9acb\u5173\u8282\u53d1\u80b2\u4e0d\u826f\uff0c\u534a\u8131\u4f4d.",
+        "department": "GEN_MED",
+        "triage_level": null,
+        "language": "en"
+      },
+      {
+        "dataset_source": "meddialog_en",
+        "raw_text": "\u65e0\uff0c5\u670811\u53f7\u5728\u8d35\u533b\u9662\u505a\u4e86\u522e\u7247\u68c0\u67e5\uff0c\u6807\u672c\u6ee1\u610f\uff0c\u7ec6\u80de\u91cf>40%\uff0c\u6709\u9888\u7ba1\u7ec6\u80de\uff0c\u65e0\u5316\u751f\u7ec6\u80de\uff0c\u708e\u7ec6\u80de\u4e24\u4e2a\u52a0\uff0c\u9886\u62a5\u544a\u7684\u65f6\u5019\u533b\u751f\u4e0d\u5728\uff0c\u6240\u4ee5\u4e0d\u6e05\u695a\u708e\u7ec6\u80de++\u4ec0\u4e48\u610f\u601d\uff0c\u4e2d\u5ea6\u708e\u75c7\u5417\uff1f\n\u75c5\u4eba\uff1a\u65e0\uff0c5\u670811\u53f7\u5728\u8d35\u533b\u9662\u505a\u4e86\u522e\u7247\u68c0\u67e5\uff0c\u6807\u672c\u6ee1\u610f\uff0c\u7ec6\u80de\u91cf>40%\uff0c\u6709\u9888\u7ba1\u7ec6\u80de\uff0c\u65e0\u5316\u751f\u7ec6\u80de\uff0c\u708e\u7ec6\u80de\u4e24\u4e2a\u52a0\uff0c\u9886\u62a5\u544a\u7684\u65f6\u5019\u533b\u751f\u4e0d\u5728\uff0c\u6240\u4ee5\u4e0d... [TRUNCATED]",
+        "department": "GEN_MED",
+        "triage_level": null,
+        "language": "en"
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "wangrongsheng/MedDialog-1.1M json OR jsonl OR parquet",
+      "actual_all_files": [
+        ".gitattributes",
+        "merged-MedDialog.json",
+        "README.md",
+        "data\\dev-00000-of-00001.parquet",
+        "data\\test-00000-of-00001.parquet",
+        "data\\train-00000-of-00001.parquet",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\.gitattributes.metadata",
+        ".cache\\huggingface\\download\\merged-MedDialog.json.metadata",
+        ".cache\\huggingface\\download\\README.md.metadata",
+        ".cache\\huggingface\\download\\data\\dev-00000-of-00001.parquet.metadata",
+        ".cache\\huggingface\\download\\data\\test-00000-of-00001.parquet.metadata",
+        ".cache\\huggingface\\download\\data\\train-00000-of-00001.parquet.metadata"
+      ],
+      "adapter_selected": [
+        "merged-MedDialog.json"
+      ]
+    }
+  },
+  "mtsamples": {
+    "dataset": "mtsamples",
+    "init_status": "PASS",
+    "version": "1.1.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 4,
+      "file_list": [
+        "mtsamples (1).csv",
+        "SOURCE_URL.txt",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\mtsamples (1).csv.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\mtsamples\\mtsamples (1).csv",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\mtsamples\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\mtsamples\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\mtsamples\\.cache\\huggingface\\download\\mtsamples (1).csv.metadata"
+      ]
+    },
+    "records_attempted": 0,
+    "records_emitted": 4999,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "tracking_id",
+      "seed_id",
+      "dataset_source",
+      "raw_text",
+      "department",
+      "triage_level",
+      "language",
+      "text",
+      "routing_confidence",
+      "severity_label_source",
+      "is_perturbed",
+      "variant_index",
+      "split",
+      "extraction_timestamp",
+      "original_schema_version"
+    ],
+    "null_counts": {
+      "tracking_id": 0,
+      "seed_id": 0,
+      "dataset_source": 0,
+      "raw_text": 0,
+      "department": 0,
+      "triage_level": 4999,
+      "language": 0,
+      "text": 0,
+      "routing_confidence": 0,
+      "severity_label_source": 0,
+      "is_perturbed": 0,
+      "variant_index": 0,
+      "split": 4999,
+      "extraction_timestamp": 0,
+      "original_schema_version": 0
+    },
+    "department_counts": {
+      "SURGERY": 1130,
+      "RENAL_URO": 239,
+      "GI": 258,
+      "CARDIO_PULM": 392,
+      "GEN_MED": 1561,
+      "ENT_OPHTHALMO": 217,
+      "NEURO": 317,
+      "PEDS": 70,
+      "ORTHO": 437,
+      "PSYCH": 53,
+      "OBGYN": 160,
+      "ONCOLOGY_HEME": 90,
+      "ED": 75
+    },
+    "triage_counts": {
+      "NULL": 4999
+    },
+    "language_counts": {
+      "en": 4999
+    },
+    "intra_duplicates": 2628,
+    "sample_records": [
+      {
+        "tracking_id": "mtsamples::0::0",
+        "seed_id": "mtsamples::0",
+        "dataset_source": "mtsamples",
+        "raw_text": "SUBJECTIVE:,  This 23-year-old white female presents with complaint of allergies.  She used to have allergies when she lived in Seattle but she thinks... [TRUNCATED]",
+        "department": "ENT_OPHTHALMO",
+        "triage_level": null,
+        "language": "en",
+        "text": "SUBJECTIVE:,  This 23-year-old white female presents with complaint of allergies.  She used to have allergies when she lived in Seattle but she thinks... [TRUNCATED]",
+        "routing_confidence": "low",
+        "severity_label_source": "native",
+        "is_perturbed": "False",
+        "variant_index": "0",
+        "split": null,
+        "extraction_timestamp": "2026-08-11T12:28:33.498243+00:00",
+        "original_schema_version": "1.1.0"
+      },
+      {
+        "tracking_id": "mtsamples::1::0",
+        "seed_id": "mtsamples::1",
+        "dataset_source": "mtsamples",
+        "raw_text": "PAST MEDICAL HISTORY:, He has difficulty climbing stairs, difficulty with airline seats, tying shoes, used to public seating, and lifting objects off ... [TRUNCATED]",
+        "department": "GI",
+        "triage_level": null,
+        "language": "en",
+        "text": "PAST MEDICAL HISTORY:, He has difficulty climbing stairs, difficulty with airline seats, tying shoes, used to public seating, and lifting objects off ... [TRUNCATED]",
+        "routing_confidence": "low",
+        "severity_label_source": "native",
+        "is_perturbed": "False",
+        "variant_index": "0",
+        "split": null,
+        "extraction_timestamp": "2026-08-11T12:28:33.498243+00:00",
+        "original_schema_version": "1.1.0"
+      },
+      {
+        "tracking_id": "mtsamples::2::0",
+        "seed_id": "mtsamples::2",
+        "dataset_source": "mtsamples",
+        "raw_text": "HISTORY OF PRESENT ILLNESS: , I have seen ABC today.  He is a very pleasant gentleman who is 42 years old, 344 pounds.  He is 5'9\".  He has a BMI of 5... [TRUNCATED]",
+        "department": "GI",
+        "triage_level": null,
+        "language": "en",
+        "text": "HISTORY OF PRESENT ILLNESS: , I have seen ABC today.  He is a very pleasant gentleman who is 42 years old, 344 pounds.  He is 5'9\".  He has a BMI of 5... [TRUNCATED]",
+        "routing_confidence": "low",
+        "severity_label_source": "native",
+        "is_perturbed": "False",
+        "variant_index": "0",
+        "split": null,
+        "extraction_timestamp": "2026-08-11T12:28:33.498243+00:00",
+        "original_schema_version": "1.1.0"
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "mtsamples (1).csv OR mtsamples.csv OR train.jsonl",
+      "actual_all_files": [
+        "mtsamples (1).csv",
+        "SOURCE_URL.txt",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\mtsamples (1).csv.metadata"
+      ],
+      "adapter_selected": [
+        "mtsamples (1).csv"
+      ]
+    }
+  },
+  "neiss": {
+    "dataset": "neiss",
+    "init_status": "PASS",
+    "version": "1.0.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 4,
+      "file_list": [
+        "neiss_all.parquet",
+        "SOURCE_URL.txt",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\neiss_all.parquet.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\neiss\\neiss_all.parquet",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\neiss\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\neiss\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\neiss\\.cache\\huggingface\\download\\neiss_all.parquet.metadata"
+      ]
+    },
+    "records_attempted": 7326429,
+    "records_emitted": 7326429,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "dataset_source",
+      "raw_text",
+      "department",
+      "triage_level",
+      "language"
+    ],
+    "null_counts": {
+      "dataset_source": 0,
+      "raw_text": 10700,
+      "department": 0,
+      "triage_level": 7326429,
+      "language": 0
+    },
+    "department_counts": {
+      "PEDS": 2764483,
+      "ORTHO": 1828943,
+      "ENT_OPHTHALMO": 1204782,
+      "GEN_MED": 503431,
+      "NEURO": 627528,
+      "CARDIO_PULM": 277236,
+      "SURGERY": 58217,
+      "RENAL_URO": 54720,
+      "GI": 7089
+    },
+    "triage_counts": {
+      "NULL": 7326429
+    },
+    "language_counts": {
+      "en": 7326429
+    },
+    "intra_duplicates": 189089,
+    "sample_records": [
+      {
+        "dataset_source": "neiss",
+        "raw_text": "GOT FINGER CAUGHT IN WHEELCHAIRDX LAC FINGER",
+        "department": "ENT_OPHTHALMO",
+        "triage_level": null,
+        "language": "en"
+      },
+      {
+        "dataset_source": "neiss",
+        "raw_text": "HURT ANJKLE PLAYING BASKETBALLDX SPRAINED ANKLE",
+        "department": "ORTHO",
+        "triage_level": null,
+        "language": "en"
+      },
+      {
+        "dataset_source": "neiss",
+        "raw_text": "STEPPED ON NAILDX PUNCTURE WOUND FOOT",
+        "department": "PEDS",
+        "triage_level": null,
+        "language": "en"
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "neiss_all.parquet",
+      "actual_all_files": [
+        "neiss_all.parquet",
+        "SOURCE_URL.txt",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\neiss_all.parquet.metadata"
+      ],
+      "adapter_selected": [
+        "neiss_all.parquet"
+      ]
+    }
+  },
+  "nhamcs_ed": {
+    "dataset": "nhamcs_ed",
+    "init_status": "PASS",
+    "version": "1.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 7,
+      "file_list": [
+        "ed2019.zip",
+        "ed2020.zip",
+        "ed2021.zip",
+        "SOURCE_URL.txt",
+        "ed2019\\ed2019",
+        "ed2020\\ed2020",
+        "ed2021\\ed2021"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\nhamcs_ed\\ed2019.zip",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\nhamcs_ed\\ed2020.zip",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\nhamcs_ed\\ed2021.zip",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\nhamcs_ed\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\nhamcs_ed\\ed2019\\ed2019",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\nhamcs_ed\\ed2020\\ed2020",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\nhamcs_ed\\ed2021\\ed2021"
+      ]
+    },
+    "records_attempted": 0,
+    "records_emitted": 50548,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "dataset_source",
+      "raw_text",
+      "department",
+      "triage_level",
+      "language"
+    ],
+    "null_counts": {
+      "dataset_source": 0,
+      "raw_text": 0,
+      "department": 0,
+      "triage_level": 16834,
+      "language": 0
+    },
+    "department_counts": {
+      "ED": 50548
+    },
+    "triage_counts": {
+      "3": 17274,
+      "NULL": 16834,
+      "4": 9510,
+      "2": 5019,
+      "5": 1384,
+      "1": 527
+    },
+    "language_counts": {
+      "en": 50548
+    },
+    "intra_duplicates": 9039,
+    "sample_records": [
+      {
+        "dataset_source": "nhamcs_ed",
+        "raw_text": "Age: 053, Sex: Male\nReason for Visit 1 (Code): 57550\n",
+        "department": "ED",
+        "triage_level": "4",
+        "language": "en"
+      },
+      {
+        "dataset_source": "nhamcs_ed",
+        "raw_text": "Age: 002, Sex: Male\nReason for Visit 1 (Code): 15801\n",
+        "department": "ED",
+        "triage_level": "3",
+        "language": "en"
+      },
+      {
+        "dataset_source": "nhamcs_ed",
+        "raw_text": "Age: 002, Sex: Male\nReason for Visit 1 (Code): 10100\nReason for Visit 2 (Code): 15300\nReason for Visit 3 (Code): 14400\n",
+        "department": "ED",
+        "triage_level": "3",
+        "language": "en"
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "ed2019/ed2019, ed2020/ed2020, ed2021/ed2021",
+      "actual_all_files": [
+        "ed2019.zip",
+        "ed2020.zip",
+        "ed2021.zip",
+        "SOURCE_URL.txt",
+        "ed2019\\ed2019",
+        "ed2020\\ed2020",
+        "ed2021\\ed2021"
+      ],
+      "adapter_selected": [
+        "ed2019\\ed2019",
+        "ed2020\\ed2020",
+        "ed2021\\ed2021"
+      ]
+    }
+  },
+  "pmc_patients": {
+    "dataset": "pmc_patients",
+    "init_status": "PASS",
+    "version": "1.1.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 6,
+      "file_list": [
+        "PMC-Patients-V2.json",
+        "PMC-Patients.csv",
+        "SOURCE_URL.txt",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\PMC-Patients-V2.json.metadata",
+        ".cache\\huggingface\\download\\PMC-Patients.csv.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\pmc_patients\\PMC-Patients-V2.json",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\pmc_patients\\PMC-Patients.csv",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\pmc_patients\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\pmc_patients\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\pmc_patients\\.cache\\huggingface\\download\\PMC-Patients-V2.json.metadata",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\pmc_patients\\.cache\\huggingface\\download\\PMC-Patients.csv.metadata"
+      ]
+    },
+    "records_attempted": 167034,
+    "records_emitted": 167034,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "dataset_source",
+      "raw_text",
+      "department",
+      "triage_level",
+      "language",
+      "id"
+    ],
+    "null_counts": {
+      "dataset_source": 0,
+      "raw_text": 0,
+      "department": 0,
+      "triage_level": 167034,
+      "language": 0,
+      "id": 0
+    },
+    "department_counts": {
+      "ONCOLOGY_HEME": 54772,
+      "CARDIO_PULM": 46244,
+      "NEURO": 13675,
+      "PEDS": 11029,
+      "GI": 9781,
+      "ORTHO": 9832,
+      "GEN_MED": 7858,
+      "ENT_OPHTHALMO": 4819,
+      "SURGERY": 3978,
+      "RENAL_URO": 2533,
+      "OBGYN": 1451,
+      "PSYCH": 1062
+    },
+    "triage_counts": {
+      "NULL": 167034
+    },
+    "language_counts": {
+      "en": 167034
+    },
+    "intra_duplicates": 0,
+    "sample_records": [
+      {
+        "dataset_source": "pmc_patients",
+        "raw_text": "This 60-year-old male was hospitalized due to moderate ARDS from COVID-19 with symptoms of fever, dry cough, and dyspnea. We encountered several diffi... [TRUNCATED]",
+        "department": "CARDIO_PULM",
+        "triage_level": null,
+        "language": "en",
+        "id": "pmc_patients::0::0"
+      },
+      {
+        "dataset_source": "pmc_patients",
+        "raw_text": "A 39-year-old man was hospitalized due to an increasingly reduced general health condition, after persistent fever and dry cough for 2 weeks. The pati... [TRUNCATED]",
+        "department": "GEN_MED",
+        "triage_level": null,
+        "language": "en",
+        "id": "pmc_patients::0::1"
+      },
+      {
+        "dataset_source": "pmc_patients",
+        "raw_text": "One week after a positive COVID-19 result this 57-year-old male was admitted to the ICU because of oxygen desaturation (70%) with worsening tachypnea ... [TRUNCATED]",
+        "department": "GEN_MED",
+        "triage_level": null,
+        "language": "en",
+        "id": "pmc_patients::0::2"
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "PMC-Patients.csv",
+      "actual_all_files": [
+        "PMC-Patients-V2.json",
+        "PMC-Patients.csv",
+        "SOURCE_URL.txt",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\PMC-Patients-V2.json.metadata",
+        ".cache\\huggingface\\download\\PMC-Patients.csv.metadata"
+      ],
+      "adapter_selected": [
+        "PMC-Patients.csv"
+      ]
+    }
+  },
+  "symptom2disease": {
+    "dataset": "symptom2disease",
+    "init_status": "PASS",
+    "version": "1.0.0",
+    "raw_info": {
+      "exists": true,
+      "total_files": 4,
+      "file_list": [
+        "SOURCE_URL.txt",
+        "Symptom2Disease.csv",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\Symptom2Disease.csv.metadata"
+      ],
+      "all_paths": [
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\symptom2disease\\SOURCE_URL.txt",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\symptom2disease\\Symptom2Disease.csv",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\symptom2disease\\.cache\\huggingface\\.gitignore",
+        "c:\\Users\\bhuta\\Desktop\\MediTriageAI_Data_Engine\\datasets\\raw\\symptom2disease\\.cache\\huggingface\\download\\Symptom2Disease.csv.metadata"
+      ]
+    },
+    "records_attempted": 1200,
+    "records_emitted": 1200,
+    "empty_records": 0,
+    "malformed_records": 0,
+    "exceptions": [],
+    "columns_emitted": [
+      "tracking_id",
+      "seed_id",
+      "dataset_source",
+      "raw_text",
+      "language",
+      "department",
+      "triage_level"
+    ],
+    "null_counts": {
+      "tracking_id": 0,
+      "seed_id": 0,
+      "dataset_source": 0,
+      "raw_text": 0,
+      "language": 0,
+      "department": 0,
+      "triage_level": 1200
+    },
+    "department_counts": {
+      "ENT_OPHTHALMO": 250,
+      "GEN_MED": 450,
+      "CARDIO_PULM": 200,
+      "GI": 100,
+      "ORTHO": 100,
+      "NEURO": 50,
+      "RENAL_URO": 50
+    },
+    "triage_counts": {
+      "NULL": 1200
+    },
+    "language_counts": {
+      "en": 1200
+    },
+    "intra_duplicates": 47,
+    "sample_records": [
+      {
+        "tracking_id": "symptom2disease::0::0",
+        "seed_id": "symptom2disease::0",
+        "dataset_source": "symptom2disease",
+        "raw_text": "I have been experiencing a skin rash on my arms, legs, and torso for the past few weeks. It is red, itchy, and covered in dry, scaly patches.",
+        "language": "en",
+        "department": "ENT_OPHTHALMO",
+        "triage_level": null
+      },
+      {
+        "tracking_id": "symptom2disease::1::0",
+        "seed_id": "symptom2disease::1",
+        "dataset_source": "symptom2disease",
+        "raw_text": "My skin has been peeling, especially on my knees, elbows, and scalp. This peeling is often accompanied by a burning or stinging sensation.",
+        "language": "en",
+        "department": "ENT_OPHTHALMO",
+        "triage_level": null
+      },
+      {
+        "tracking_id": "symptom2disease::2::0",
+        "seed_id": "symptom2disease::2",
+        "dataset_source": "symptom2disease",
+        "raw_text": "I have been experiencing joint pain in my fingers, wrists, and knees. The pain is often achy and throbbing, and it gets worse when I move my joints.",
+        "language": "en",
+        "department": "ENT_OPHTHALMO",
+        "triage_level": null
+      }
+    ],
+    "suspicious_behaviors": [],
+    "raw_vs_adapter": {
+      "expected": "Symptom2Disease.csv",
+      "actual_all_files": [
+        "SOURCE_URL.txt",
+        "Symptom2Disease.csv",
+        ".cache\\huggingface\\.gitignore",
+        ".cache\\huggingface\\download\\Symptom2Disease.csv.metadata"
+      ],
+      "adapter_selected": [
+        "Symptom2Disease.csv"
+      ]
+    }
+  }
+}

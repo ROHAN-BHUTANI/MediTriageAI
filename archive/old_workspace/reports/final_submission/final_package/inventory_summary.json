@@ -1,0 +1,133 @@
+{
+ "counts": {
+  "HISTORICAL ARCHIVE": 567,
+  "REQUIRED FOR FINAL SUBMISSION": 343,
+  "REQUIRED FOR DEMONSTRATION": 49,
+  "REQUIRED FOR REPRODUCIBILITY": 1844,
+  "TEMPORARY-GENERATED-REDUNDANT": 357
+ },
+ "sizes_mb": {
+  "HISTORICAL ARCHIVE": 6632.0,
+  "REQUIRED FOR FINAL SUBMISSION": 74.8,
+  "REQUIRED FOR DEMONSTRATION": 1199.2,
+  "REQUIRED FOR REPRODUCIBILITY": 14668.9,
+  "TEMPORARY-GENERATED-REDUNDANT": 11.0
+ },
+ "skipped": {
+  "git": "TEMPORARY-GENERATED-REDUNDANT",
+  "venv": "TEMPORARY-GENERATED-REDUNDANT",
+  "frontend/node_modules": "TEMPORARY-GENERATED-REDUNDANT"
+ },
+ "top": {
+  "(root files)": {
+   "HISTORICAL ARCHIVE": 6,
+   "REQUIRED FOR FINAL SUBMISSION": 17,
+   "REQUIRED FOR DEMONSTRATION": 2,
+   "REQUIRED FOR REPRODUCIBILITY": 3
+  },
+  ".planning": {
+   "TEMPORARY-GENERATED-REDUNDANT": 9
+  },
+  "analysis": {
+   "HISTORICAL ARCHIVE": 13
+  },
+  "config": {
+   "REQUIRED FOR REPRODUCIBILITY": 4
+  },
+  "configs": {
+   "REQUIRED FOR REPRODUCIBILITY": 2
+  },
+  "dashboard": {
+   "REQUIRED FOR DEMONSTRATION": 6
+  },
+  "dashboard_web": {
+   "HISTORICAL ARCHIVE": 4
+  },
+  "data": {
+   "HISTORICAL ARCHIVE": 44,
+   "REQUIRED FOR DEMONSTRATION": 2,
+   "REQUIRED FOR REPRODUCIBILITY": 75
+  },
+  "datasets": {
+   "HISTORICAL ARCHIVE": 106,
+   "REQUIRED FOR FINAL SUBMISSION": 2
+  },
+  "docs": {
+   "HISTORICAL ARCHIVE": 83
+  },
+  "docs1": {
+   "HISTORICAL ARCHIVE": 4
+  },
+  "experiments": {
+   "HISTORICAL ARCHIVE": 14
+  },
+  "frontend": {
+   "REQUIRED FOR DEMONSTRATION": 15
+  },
+  "graphify-out": {
+   "TEMPORARY-GENERATED-REDUNDANT": 302
+  },
+  "logs": {
+   "HISTORICAL ARCHIVE": 1
+  },
+  "meditriage": {
+   "REQUIRED FOR REPRODUCIBILITY": 1009
+  },
+  "models": {
+   "HISTORICAL ARCHIVE": 28
+  },
+  "notebooks": {
+   "HISTORICAL ARCHIVE": 1
+  },
+  "paper": {
+   "REQUIRED FOR FINAL SUBMISSION": 87
+  },
+  "paper_artifacts": {
+   "REQUIRED FOR FINAL SUBMISSION": 26
+  },
+  "pod_upload": {
+   "HISTORICAL ARCHIVE": 2
+  },
+  "presentation": {
+   "REQUIRED FOR FINAL SUBMISSION": 3
+  },
+  "prototype": {
+   "REQUIRED FOR DEMONSTRATION": 10
+  },
+  "reconstruction": {
+   "HISTORICAL ARCHIVE": 26
+  },
+  "ref": {
+   "HISTORICAL ARCHIVE": 27
+  },
+  "reports": {
+   "HISTORICAL ARCHIVE": 207,
+   "REQUIRED FOR FINAL SUBMISSION": 208,
+   "TEMPORARY-GENERATED-REDUNDANT": 1
+  },
+  "results": {
+   "REQUIRED FOR REPRODUCIBILITY": 536,
+   "REQUIRED FOR DEMONSTRATION": 13
+  },
+  "scratch": {
+   "TEMPORARY-GENERATED-REDUNDANT": 45
+  },
+  "scripts": {
+   "REQUIRED FOR REPRODUCIBILITY": 103,
+   "REQUIRED FOR DEMONSTRATION": 1
+  },
+  "src": {
+   "REQUIRED FOR REPRODUCIBILITY": 41
+  },
+  "tests": {
+   "REQUIRED FOR REPRODUCIBILITY": 60
+  },
+  "triagesafe": {
+   "REQUIRED FOR REPRODUCIBILITY": 11
+  },
+  "xet": {
+   "HISTORICAL ARCHIVE": 1
+  }
+ },
+ "total": 3160
+}

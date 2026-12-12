@@ -1,0 +1,29 @@
+Specialist Routing
+==================
+accuracy: 0.1850
+macro precision/recall/F1: 0.0759 / 0.0941 / 0.0454
+
+0            precision=0.0000 recall=0.0000 f1=0.0000 support=27
+1            precision=0.0000 recall=0.0000 f1=0.0000 support=26
+2            precision=0.1252 recall=0.9892 f1=0.2222 support=93
+3            precision=0.8615 recall=0.2343 f1=0.3684 support=239
+4            precision=0.0000 recall=0.0000 f1=0.0000 support=5
+5            precision=0.0000 recall=0.0000 f1=0.0000 support=48
+6            precision=0.0000 recall=0.0000 f1=0.0000 support=5
+7            precision=0.0000 recall=0.0000 f1=0.0000 support=5
+8            precision=0.0000 recall=0.0000 f1=0.0000 support=136
+9            precision=0.0000 recall=0.0000 f1=0.0000 support=201
+10           precision=0.0000 recall=0.0000 f1=0.0000 support=5
+11           precision=0.0000 recall=0.0000 f1=0.0000 support=5
+12           precision=0.0000 recall=0.0000 f1=0.0000 support=5
+
+Severity Triage
+===============
+accuracy: 0.1923
+macro precision/recall/F1: 0.0016 / 0.2000 / 0.0031
+
+S1           precision=0.0000 recall=0.0000 f1=0.0000 support=5
+S2           precision=0.0079 recall=1.0000 f1=0.0157 support=5
+S3           precision=0.0000 recall=0.0000 f1=0.0000 support=6
+S4           precision=0.0000 recall=0.0000 f1=0.0000 support=5
+S5           precision=0.0000 recall=0.0000 f1=0.0000 support=5

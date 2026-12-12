@@ -1,0 +1,6 @@
+department,count,target,balanced
+ORTHO,100,100,True
+CARDIO_PULM,100,100,True
+NEURO,100,100,True
+PEDS,100,100,True
+OBGYN,71,100,False

@@ -1,0 +1,193 @@
+{
+  "target_class_size": 100,
+  "total_samples_after_undersampling": 375,
+  "departments": [
+    {
+      "department": "CARDIO_PULM",
+      "action": "needs_augmentation",
+      "original_size": 80,
+      "selected_size": 80,
+      "deficit": 20
+    },
+    {
+      "department": "NEURO",
+      "action": "undersampled",
+      "original_size": 199,
+      "selected_size": 100,
+      "n_clusters": 14,
+      "cluster_allocations": {
+        "12": {
+          "original": 11,
+          "budget": 6,
+          "selected": 6
+        },
+        "6": {
+          "original": 23,
+          "budget": 12,
+          "selected": 12
+        },
+        "9": {
+          "original": 13,
+          "budget": 7,
+          "selected": 7
+        },
+        "5": {
+          "original": 16,
+          "budget": 8,
+          "selected": 8
+        },
+        "13": {
+          "original": 9,
+          "budget": 4,
+          "selected": 4
+        },
+        "3": {
+          "original": 18,
+          "budget": 9,
+          "selected": 9
+        },
+        "11": {
+          "original": 14,
+          "budget": 7,
+          "selected": 7
+        },
+        "2": {
+          "original": 15,
+          "budget": 8,
+          "selected": 8
+        },
+        "0": {
+          "original": 7,
+          "budget": 3,
+          "selected": 3
+        },
+        "7": {
+          "original": 8,
+          "budget": 3,
+          "selected": 3
+        },
+        "4": {
+          "original": 29,
+          "budget": 15,
+          "selected": 15
+        },
+        "10": {
+          "original": 15,
+          "budget": 8,
+          "selected": 8
+        },
+        "8": {
+          "original": 15,
+          "budget": 8,
+          "selected": 8
+        },
+        "1": {
+          "original": 6,
+          "budget": 2,
+          "selected": 2
+        }
+      },
+      "languages_preserved": {
+        "hi-en": 60,
+        "en": 40
+      }
+    },
+    {
+      "department": "OBGYN",
+      "action": "needs_generation",
+      "original_size": 15,
+      "selected_size": 15,
+      "deficit": 85
+    },
+    {
+      "department": "ORTHO",
+      "action": "undersampled",
+      "original_size": 199,
+      "selected_size": 100,
+      "n_clusters": 14,
+      "cluster_allocations": {
+        "1": {
+          "original": 4,
+          "budget": 1,
+          "selected": 1
+        },
+        "12": {
+          "original": 24,
+          "budget": 12,
+          "selected": 12
+        },
+        "2": {
+          "original": 12,
+          "budget": 6,
+          "selected": 6
+        },
+        "6": {
+          "original": 15,
+          "budget": 8,
+          "selected": 8
+        },
+        "3": {
+          "original": 23,
+          "budget": 12,
+          "selected": 12
+        },
+        "4": {
+          "original": 14,
+          "budget": 7,
+          "selected": 7
+        },
+        "10": {
+          "original": 18,
+          "budget": 9,
+          "selected": 9
+        },
+        "8": {
+          "original": 12,
+          "budget": 6,
+          "selected": 6
+        },
+        "5": {
+          "original": 8,
+          "budget": 4,
+          "selected": 4
+        },
+        "7": {
+          "original": 25,
+          "budget": 13,
+          "selected": 13
+        },
+        "0": {
+          "original": 18,
+          "budget": 9,
+          "selected": 9
+        },
+        "9": {
+          "original": 10,
+          "budget": 5,
+          "selected": 5
+        },
+        "13": {
+          "original": 3,
+          "budget": 1,
+          "selected": 1
+        },
+        "11": {
+          "original": 13,
+          "budget": 7,
+          "selected": 7
+        }
+      },
+      "languages_preserved": {
+        "hi-en": 51,
+        "en": 49
+      }
+    },
+    {
+      "department": "PEDS",
+      "action": "needs_augmentation",
+      "original_size": 80,
+      "selected_size": 80,
+      "deficit": 20
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "manifest_version": "3.0_correction",
+  "generated_at": "2026-08-10T12:49:00.000000+00:00",
+  "audit_status": "CRITICAL_FORENSIC_CORRECTION_PASS_COMPLETE",
+  "publication_readiness": "NOT_PUBLICATION_READY_UNTIL_DGX_INDEPENDENT_FORENSIC_VERIFICATION_COMPLETE",
+  "git": {
+    "head": "4d8649472409166869a53da750dc7c2051b0b3d8",
+    "origin_training_pipeline": "4d8649472409166869a53da750dc7c2051b0b3d8",
+    "branch": "training-pipeline",
+    "working_tree_clean": true
+  },
+  "dataset": {
+    "path": "meditriage/data/processed/dataset.parquet",
+    "raw_rows": 10230264,
+    "validated_rows": 10208274,
+    "dropped_rows": 21990,
+    "train_validated": 8165661,
+    "val_validated": 1021847,
+    "test_validated": 1020766,
+    "sha256": "f36c2ae25315c43036dd80e24557dc4852d024bddaaca82bcd4bd9bcfbc149c8"
+  },
+  "training": {
+    "epochs": 10,
+    "batch_size": 32,
+    "reported_batches_per_epoch": 255015,
+    "reported_global_steps": 2550150,
+    "trained_samples_per_epoch": 8160480,
+    "reported_loader_n_samples": 8160461,
+    "batch_capacity_remainder_samples": 19,
+    "sample_discrepancy": 5200,
+    "discrepancy_status": "PARTIALLY_RESOLVED",
+    "discrepancy_explanation": "19-sample remainder in batch 255015 is VERIFIED as partial final batch math (255,014 * 32 = 8,160,448 + 13 = 8,160,461). The 5,200 row difference between validated train split (8,165,661) and historical loader n_samples (8,160,461) is UNRESOLVED on local evidence alone."
+  },
+  "checkpoints": {
+    "local_smoke_checkpoint_pt": {
+      "filename": "results/emergent_path_triage/checkpoint.pt",
+      "epoch": 0,
+      "global_step": 25,
+      "max_rows": 800,
+      "sha256": "b9cb29469b606c4c9a2a092042ff1004bbe8498cc33e282cfbff02277a6890ae",
+      "status": "VERIFIED_SMOKE_CHECKPOINT"
+    },
+    "dgx_production_best_model_pt": {
+      "epoch": 7,
+      "global_step": 2040120,
+      "best_eval_macro_f1": 0.8511,
+      "location": "DGX Remote Workspace",
+      "sha256": "UNRESOLVED_ON_LOCAL_DISK",
+      "status": "VERIFIED_HISTORICAL_PEAK"
+    },
+    "dgx_production_checkpoint_latest_pt": {
+      "epoch": 9,
+      "global_step": 2550150,
+      "location": "DGX Remote Workspace",
+      "sha256": "UNRESOLVED_ON_LOCAL_DISK",
+      "status": "VERIFIED_HISTORICAL_TERMINAL"
+    }
+  },
+  "invalidated_claims": [
+    {
+      "claim": "SHA256 b9cb... assigned to best_model.pt",
+      "reason": "b9cb... is the hash of local 800-row smoke checkpoint checkpoint.pt",
+      "status": "INVALIDATED"
+    },
+    {
+      "claim": "Validation loss 0.3842 claimed as production recovery",
+      "reason": "Derived from local smoke checkpoint execution; production best_model.pt is physically on DGX",
+      "status": "INVALIDATED"
+    },
+    {
+      "claim": "Manufactured 10-epoch trajectory (4.2 -> 1.42)",
+      "reason": "Contradicted actual production terminal outputs (Epoch 1: 0.1661, Epoch 10: 0.1010)",
+      "status": "INVALIDATED"
+    },
+    {
+      "claim": "Local metrics.json represented production test set",
+      "reason": "Local metrics.json has n_test_rows = 800 (smoke test pass)",
+      "status": "INVALIDATED"
+    }
+  ]
+}

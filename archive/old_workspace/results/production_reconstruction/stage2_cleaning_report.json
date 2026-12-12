@@ -1,0 +1,26 @@
+{
+  "initial_rows": 7621350,
+  "dropped": {
+    "missing_raw_text": 10700,
+    "missing_department": 1932148,
+    "invalid_text": 2,
+    "duplicate_text_per_dept": 2536
+  },
+  "final_rows": 5675964,
+  "total_dropped": 1945386,
+  "department_distribution": {
+    "ORTHO": 2216440,
+    "ENT_OPHTHALMO": 1799757,
+    "PEDS": 925075,
+    "NEURO": 529309,
+    "ED": 125703,
+    "CARDIO_PULM": 77034,
+    "GEN_MED": 1202,
+    "SURGERY": 988,
+    "RENAL_URO": 228,
+    "GI": 120,
+    "PSYCH": 51,
+    "ONCOLOGY_HEME": 31,
+    "OBGYN": 26
+  }
+}

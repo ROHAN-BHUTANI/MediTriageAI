@@ -1,0 +1,23 @@
+{
+  "total_source_records": 15,
+  "total_variants_generated": 51,
+  "expansion_ratio": 3.4,
+  "enabled_styles": [
+    "lexical",
+    "syntactic",
+    "conversational",
+    "ed_triage",
+    "physician_note",
+    "nurse_intake",
+    "abbreviated_notation",
+    "formal_documentation",
+    "colloquial_indian"
+  ],
+  "style_counts": {
+    "syntactic": 17,
+    "conversational": 17,
+    "lexical": 14,
+    "abbreviated_notation": 3
+  },
+  "validation_pass_rate": 25.25
+}

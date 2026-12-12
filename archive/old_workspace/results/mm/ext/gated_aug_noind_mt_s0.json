@@ -1,0 +1,35 @@
+{
+ "name": "gated_aug_noind_mt",
+ "seed": 0,
+ "val_best": 0.4595584523107339,
+ "epochs_run": 13,
+ "conditions": {
+  "complete": {
+   "urg_macro_f1": 0.544458071346386,
+   "critical_recall": 0.47794117647058826,
+   "under_triage_rate": 0.4630151011005887,
+   "spec_macro_f1": 0.3850978941865622
+  },
+  "txt30": {
+   "urg_macro_f1": 0.517445877854293,
+   "critical_recall": 0.44485294117647056,
+   "under_triage_rate": 0.5023035577169184,
+   "spec_macro_f1": 0.31338889313200985
+  },
+  "txt50": {
+   "urg_macro_f1": 0.49297321408190486,
+   "critical_recall": 0.39338235294117646,
+   "under_triage_rate": 0.5267468646019964,
+   "spec_macro_f1": 0.2711084663014537
+  },
+  "both": {
+   "urg_macro_f1": 0.47941645144766565,
+   "critical_recall": 0.3125,
+   "under_triage_rate": 0.6135142052725877,
+   "spec_macro_f1": 0.26555288917660314
+  }
+ },
+ "repro_urg_macro_f1_diff_vs_original": 0.0,
+ "repro_spec_macro_f1_diff_vs_original": 0.0,
+ "train_seconds": 62.18341684341431
+}

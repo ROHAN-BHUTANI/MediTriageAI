@@ -1,0 +1,207 @@
+{
+  "unweighted": {
+    "is_weighted": false,
+    "weights": null,
+    "initial_step_loss": 1.372846,
+    "final_step_loss": 1.193993,
+    "epoch_train_loss": 1.216965,
+    "val_loss": 1.123739,
+    "accuracy": 0.548,
+    "balanced_accuracy": 0.2,
+    "macro_precision": 0.1096,
+    "macro_recall": 0.2,
+    "macro_f1": 0.1416,
+    "weighted_f1": 0.388,
+    "per_class": {
+      "S1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 50,
+        "predicted_count": 0
+      },
+      "S2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 327,
+        "predicted_count": 0
+      },
+      "S3": {
+        "precision": 0.548,
+        "recall": 1.0,
+        "f1": 0.708,
+        "support": 548,
+        "predicted_count": 1000
+      },
+      "S4": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 72,
+        "predicted_count": 0
+      },
+      "S5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3,
+        "predicted_count": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        50,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        327,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        548,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    ],
+    "gradient_norms": {
+      "classifier_severity_weight": 6.769575119018555,
+      "classifier_specialist_weight": 0.0,
+      "encoder_word_embeddings": 0.1521705985069275,
+      "final_step_classifier_severity_weight": 0.7413864135742188
+    },
+    "train_time_sec": 191.41,
+    "val_time_sec": 43.64
+  },
+  "weighted": {
+    "is_weighted": true,
+    "weights": [
+      3.4822940826416016,
+      0.5998011827468872,
+      0.37152722477912903,
+      2.933560609817505,
+      76.11235809326172
+    ],
+    "initial_step_loss": 1.534924,
+    "final_step_loss": 1.720622,
+    "epoch_train_loss": 1.551147,
+    "val_loss": 1.639611,
+    "accuracy": 0.548,
+    "balanced_accuracy": 0.2,
+    "macro_precision": 0.1096,
+    "macro_recall": 0.2,
+    "macro_f1": 0.1416,
+    "weighted_f1": 0.388,
+    "per_class": {
+      "S1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 50,
+        "predicted_count": 0
+      },
+      "S2": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 327,
+        "predicted_count": 0
+      },
+      "S3": {
+        "precision": 0.548,
+        "recall": 1.0,
+        "f1": 0.708,
+        "support": 548,
+        "predicted_count": 1000
+      },
+      "S4": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 72,
+        "predicted_count": 0
+      },
+      "S5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3,
+        "predicted_count": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        50,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        327,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        548,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        72,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    ],
+    "gradient_norms": {
+      "classifier_severity_weight": 3.593184232711792,
+      "classifier_specialist_weight": 0.0,
+      "encoder_word_embeddings": 0.10924872756004333,
+      "final_step_classifier_severity_weight": 0.8909461498260498
+    },
+    "train_time_sec": 64656.31,
+    "val_time_sec": 139.5
+  },
+  "class_weights": [
+    3.4822940826416016,
+    0.5998011827468872,
+    0.37152722477912903,
+    2.933560609817505,
+    76.11235809326172
+  ]
+}

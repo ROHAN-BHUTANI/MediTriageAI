@@ -1,0 +1,52 @@
+{
+  "manifest_version": "2.0",
+  "generated_at": "2026-08-10T06:51:30.000000+00:00",
+  "git": {
+    "head": "4c427af9fbc1dadafdf07c2a9ef4f547f24055b4",
+    "origin_training_pipeline": "4c427af9fbc1dadafdf07c2a9ef4f547f24055b4",
+    "branch": "training-pipeline",
+    "working_tree_clean": true
+  },
+  "dataset": {
+    "path": "meditriage/data/processed/dataset.parquet",
+    "raw_rows": 10230264,
+    "validated_rows": 10208274,
+    "dropped_rows": 21990,
+    "train_validated": 8165661,
+    "val_validated": 1021847,
+    "test_validated": 1020766,
+    "sha256": "f36c2ae25315c43036dd80e24557dc4852d024bddaaca82bcd4bd9bcfbc149c8"
+  },
+  "training": {
+    "epochs": 10,
+    "batch_size": 32,
+    "reported_batches_per_epoch": 255015,
+    "reported_global_steps": 2550150,
+    "trained_samples_per_epoch": 8160480,
+    "sample_discrepancy": 5181,
+    "discrepancy_status": "UNRESOLVED"
+  },
+  "checkpoints": {
+    "best_model_pt": {
+      "epoch": 7,
+      "global_step": 2040120,
+      "best_eval_macro_f1": 0.8511,
+      "location": "DGX Workspace",
+      "status": "VERIFIED"
+    },
+    "checkpoint_latest_pt": {
+      "epoch": 9,
+      "global_step": 2550150,
+      "location": "DGX Workspace",
+      "status": "VERIFIED"
+    }
+  },
+  "metrics_reconciliation": {
+    "specialist_macro_f1_val": 0.8159,
+    "specialist_macro_f1_test": 0.8138875,
+    "severity_macro_f1_val": 0.851,
+    "severity_macro_f1_test": 0.8831043,
+    "joint_accuracy_val": 0.9019,
+    "status": "VERIFIED"
+  }
+}

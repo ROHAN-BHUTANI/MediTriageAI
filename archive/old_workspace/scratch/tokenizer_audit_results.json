@@ -1,0 +1,192 @@
+{
+  "1. English": {
+    "input_length_chars": 85,
+    "token_count": 23,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_Patient",
+      "_present",
+      "s",
+      "_with",
+      "_severe",
+      "_sub",
+      "ster",
+      "nal",
+      "_che"
+    ],
+    "round_trip_match": true
+  },
+  "2. Hindi Devanagari": {
+    "input_length_chars": 63,
+    "token_count": 23,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_मरीज",
+      "़",
+      "_को",
+      "_सी",
+      "ने",
+      "_में",
+      "_तेज",
+      "_दर्द",
+      "_है"
+    ],
+    "round_trip_match": true
+  },
+  "3. Roman Hindi": {
+    "input_length_chars": 80,
+    "token_count": 23,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_Patient",
+      "_ko",
+      "_se",
+      "ene",
+      "_mein",
+      "_bahut",
+      "_tez",
+      "_dar",
+      "d"
+    ],
+    "round_trip_match": true
+  },
+  "4. Hinglish": {
+    "input_length_chars": 83,
+    "token_count": 25,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_Doctor",
+      "_sa",
+      "hab",
+      ",",
+      "_mujhe",
+      "_che",
+      "st",
+      "_pain",
+      "_ho"
+    ],
+    "round_trip_match": true
+  },
+  "5. Mixed English/Hindi": {
+    "input_length_chars": 66,
+    "token_count": 22,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_Chief",
+      "_Compl",
+      "aint",
+      ":",
+      "_Sever",
+      "e",
+      "_सी",
+      "ने",
+      "_में"
+    ],
+    "round_trip_match": true
+  },
+  "6. Medical Abbreviations": {
+    "input_length_chars": 62,
+    "token_count": 34,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_P",
+      "t",
+      "_present",
+      "s",
+      "_w",
+      "/",
+      "_c",
+      "/",
+      "o"
+    ],
+    "round_trip_match": true
+  },
+  "7. ASR-like Text": {
+    "input_length_chars": 96,
+    "token_count": 25,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_patient",
+      "_present",
+      "s",
+      "_with",
+      "_che",
+      "st",
+      "_pain",
+      "_radi",
+      "ating"
+    ],
+    "round_trip_match": true
+  },
+  "8. Punctuation-free": {
+    "input_length_chars": 67,
+    "token_count": 19,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_severe",
+      "_head",
+      "ache",
+      "_fe",
+      "ver",
+      "_vom",
+      "i",
+      "ting",
+      "_photo"
+    ],
+    "round_trip_match": true
+  },
+  "9. Long Clinical Narrative": {
+    "input_length_chars": 662,
+    "token_count": 187,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_SUB",
+      "JE",
+      "C",
+      "TIVE",
+      ":",
+      "_54",
+      "yo",
+      "_male",
+      "_with"
+    ],
+    "round_trip_match": true
+  },
+  "10. Negation-heavy Narrative": {
+    "input_length_chars": 138,
+    "token_count": 40,
+    "special_tokens_start": "<s>",
+    "special_tokens_end": "</s>",
+    "token_sample": [
+      "<s>",
+      "_Patient",
+      "_de",
+      "nies",
+      "_any",
+      "_che",
+      "st",
+      "_pain",
+      ",",
+      "_de"
+    ],
+    "round_trip_match": true
+  }
+}

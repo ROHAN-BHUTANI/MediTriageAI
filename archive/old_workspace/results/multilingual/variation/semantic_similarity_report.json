@@ -1,0 +1,8 @@
+{
+  "mean_similarity": 0.7722313725490195,
+  "std_similarity": 0.056584434533265796,
+  "min_similarity": 0.7002,
+  "max_similarity": 0.8574,
+  "threshold": 0.7,
+  "samples_evaluated": 51
+}

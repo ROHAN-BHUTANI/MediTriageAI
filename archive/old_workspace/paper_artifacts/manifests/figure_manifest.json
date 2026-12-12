@@ -1,0 +1,78 @@
+[
+    {
+        "name": "architecture_diagram",
+        "description": "E-PATH-CO-REASON Architecture",
+        "input_files": [],
+        "required_experiment": "None",
+        "output_path": "paper_artifacts/diagrams/architecture.png",
+        "timestamp": "2026-07-29T21:25:38.882211Z",
+        "generator_script": "scripts/paper/diagrams.py"
+    },
+    {
+        "name": "pipeline_diagram",
+        "description": "Builder Pipeline Diagram",
+        "input_files": [],
+        "required_experiment": "None",
+        "output_path": "paper_artifacts/diagrams/pipeline.png",
+        "timestamp": "2026-07-29T21:25:39.120198Z",
+        "generator_script": "scripts/paper/diagrams.py"
+    },
+    {
+        "name": "dataset_statistics",
+        "description": "Dataset size and distributions",
+        "input_files": [
+            "meditriage/data/processed/dataset_statistics.json"
+        ],
+        "required_experiment": "Builder Pipeline",
+        "output_path": "paper_artifacts/tables/dataset_statistics.csv",
+        "timestamp": "2026-07-29T21:25:39.240338Z",
+        "generator_script": "scripts/paper/tables.py"
+    },
+    {
+        "name": "model_comparison",
+        "description": "Model evaluation metrics comparison",
+        "input_files": [
+            "dashboard_web/data/results.json"
+        ],
+        "required_experiment": "Training and Evaluation",
+        "output_path": "paper_artifacts/tables/model_comparison.csv",
+        "timestamp": "2026-07-29T21:25:39.248227Z",
+        "generator_script": "scripts/paper/tables.py"
+    },
+    {
+        "name": "ablation_template",
+        "description": "Ablation study templates",
+        "input_files": [],
+        "required_experiment": "Ablation Pipeline",
+        "output_path": "paper_artifacts/templates/ablation_study.csv",
+        "timestamp": "2026-07-29T21:25:39.253051Z",
+        "generator_script": "scripts/paper/tables.py"
+    },
+    {
+        "name": "confusion_matrix",
+        "description": "Confusion Matrix heatmap",
+        "input_files": [],
+        "required_experiment": "Full Evaluation",
+        "output_path": "paper_artifacts/figures/confusion_matrix.png",
+        "timestamp": "2026-07-29T21:25:39.477194Z",
+        "generator_script": "scripts/paper/plots.py"
+    },
+    {
+        "name": "roc_curve",
+        "description": "ROC Curve",
+        "input_files": [],
+        "required_experiment": "Full Evaluation",
+        "output_path": "paper_artifacts/figures/roc_curve.png",
+        "timestamp": "2026-07-29T21:25:39.657038Z",
+        "generator_script": "scripts/paper/plots.py"
+    },
+    {
+        "name": "pr_curve",
+        "description": "PR Curve",
+        "input_files": [],
+        "required_experiment": "Full Evaluation",
+        "output_path": "paper_artifacts/figures/pr_curve.png",
+        "timestamp": "2026-07-29T21:25:39.841515Z",
+        "generator_script": "scripts/paper/plots.py"
+    }
+]

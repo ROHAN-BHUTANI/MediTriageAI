@@ -1,0 +1,59 @@
+{
+  "total_rows": 575,
+  "total_columns": 7,
+  "columns": [
+    "id",
+    "split",
+    "dataset_source",
+    "language",
+    "raw_text",
+    "department",
+    "triage_level"
+  ],
+  "dtypes": {
+    "id": "str",
+    "split": "str",
+    "dataset_source": "str",
+    "language": "str",
+    "raw_text": "str",
+    "department": "str",
+    "triage_level": "str"
+  },
+  "missing_counts": {
+    "id": 0,
+    "split": 0,
+    "dataset_source": 0,
+    "language": 0,
+    "raw_text": 0,
+    "department": 0,
+    "triage_level": 0
+  },
+  "department_distribution": {
+    "ORTHO": 200,
+    "NEURO": 200,
+    "PEDS": 80,
+    "CARDIO_PULM": 80,
+    "OBGYN": 15
+  },
+  "triage_level_distribution": {
+    "S3": 123,
+    "S1": 123,
+    "S4": 117,
+    "S5": 117,
+    "S2": 95
+  },
+  "language_distribution": {
+    "en": 405,
+    "hi-en": 170
+  },
+  "split_distribution": {
+    "train": 575
+  },
+  "text_length_stats": {
+    "mean": 59.49739130434783,
+    "std": 9.185633579834896,
+    "min": 41,
+    "max": 95,
+    "median": 58.0
+  }
+}

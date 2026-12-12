@@ -1,0 +1,9 @@
+{
+    "Total Samples": 568287,
+    "Specialist Accuracy": "1.36%",
+    "Severity Accuracy": "1.09%",
+    "Joint Accuracy": "0.00%",
+    "Average Confidence (Specialist)": "0.0769",
+    "Average Confidence (Severity)": "0.2000",
+    "Average Entropy": "4.1744"
+}

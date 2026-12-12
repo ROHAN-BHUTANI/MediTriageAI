@@ -1,0 +1,97 @@
+{
+  "total_rows": 10230264,
+  "cjk_total": 2616897,
+  "cjk_pct": 25.58,
+  "cjk_pure_total": 2067469,
+  "cjk_mixed_total": 549428,
+  "cjk_by_source": {
+    "chatdoctor_healthcaremagic": {
+      "total": 112002,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "chatdoctor_icliniq": {
+      "total": 7321,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "fedmml_ed_triage": {
+      "total": 84177,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "kaggle_medical_triage": {
+      "total": 1112,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "l3cube_code_mixed": {
+      "total": 37725,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "meddialog_en": {
+      "total": 2616894,
+      "cjk_count": 2616894,
+      "cjk_pct": 100.0
+    },
+    "medical_meadow_medqa": {
+      "total": 10178,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "medqa_usmle": {
+      "total": 11449,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "mtsamples": {
+      "total": 2371,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "neiss": {
+      "total": 7137339,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "nhamcs_ed": {
+      "total": 41509,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    },
+    "pmc_patients": {
+      "total": 167034,
+      "cjk_count": 3,
+      "cjk_pct": 0.0018
+    },
+    "symptom2disease": {
+      "total": 1153,
+      "cjk_count": 0,
+      "cjk_pct": 0.0
+    }
+  },
+  "cjk_split_distribution": {
+    "test": {
+      "total": 1023002,
+      "cjk_count": 261500,
+      "cjk_pct": 25.562
+    },
+    "train": {
+      "total": 8183157,
+      "cjk_count": 2093091,
+      "cjk_pct": 25.578
+    },
+    "val": {
+      "total": 1024105,
+      "cjk_count": 262306,
+      "cjk_pct": 25.6132
+    }
+  },
+  "meddialog_en_total": 2616894,
+  "meddialog_en_cjk_count": 2616894,
+  "meddialog_en_cjk_pct": 100.0,
+  "meddialog_en_pure_cjk": 2067469,
+  "meddialog_en_clean_english": 0,
+  "can_meddialog_en_be_considered_clean_english": false
+}

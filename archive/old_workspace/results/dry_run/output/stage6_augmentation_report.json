@@ -1,0 +1,62 @@
+{
+  "departments": [
+    {
+      "department": "CARDIO_PULM",
+      "action": "augmented",
+      "original_size": 80,
+      "generated": 20,
+      "final_size": 100,
+      "plugin_usage": {
+        "HindiTranslation": 2,
+        "RomanHindiConversion": 1,
+        "HinglishConversion": 1,
+        "BrokenEnglish": 2,
+        "BrokenHinglish": 2,
+        "SmsShorthand": 2,
+        "AsrCorruption": 1,
+        "KeyboardTypo": 2,
+        "CapitalizationVariation": 2,
+        "SymptomOrderPermutation": 1,
+        "ClinicallyEquivalentRewrite": 1,
+        "EnglishLexicalRewrite": 2,
+        "MedicalAbbreviationContraction": 1
+      }
+    },
+    {
+      "department": "NEURO",
+      "action": "already_at_target",
+      "generated": 0
+    },
+    {
+      "department": "OBGYN",
+      "action": "needs_llm_generation",
+      "size": 15
+    },
+    {
+      "department": "ORTHO",
+      "action": "already_at_target",
+      "generated": 0
+    },
+    {
+      "department": "PEDS",
+      "action": "augmented",
+      "original_size": 80,
+      "generated": 20,
+      "final_size": 100,
+      "plugin_usage": {
+        "HindiTranslation": 3,
+        "RomanHindiConversion": 2,
+        "HinglishConversion": 2,
+        "BrokenEnglish": 1,
+        "BrokenHinglish": 1,
+        "SmsShorthand": 2,
+        "AsrCorruption": 1,
+        "KeyboardTypo": 2,
+        "PunctuationRemoval": 2,
+        "CapitalizationVariation": 1,
+        "EnglishLexicalRewrite": 2,
+        "SymptomOrderPermutation": 1
+      }
+    }
+  ]
+}

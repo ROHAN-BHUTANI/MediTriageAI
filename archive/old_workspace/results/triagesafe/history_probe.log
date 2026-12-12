@@ -1,0 +1,3 @@
+baseline_vitals_text {"best_iter": 399, "secs": 83, "critical_auroc": 0.87, "accuracy": 0.6841, "macro_f1": 0.5521, "balanced_accuracy": 0.5627, "qwk": 0.6578, "critical_under_triage_rate": 0.2673, "ece": 0.0141, "per_class_recall": [0.7118, 0.6477, 0.7175, 0.5973, 0.1392]}
+plus_history {"best_iter": 399, "secs": 83, "critical_auroc": 0.8759, "accuracy": 0.6921, "macro_f1": 0.5545, "balanced_accuracy": 0.564, "qwk": 0.669, "critical_under_triage_rate": 0.2588, "ece": 0.016, "per_class_recall": [0.7118, 0.6578, 0.7261, 0.5978, 0.1266]}
+wrote history_probe.json

@@ -1,0 +1,35 @@
+{
+ "name": "text_mt",
+ "seed": 1,
+ "val_best": 0.4049535715017859,
+ "epochs_run": 23,
+ "conditions": {
+  "complete": {
+   "urg_macro_f1": 0.4860812537820044,
+   "critical_recall": 0.1323529411764706,
+   "under_triage_rate": 0.49680061428205785,
+   "spec_macro_f1": 0.34554800986900075
+  },
+  "txt30": {
+   "urg_macro_f1": 0.44309428173941856,
+   "critical_recall": 0.11764705882352941,
+   "under_triage_rate": 0.6362938315843358,
+   "spec_macro_f1": 0.2970974222691429
+  },
+  "txt50": {
+   "urg_macro_f1": 0.3921481895501741,
+   "critical_recall": 0.07352941176470588,
+   "under_triage_rate": 0.7347069362682365,
+   "spec_macro_f1": 0.25288403832615247
+  },
+  "both": {
+   "urg_macro_f1": 0.3996032207440626,
+   "critical_recall": 0.09926470588235294,
+   "under_triage_rate": 0.7358587151266958,
+   "spec_macro_f1": 0.25830224220483256
+  }
+ },
+ "repro_urg_macro_f1_diff_vs_original": 0.0,
+ "repro_spec_macro_f1_diff_vs_original": 0.0,
+ "train_seconds": 82.67707777023315
+}

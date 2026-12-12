@@ -1,0 +1,35 @@
+{
+ "name": "proposed_mt",
+ "seed": 1,
+ "val_best": 0.45398496445790515,
+ "epochs_run": 10,
+ "conditions": {
+  "complete": {
+   "urg_macro_f1": 0.5608746731699664,
+   "critical_recall": 0.3161764705882353,
+   "under_triage_rate": 0.46685436396211927,
+   "spec_macro_f1": 0.37796339582997174
+  },
+  "txt30": {
+   "urg_macro_f1": 0.5286363293443148,
+   "critical_recall": 0.2977941176470588,
+   "under_triage_rate": 0.5240593805989251,
+   "spec_macro_f1": 0.33023415446448634
+  },
+  "txt50": {
+   "urg_macro_f1": 0.49728575996559765,
+   "critical_recall": 0.26102941176470584,
+   "under_triage_rate": 0.5662912720757615,
+   "spec_macro_f1": 0.2846267752834989
+  },
+  "both": {
+   "urg_macro_f1": 0.4735332573459871,
+   "critical_recall": 0.20220588235294118,
+   "under_triage_rate": 0.6156897875607883,
+   "spec_macro_f1": 0.29115598254152897
+  }
+ },
+ "repro_urg_macro_f1_diff_vs_original": 0.0,
+ "repro_spec_macro_f1_diff_vs_original": 0.0,
+ "train_seconds": 43.27663493156433
+}

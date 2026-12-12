@@ -1,0 +1,26 @@
+INFO:     Started server process [66756]
+INFO:     Waiting for application startup.
+C:\Users\bhuta\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60475 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60476 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /assets/index-38dS3Fzu.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57324 - "GET /assets/index-lU58LqfZ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49666 - "GET /api/map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52115 - "POST /api/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56647 - "GET /?preset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58529 - "GET /assets/index-lU58LqfZ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56647 - "GET /assets/index-Cd0z06v2.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53392 - "GET /api/map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51431 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51431 - "POST /api/predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49157 - "GET /?preset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59317 - "GET /assets/index-BBo7Uuko.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63616 - "GET /assets/index-lU58LqfZ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63616 - "GET /api/map HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59317 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59317 - "POST /api/predict HTTP/1.1" 200 OK

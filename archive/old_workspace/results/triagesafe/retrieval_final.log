@@ -1,0 +1,18 @@
+universe=164857 unique-train=44002 (10s)
+OOF train retrieval features done (20s)
+A_tfidf {'iters': [610, 438, 537], 'macro_f1': 0.5489975514139802, 'qwk': 0.6553603157866543, 'critical_auroc': 0.86901659990561, 'test': {'macro_f1': 0.5344954924734989, 'qwk': 0.6551006574876665, 'critical_auroc': 0.8693152331798315}} (346s)
+C_tfidf+retrieval {'iters': [484, 386, 453], 'macro_f1': 0.5590493563613239, 'qwk': 0.6619960819552614, 'critical_auroc': 0.871987193313976, 'test': {'macro_f1': 0.5450898643654546, 'qwk': 0.6649263321414858, 'critical_auroc': 0.8729287944827057}} (692s)
+lang english {'A_tfidf|index_en': 0.549, 'C_tfidf+retrieval|index_en': 0.559, 'C_tfidf+retrieval|index_aug': 0.549}
+lang hinglish {'A_tfidf|index_en': 0.452, 'C_tfidf+retrieval|index_en': 0.458, 'C_tfidf+retrieval|index_aug': 0.501}
+lang hindi {'A_tfidf|index_en': 0.45, 'C_tfidf+retrieval|index_en': 0.505, 'C_tfidf+retrieval|index_aug': 0.523}
+lang heldout_hinglish {'A_tfidf|index_en': 0.496, 'C_tfidf+retrieval|index_en': 0.516, 'C_tfidf+retrieval|index_aug': 0.505}
+lang heldout_hindi {'A_tfidf|index_en': 0.496, 'C_tfidf+retrieval|index_en': 0.534, 'C_tfidf+retrieval|index_aug': 0.523}
+mcmed zero-shot A_tfidf {'macro_f1': 0.33983426367014763, 'qwk': 0.4182914207948679, 'critical_auroc': 0.7651828783127916, 'mimic_lam_miss': 0.059200692313744, 'mimic_lam_flag': 0.7561936617722093}
+mcmed zero-shot C_tfidf+retrieval {'macro_f1': 0.349980506573885, 'qwk': 0.4481155749286433, 'critical_auroc': 0.7819638347895013, 'mimic_lam_miss': 0.06297694909920541, 'mimic_lam_flag': 0.7347355292250127}
+mcmed adapt 0 A_tfidf {'macro_f1': 0.34, 'qwk': 0.418, 'critical_auroc': 0.765, 'miss': 0.043, 'flag': 0.801}
+mcmed adapt 0 C_tfidf+retrieval {'macro_f1': 0.35, 'qwk': 0.448, 'critical_auroc': 0.782, 'miss': 0.048, 'flag': 0.777}
+mcmed adapt 1000 A_tfidf {'macro_f1': 0.34, 'qwk': 0.418, 'critical_auroc': 0.765, 'miss': 0.047, 'flag': 0.792}
+mcmed adapt 1000 C_tfidf+retrieval {'macro_f1': 0.356, 'qwk': 0.459, 'critical_auroc': 0.784, 'miss': 0.047, 'flag': 0.777}
+mcmed adapt 5000 A_tfidf {'macro_f1': 0.34, 'qwk': 0.418, 'critical_auroc': 0.765, 'miss': 0.05, 'flag': 0.787}
+mcmed adapt 5000 C_tfidf+retrieval {'macro_f1': 0.364, 'qwk': 0.468, 'critical_auroc': 0.786, 'miss': 0.05, 'flag': 0.771}
+wrote retrieval_dev.json (3053s)

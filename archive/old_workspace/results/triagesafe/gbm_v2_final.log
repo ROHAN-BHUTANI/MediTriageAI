@@ -1,0 +1,4 @@
+seed 0: iters=756 (924s)
+seed 1: iters=719 (838s)
+seed 2: iters=726 (1381s)
+{"accuracy": 0.6971, "macro_f1": 0.5415, "balanced_accuracy": 0.5449, "qwk": 0.6676, "critical_under_triage_rate": 0.2604, "ece": 0.019, "per_class_recall": [0.691, 0.6613, 0.7393, 0.5694, 0.0633], "critical_auroc": 0.8762}

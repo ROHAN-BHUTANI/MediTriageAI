@@ -1,0 +1,271 @@
+{
+  "total_rows": 10230264,
+  "columns": [
+    "id",
+    "split",
+    "dataset_source",
+    "language",
+    "raw_text",
+    "department",
+    "triage_level"
+  ],
+  "language_distribution": {
+    "en": 10192539,
+    "hi-en": 37725
+  },
+  "language_percentage": {
+    "en": 99.6312,
+    "hi-en": 0.3688
+  },
+  "source_distribution": {
+    "neiss": 7137339,
+    "meddialog_en": 2616894,
+    "pmc_patients": 167034,
+    "chatdoctor_healthcaremagic": 112002,
+    "fedmml_ed_triage": 84177,
+    "nhamcs_ed": 41509,
+    "l3cube_code_mixed": 37725,
+    "medqa_usmle": 11449,
+    "medical_meadow_medqa": 10178,
+    "chatdoctor_icliniq": 7321,
+    "mtsamples": 2371,
+    "symptom2disease": 1153,
+    "kaggle_medical_triage": 1112
+  },
+  "split_distribution": {
+    "train": 8183157,
+    "val": 1024105,
+    "test": 1023002
+  },
+  "triage_distribution": {
+    "3": 54311,
+    "4": 30281,
+    "2": 20665,
+    "5": 5976,
+    "1": 1365,
+    "Routine": 547,
+    "Urgent": 381,
+    "Emergency": 95,
+    "Observation": 89
+  },
+  "department_distribution": {
+    "GEN_MED": 3159934,
+    "PEDS": 2691856,
+    "ORTHO": 1813489,
+    "ENT_OPHTHALMO": 1213464,
+    "NEURO": 638147,
+    "CARDIO_PULM": 342508,
+    "ED": 125703,
+    "RENAL_URO": 66650,
+    "SURGERY": 62332,
+    "ONCOLOGY_HEME": 56709,
+    "GI": 27491,
+    "OBGYN": 17765,
+    "PSYCH": 2926,
+    "Cardiology": 180,
+    "Emergency Medicine": 150,
+    "Neurology": 150,
+    "Dermatology": 120,
+    "Orthopedics": 120,
+    "Gastroenterology": 100,
+    "Pulmonology": 100,
+    "Mental Health": 100,
+    "Urology": 80,
+    "Endocrinology": 12
+  },
+  "script_detection_sample_size": 100000,
+  "script_detection": {
+    "latin": 74300,
+    "cjk": 20269,
+    "latin+cjk": 5320,
+    "empty": 111
+  },
+  "devanagari_count_in_sample": 0,
+  "devanagari_estimated_total": 0,
+  "english_only_count": 10192539,
+  "english_only_percentage": 99.6312,
+  "hinglish_labeled_count": 37725,
+  "hindi_devanagari_labeled": 0,
+  "code_switched_labeled": 37725,
+  "l3cube_rows": 37725,
+  "l3cube_language_dist": {
+    "hi-en": 37725
+  },
+  "cjk_in_sample": 25589,
+  "source_x_language": {
+    "chatdoctor_healthcaremagic": {
+      "en": 112002,
+      "hi-en": 0
+    },
+    "chatdoctor_icliniq": {
+      "en": 7321,
+      "hi-en": 0
+    },
+    "fedmml_ed_triage": {
+      "en": 84177,
+      "hi-en": 0
+    },
+    "kaggle_medical_triage": {
+      "en": 1112,
+      "hi-en": 0
+    },
+    "l3cube_code_mixed": {
+      "en": 0,
+      "hi-en": 37725
+    },
+    "meddialog_en": {
+      "en": 2616894,
+      "hi-en": 0
+    },
+    "medical_meadow_medqa": {
+      "en": 10178,
+      "hi-en": 0
+    },
+    "medqa_usmle": {
+      "en": 11449,
+      "hi-en": 0
+    },
+    "mtsamples": {
+      "en": 2371,
+      "hi-en": 0
+    },
+    "neiss": {
+      "en": 7137339,
+      "hi-en": 0
+    },
+    "nhamcs_ed": {
+      "en": 41509,
+      "hi-en": 0
+    },
+    "pmc_patients": {
+      "en": 167034,
+      "hi-en": 0
+    },
+    "symptom2disease": {
+      "en": 1153,
+      "hi-en": 0
+    }
+  },
+  "split_x_language": {
+    "test": {
+      "en": 1019302,
+      "hi-en": 3700
+    },
+    "train": {
+      "en": 8152870,
+      "hi-en": 30287
+    },
+    "val": {
+      "en": 1020367,
+      "hi-en": 3738
+    }
+  },
+  "samples_by_language": {
+    "en": [
+      {
+        "dataset_source": "meddialog_en",
+        "department": "GEN_MED",
+        "text_preview": "心脏。近一年每次喝完大酒后睡觉，心脏经常会咚咚的跳的厉害，有时还伴有气短的感觉，白天有一次心脏间歇性疼痛，像针扎，每隔一分钟左右疼一下。\n病人：心脏。近一年每次喝完大酒后睡觉，心脏经常会咚咚的跳的厉害，有时还伴有气短的感觉，白天有一次心脏间歇性疼痛，像针扎，每隔一分钟左右疼一下。",
+        "detected_script": "cjk"
+      },
+      {
+        "dataset_source": "neiss",
+        "department": "ENT_OPHTHALMO",
+        "text_preview": "27 YOF KICKED THE BOOKSHELF WHILE SHE WAS SLEEPING WHICH CAUSED IT TOFALL ON HER FACE. FACIAL LAC",
+        "detected_script": "latin"
+      },
+      {
+        "dataset_source": "neiss",
+        "department": "PEDS",
+        "text_preview": "8 YOF FELL OFF A SWING HIT BACK OF HEAD DX CLOSED HEAD INJURY",
+        "detected_script": "latin"
+      },
+      {
+        "dataset_source": "meddialog_en",
+        "department": "GEN_MED",
+        "text_preview": "宝宝13个半月还不会走路。龚主任，你好。我家男宝宝是37周剖腹产，怀孕时有羊水偏少，出生后都很正常，现在13个半月，出牙四颗，会喊爸爸，妈妈，爷爷，也认识电视，电扇等物品，知道出去玩。他可以扶站但站不稳，有时脚尖站着，扶着走感觉腰和腿没力气，软软的，但踢人力气很大，扶着走路就乱走，人往后仰，不知道正常吗？曾经治疗情况和效果：苏州市立医院医生说没事，正常。扶着走路时腰里总是扭来扭去，有时会脚尖站着。\n病人：宝宝13个半月还不会走路。龚主任，你好。我家男宝宝是37周剖腹产，怀孕时有羊水偏少，出生后都很正常，现在13个半月，出牙四颗，会喊爸爸，妈妈，爷爷，也认识电视，电扇等物品，知道出去玩。他可以扶",
+        "detected_script": "cjk"
+      },
+      {
+        "dataset_source": "neiss",
+        "department": "GEN_MED",
+        "text_preview": "18 Y FEMALE SLIPPED , FELL DOWN 3 STEPS C/O LOW BACK PAINDX; LOW BACK CONTUSION",
+        "detected_script": "latin"
+      }
+    ],
+    "hi-en": [
+      {
+        "dataset_source": "l3cube_code_mixed",
+        "department": "GEN_MED",
+        "text_preview": "ro45 aap bhi apne gf ko reveal kare face reveal mujhe kab dikhaoge apna face",
+        "detected_script": "latin"
+      },
+      {
+        "dataset_source": "l3cube_code_mixed",
+        "department": "GEN_MED",
+        "text_preview": "bs ek baat smjh nahi ayi sala ishki savitri ki footage nikali kisne or ye ishkii ne apne hathoun se rhea ko ye footage di matlb ishkparzornahi",
+        "detected_script": "latin"
+      },
+      {
+        "dataset_source": "l3cube_code_mixed",
+        "department": "GEN_MED",
+        "text_preview": "de de abhi to bahut time hai apne dp chng kri hai pehle koi aur ki thi",
+        "detected_script": "latin"
+      },
+      {
+        "dataset_source": "l3cube_code_mixed",
+        "department": "CARDIO_PULM",
+        "text_preview": "bahut hi ache aur achche kalakar h pankaj sir apne kaam ko dil se karte h",
+        "detected_script": "latin"
+      },
+      {
+        "dataset_source": "l3cube_code_mixed",
+        "department": "GEN_MED",
+        "text_preview": "account verify krane ki kia requirements hain koi dost bata sakta hai tlp wale dost bta dien q k ilzam lag rha hai k tlp walun ko twitter ka pata he nai ham apne account verify kra k unko bta sakte hain",
+        "detected_script": "latin"
+      }
+    ]
+  },
+  "severity_x_language": {
+    "1": {
+      "en": 1365,
+      "hi-en": 0
+    },
+    "2": {
+      "en": 20665,
+      "hi-en": 0
+    },
+    "3": {
+      "en": 54311,
+      "hi-en": 0
+    },
+    "4": {
+      "en": 30281,
+      "hi-en": 0
+    },
+    "5": {
+      "en": 5976,
+      "hi-en": 0
+    },
+    "Emergency": {
+      "en": 95,
+      "hi-en": 0
+    },
+    "NONE": {
+      "en": 10078829,
+      "hi-en": 37725
+    },
+    "Observation": {
+      "en": 89,
+      "hi-en": 0
+    },
+    "Routine": {
+      "en": 547,
+      "hi-en": 0
+    },
+    "Urgent": {
+      "en": 381,
+      "hi-en": 0
+    }
+  }
+}

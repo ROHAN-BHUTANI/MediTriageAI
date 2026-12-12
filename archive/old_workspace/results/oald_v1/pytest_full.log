@@ -1,0 +1,69 @@
+.......................................................................s [ 12%]
+........................................................................ [ 25%]
+.......................................................................s [ 38%]
+........................................................................ [ 50%]
+........................................................................ [ 63%]
+........................................................................ [ 76%]
+........................................................................ [ 89%]
+.................................................s............           [100%]
+============================== warnings summary ===============================
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py:1601: 1 warning
+tests/test_concrete_execution.py: 3 warnings
+tests/test_emergent_path_triage.py: 5 warnings
+tests/test_model_zoo.py: 10 warnings
+tests/test_sequence_length_regression.py: 1 warning
+tests/test_training_framework.py: 1 warning
+  C:\Users\bhuta\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+    warnings.warn(
+
+tests/test_metric_verification.py::test_clinical_metrics_calculator_deterministic
+tests/test_training_framework.py::TestTrainerExecution::test_trainer_train_validate_predict
+tests/test_training_framework.py::TestTrainerExecution::test_trainer_train_validate_predict
+  C:\Users\bhuta\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\metrics\_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+    warnings.warn("y_pred contains classes not in y_true")
+
+tests/test_phase3.py::test_auroc_edge_cases
+tests/test_phase3.py::test_auroc_edge_cases
+  C:\Users\bhuta\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\metrics\_ranking.py:442: UndefinedMetricWarning: Only one class is present in y_true. ROC AUC score is not defined in that case.
+    warnings.warn(
+
+tests/test_ref_core.py::test_registry_integrity
+tests/test_ref_core.py::test_lifecycle_integrity
+tests/test_ref_core.py::test_benchmark_experiment_polymorphism
+  C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\ref\registry.py:46: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    date_str = datetime.utcnow().strftime("%Y%m%d")
+
+tests/test_ref_core.py::test_registry_integrity
+tests/test_ref_core.py::test_serialization
+tests/test_ref_core.py::test_lifecycle_integrity
+tests/test_ref_core.py::test_benchmark_experiment_polymorphism
+  C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\ref\types.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    default_factory=lambda: datetime.utcnow().isoformat()
+
+tests/test_sampling.py::test_sampling_small
+  C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\src\sampling.py:26: UserWarning: Classes too small to strictly stratify, falling back to random sample.
+    warnings.warn(
+
+tests/test_schema.py::test_unlabeled_rows
+  C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\src\schema.py:126: UserWarning: Schema validation dropped 2 rows lacking raw_text or missing both specialist and severity supervision.
+    warnings.warn(
+
+tests/test_schema.py::test_production_dataset_schema
+tests/test_schema_validation.py::test_stratified_sampling_missing_values
+  C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\src\schema.py:126: UserWarning: Schema validation dropped 1 rows lacking raw_text or missing both specialist and severity supervision.
+    warnings.warn(
+
+tests/test_training_framework.py::TestCheckpointManager::test_save_and_load_checkpoint
+  C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\meditriage\training\checkpoint.py:88: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+    checkpoint = torch.load(checkpoint_path, map_location="cpu")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+563 passed, 3 skipped, 40 warnings in 977.56s (0:16:17)
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+EXIT=0

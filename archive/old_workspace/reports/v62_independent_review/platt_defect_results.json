@@ -1,0 +1,322 @@
+{
+ "C_K4": {
+  "frozen_fit_diverged_share": 0.2705,
+  "bfgs_nonconverged_share": 0.166,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.1765244867955006
+   },
+   "COST19": {
+    "attain": 0.573,
+    "flag": 0.7679110831674806
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0015,
+    "flag": 0.062077583941319146
+   },
+   "COST19": {
+    "attain": 0.79,
+    "flag": 0.8857547884816486
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.26383815493891905,
+   0.20995383020257455
+  ],
+  "corrected_platt_brier_ece": [
+   0.1472830364171683,
+   0.07412015602432456
+  ]
+ },
+ "C_K8": {
+  "frozen_fit_diverged_share": 0.2555,
+  "bfgs_nonconverged_share": 0.2045,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.16056142087454145
+   },
+   "COST19": {
+    "attain": 0.673,
+    "flag": 0.8043036015829587
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.049995006585907366
+   },
+   "COST19": {
+    "attain": 0.904,
+    "flag": 0.9262408192772277
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.2540050901544414,
+   0.1898282247636989
+  ],
+  "corrected_platt_brier_ece": [
+   0.14186534253512473,
+   0.05629552881370483
+  ]
+ },
+ "C_K16": {
+  "frozen_fit_diverged_share": 0.2275,
+  "bfgs_nonconverged_share": 0.2685,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.14541190764272902
+   },
+   "COST19": {
+    "attain": 0.7545,
+    "flag": 0.8356801623214589
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.04807049117929661
+   },
+   "COST19": {
+    "attain": 0.977,
+    "flag": 0.9496504229764455
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.24008597993428493,
+   0.16737004203850642
+  ],
+  "corrected_platt_brier_ece": [
+   0.13957803192639812,
+   0.04609812072894296
+  ]
+ },
+ "C_K32": {
+  "frozen_fit_diverged_share": 0.1615,
+  "bfgs_nonconverged_share": 0.368,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.11576074903545876
+   },
+   "COST19": {
+    "attain": 0.837,
+    "flag": 0.8776318886435321
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.0468434752801156
+   },
+   "COST19": {
+    "attain": 0.998,
+    "flag": 0.9601389297921807
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.21024113504829614,
+   0.12706556649191514
+  ],
+  "corrected_platt_brier_ece": [
+   0.13853329975400874,
+   0.039873214278117644
+  ]
+ },
+ "C_K64": {
+  "frozen_fit_diverged_share": 0.0695,
+  "bfgs_nonconverged_share": 0.463,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.07597977959465424
+   },
+   "COST19": {
+    "attain": 0.9305,
+    "flag": 0.9301611140445848
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.04648852288098266
+   },
+   "COST19": {
+    "attain": 1.0,
+    "flag": 0.9659030853237824
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.16898301460656354,
+   0.07421365677634391
+  ],
+  "corrected_platt_brier_ece": [
+   0.13805094465537673,
+   0.03644879289045268
+  ]
+ },
+ "A_K4": {
+  "frozen_fit_diverged_share": 0.1945,
+  "bfgs_nonconverged_share": 0.165,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.1642958194885615
+   },
+   "COST19": {
+    "attain": 0.5955,
+    "flag": 0.813578355596122
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0025,
+    "flag": 0.061606737055881176
+   },
+   "COST19": {
+    "attain": 0.74,
+    "flag": 0.8748586454436836
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.24494625340899778,
+   0.1837951571371395
+  ],
+  "corrected_platt_brier_ece": [
+   0.14815633541847206,
+   0.07335651057192522
+  ]
+ },
+ "A_K8": {
+  "frozen_fit_diverged_share": 0.1625,
+  "bfgs_nonconverged_share": 0.189,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.13701124070699244
+   },
+   "COST19": {
+    "attain": 0.7255,
+    "flag": 0.864386967484741
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.04788717573996247
+   },
+   "COST19": {
+    "attain": 0.869,
+    "flag": 0.9231903812957348
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.22540548843602562,
+   0.15181947362531445
+  ],
+  "corrected_platt_brier_ece": [
+   0.14299110247019578,
+   0.05592173739163479
+  ]
+ },
+ "A_K16": {
+  "frozen_fit_diverged_share": 0.1185,
+  "bfgs_nonconverged_share": 0.234,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.10992333676393592
+   },
+   "COST19": {
+    "attain": 0.8445,
+    "flag": 0.9037993318643929
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.04512171167960942
+   },
+   "COST19": {
+    "attain": 0.9595,
+    "flag": 0.950414893224168
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.2010918562848414,
+   0.11502564669507667
+  ],
+  "corrected_platt_brier_ece": [
+   0.14055315421817346,
+   0.04347105022564476
+  ]
+ },
+ "A_K32": {
+  "frozen_fit_diverged_share": 0.0565,
+  "bfgs_nonconverged_share": 0.2965,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.07448267486930589
+   },
+   "COST19": {
+    "attain": 0.9335,
+    "flag": 0.9401147044767718
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.043726434560316337
+   },
+   "COST19": {
+    "attain": 0.99,
+    "flag": 0.962705099512977
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.1685257939443935,
+   0.07101026654451614
+  ],
+  "corrected_platt_brier_ece": [
+   0.13956287018381033,
+   0.03644979892585412
+  ]
+ },
+ "A_K64": {
+  "frozen_fit_diverged_share": 0.008,
+  "bfgs_nonconverged_share": 0.361,
+  "stored": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.04843805092425966
+   },
+   "COST19": {
+    "attain": 0.992,
+    "flag": 0.9711900644511813
+   }
+  },
+  "corrected": {
+   "CAL05": {
+    "attain": 0.0,
+    "flag": 0.04401761442602811
+   },
+   "COST19": {
+    "attain": 1.0,
+    "flag": 0.9744437522226983
+   }
+  },
+  "stored_platt_brier_ece": [
+   0.1428377784981111,
+   0.03847246426381065
+  ],
+  "corrected_platt_brier_ece": [
+   0.13867875400921031,
+   0.033519551053791986
+  ]
+ }
+}

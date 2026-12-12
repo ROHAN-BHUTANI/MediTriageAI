@@ -1,0 +1,96 @@
+{
+  "chatdoctor_healthcaremagic": {
+    "raw_input": 112165,
+    "attempted": 112165,
+    "emitted": 112156,
+    "dropped": 9,
+    "existing_audit_emitted": 112156,
+    "difference": 0,
+    "raw_info": null
+  },
+  "chatdoctor_icliniq": {
+    "raw_input": 7321,
+    "attempted": 7321,
+    "emitted": 7321,
+    "dropped": 0,
+    "existing_audit_emitted": 7321,
+    "difference": 0,
+    "raw_info": null
+  },
+  "fedmml_ed_triage": {
+    "raw_input": 87234,
+    "attempted": 87234,
+    "emitted": 87234,
+    "dropped": 0,
+    "existing_audit_emitted": 87234,
+    "difference": 0,
+    "raw_info": null
+  },
+  "kaggle_medical_triage": {
+    "raw_input": 1390,
+    "attempted": 1112,
+    "emitted": 1112,
+    "dropped": 0,
+    "existing_audit_emitted": 1112,
+    "difference": 0,
+    "raw_info": {
+      "total": 1390,
+      "train": 1112,
+      "val": 278
+    }
+  },
+  "meddialog_en": {
+    "raw_input": 2725992,
+    "attempted": 2725992,
+    "emitted": 2725990,
+    "dropped": 0,
+    "existing_audit_emitted": 2725990,
+    "difference": 0,
+    "raw_info": null
+  },
+  "mtsamples": {
+    "raw_input": 4999,
+    "attempted": 4999,
+    "emitted": 4999,
+    "dropped": 0,
+    "existing_audit_emitted": 4999,
+    "difference": 0,
+    "raw_info": null
+  },
+  "neiss": {
+    "raw_input": 7326429,
+    "attempted": 7326429,
+    "emitted": 7326429,
+    "dropped": 0,
+    "existing_audit_emitted": 7326429,
+    "difference": 0,
+    "raw_info": null
+  },
+  "nhamcs_ed": {
+    "raw_input": 50548,
+    "attempted": 50548,
+    "emitted": 50548,
+    "dropped": 0,
+    "existing_audit_emitted": 50548,
+    "difference": 0,
+    "raw_info": null
+  },
+  "pmc_patients": {
+    "raw_input": 167034,
+    "attempted": 167034,
+    "emitted": 167034,
+    "dropped": 0,
+    "existing_audit_emitted": 167034,
+    "difference": 0,
+    "raw_info": null
+  },
+  "symptom2disease": {
+    "raw_input": 1200,
+    "attempted": 1200,
+    "emitted": 1200,
+    "dropped": 0,
+    "existing_audit_emitted": 1200,
+    "difference": 0,
+    "raw_info": null
+  }
+}

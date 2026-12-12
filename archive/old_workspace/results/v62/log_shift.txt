@@ -1,0 +1,5 @@
+C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\triagesafe\v62\alc_fs_c.py:86: RuntimeWarning: overflow encountered in exp
+  p = 1 / (1 + np.exp(-X @ w))
+C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\scripts\v62\run_v62.py:128: RuntimeWarning: overflow encountered in exp
+  pe = 1 / (1 + np.exp(-(a + b * lse)))
+wrote C:\Users\bhuta\Desktop\MediTriageAI_Data_Engine\results\v62\real_test_shift-0.5.json

@@ -1,0 +1,35 @@
+{
+ "name": "concat_mt",
+ "seed": 2,
+ "val_best": 0.4527547164678417,
+ "epochs_run": 18,
+ "conditions": {
+  "complete": {
+   "urg_macro_f1": 0.5567538941091702,
+   "critical_recall": 0.5,
+   "under_triage_rate": 0.4801638085487586,
+   "spec_macro_f1": 0.3610414647772539
+  },
+  "txt30": {
+   "urg_macro_f1": 0.5135377661394671,
+   "critical_recall": 0.48161764705882354,
+   "under_triage_rate": 0.5302022011773739,
+   "spec_macro_f1": 0.29870779765539335
+  },
+  "txt50": {
+   "urg_macro_f1": 0.4861243081489117,
+   "critical_recall": 0.4632352941176471,
+   "under_triage_rate": 0.5694906577937036,
+   "spec_macro_f1": 0.2660629337006055
+  },
+  "both": {
+   "urg_macro_f1": 0.464820867701844,
+   "critical_recall": 0.3308823529411765,
+   "under_triage_rate": 0.6609930893268492,
+   "spec_macro_f1": 0.25939403095457725
+  }
+ },
+ "repro_urg_macro_f1_diff_vs_original": 0.0,
+ "repro_spec_macro_f1_diff_vs_original": 0.0,
+ "train_seconds": 75.7369475364685
+}

@@ -1,0 +1,8 @@
+1 done (4s)
+2 done (29s)
+3 done (33s)
+4 done (33s)
+5 done (33s)
+finetune 1000 {'critical_auroc': 0.7691439990683879, 'miss': 0.045423466911533275, 'flag': 0.8110267455137109, 'ppv': 0.2834879095300977}
+finetune 5000 {'critical_auroc': 0.7886044722720615, 'miss': 0.048216287453204595, 'flag': 0.7875404093782464, 'ppv': 0.2907591477089554}
+wrote shift_final.json (294s)

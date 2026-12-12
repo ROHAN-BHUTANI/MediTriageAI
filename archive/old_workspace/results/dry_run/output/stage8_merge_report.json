@@ -1,0 +1,61 @@
+{
+  "total_rows": 500,
+  "columns": [
+    "id",
+    "split",
+    "dataset_source",
+    "language",
+    "raw_text",
+    "department",
+    "triage_level",
+    "cluster_id",
+    "div_lexical",
+    "div_semantic",
+    "div_symptom",
+    "div_language",
+    "div_text_length",
+    "diversity_score",
+    "_provenance_original_id",
+    "_provenance_plugin",
+    "_provenance_seed",
+    "_provenance_timestamp",
+    "_provenance_source_id",
+    "_provenance_prompt_hash",
+    "_provenance_provider",
+    "_provenance_generation_id"
+  ],
+  "source_breakdown": {
+    "synthetic_test": 375,
+    "synthetic_OfflineProvider": 85,
+    "augmented_HindiTranslation": 5,
+    "augmented_SmsShorthand": 4,
+    "augmented_KeyboardTypo": 4,
+    "augmented_EnglishLexicalRewrite": 4,
+    "augmented_RomanHindiConversion": 3,
+    "augmented_HinglishConversion": 3,
+    "augmented_BrokenEnglish": 3,
+    "augmented_BrokenHinglish": 3,
+    "augmented_CapitalizationVariation": 3,
+    "augmented_AsrCorruption": 2,
+    "augmented_SymptomOrderPermutation": 2,
+    "augmented_PunctuationRemoval": 2,
+    "augmented_ClinicallyEquivalentRewrite": 1,
+    "augmented_MedicalAbbreviationContraction": 1
+  },
+  "composition": {
+    "original": 0,
+    "augmented": 40,
+    "synthetic": 460
+  },
+  "department_counts": {
+    "CARDIO_PULM": 100,
+    "NEURO": 100,
+    "OBGYN": 100,
+    "ORTHO": 100,
+    "PEDS": 100
+  },
+  "language_counts": {
+    "en": 319,
+    "hi-en": 181
+  }
+}

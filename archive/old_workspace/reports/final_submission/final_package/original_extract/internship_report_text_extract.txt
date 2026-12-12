@@ -1,0 +1,208 @@
+
+===== PAGE 1 =====
+Industrial Interaction Report on 
+ 
+MediTriageAI: Multilingual Emergency Triage Framework 
+ 
+ 
+ 
+Submitted in partial fulfilment of the requirement for the award of the degree of 
+ 
+BACHELOR OF TECHNOLOGY 
+IN 
+COMPUTER SCIENCE & ENGINEERING 
+ 
+Submitted by: 
+ 
+ 
+ 
+Student Name : Rohan Bhutani University Roll No. : 2023571 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Engineering 
+Graphic Era (Deemed to be University) 
+Dehradun, Uttarakhand 
+2026-27 
+
+===== PAGE 2 =====
+ 
+ 
+ 
+CANDIDATE’S DECLARATION 
+I hereby certify that the work which is being presented in the Industrial Interaction report 
+entitled “MediTriageAI: Multilingual Emergency Triage Framework” in partial 
+fulfillment of the requirements for the award of the Degree of Bachelor of Technology in 
+Computer Science and Engineering in the Department of Computer Science and Engineering 
+of the Graphic Era (Deemed to be University), Dehradun shall be carried out by the 
+undersigned under the supervision of Mr. Chitransh Bose , Department of Computer 
+Science, Company Name Machine Learning Research Group (MLRG) . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Student Signature 
+ 
+Student Name: Rohan Bhutani 
+UniversityRoll Number: 2023571 
+Branch: CSE 
+1
+===== PAGE 3 =====
+Contents
+Copy of Certificate 3
+Organizational Personnel Details 4
+Acknowledgment 5
+1 About the Organization 6
+1.1 Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.2 Core Domain and Tech Stack . . . . . . . . . . . . . . . . . . . . . . . . .
+2 Work Responsibilities 7
+3 Work Details: Multilingual Embeddings & Model Pipeline 8
+3.1 System Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+3.2 Dataset Pipeline & Phonetic Preprocessing . . . . . . . . . . . . . . . . . .
+3.3 Warm-Start Semantic Anchoring . . . . . . . . . . . . . . . . . . . . . . .
+3.4 Dual-Head Multi-Task Neural Network . . . . . . . . . . . . . . . . . . . .
+4 Skills Learned 10
+4.1 Technical Competencies . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+4.2 Professional & Research Skills . . . . . . . . . . . . . . . . . . . . . . . .
+5 Conclusion 11
+2
+===== PAGE 4 =====
+Copy of Certificate
+Fig. 1 Internship Completion Certificate (Certificate No.: MLRG/2026/CB/09)
+3
+===== PAGE 5 =====
+Organizational Personnel Details
+Table 1 Contact Information of Project Authorities & Mentors
+Role / Position Name & Designation Contact Information
+Project Mentor Mr. Chitransh Bose (Lead Researcher) +91 7302608468
+Faculty Guide Mr. Chitransh Bose (Department of CSE) mlrg.cse@geu.ac.in
+Organization Unit Machine Learning Research Group (MLRG) mlrg.cse@geu.ac.in
+Host Department Dept. of Computer Science & Engineering Graphic Era University
+University Address Dehradun, Uttarakhand, India www.geu.ac.in
+4
+===== PAGE 6 =====
+Acknowledgment
+I express my deepest gratitude to my project mentor and faculty guide,Mr. Chitransh Bose,
+and the entire team at theMachine Learning Research Group (MLRG)for providing an
+exceptional environment to execute my industrial training from1st June 2026 to 15th July
+2026. His constant technical guidance, insightful feedback, and deep architectural domain
+knowledge were fundamental in bringing theMediTriageAIframework to fruition.
+I extend my sincere thanks to theDepartment of Computer Science and Engineering,
+Graphic Era (Deemed to be University), Dehradun, for supporting this research internship
+and fostering an environment conducive to cutting-edge research.
+Finally, I express my appreciation to my family and peers whose support enabled the
+successful completion of this internship project.
+5
+===== PAGE 7 =====
+Chapter 1
+About the Organization
+1.1 Overview
+TheMachine Learning Research Group (MLRG)is an advanced research hub operating
+within Graphic Era (Deemed to be University), Dehradun. MLRG focuses on developing
+state-of-the-art machine learning, deep learning, and natural language processing (NLP)
+solutions targeting real-world healthcare, societal, and computational challenges.
+1.2 Core Domain and Tech Stack
+The research team focuses on deep transformer architectures, multi-lingual contextual rep-
+resentations, low-overhead inference pipelines, dynamic multi-task learning networks, and
+CPU-safe model optimization.
+6
+===== PAGE 8 =====
+Chapter 2
+Work Responsibilities
+During the industrial internship under MLRG (15th June 2026 – 30th July 2026), my primary
+technical responsibilities included:
+•Data Pipeline Engineering:Ingesting, cleaning, and formatting 17,996 medical
+case logs (15,996 train / 2,000 validation) containing colloquial Hinglish and English
+clinical inputs.
+•Tokenizer Lookup Table Modification:Modifying the structural vocabulary matrix
+of𝑋𝐿𝑀−𝑅𝑜𝐵𝐸𝑅𝑇𝑎to support unsegmented rural Hinglish clinical slang.
+•Semantic Weight Anchoring:Implementing warm-start weight copying mecha-
+nisms in PyTorch to map new phonetic tokens directly to pre-trained semantic vector
+anchors.
+•Dual-Head Multi-Task Architecture:Designing a dual-headed neural classification
+pipeline to concurrently estimate specialist department routing and urgency severity
+levels.
+•Real-Time Live Dashboarding:Building low-overhead tracking feeds using the
+Pythonrichlibrary to present gradient convergence during active presentation envi-
+ronments.
+7
+===== PAGE 9 =====
+Chapter 3
+Work Details: Multilingual Embeddings & Model
+Pipeline
+3.1 System Architecture
+The overall end-to-end framework ofMediTriageAIintegrates data ingestion, tokenizer
+expansion, warm-start embedding alignment, shared encoder backbone extraction, and
+multi-task neural prediction heads. Fig. 3.1 illustrates the detailed architectural components
+and tensor flow across the pipeline.
+Fig. 3.1 MediTriage End-to-End Multi-Task Architectural Pipeline
+3.2 Dataset Pipeline & Phonetic Preprocessing
+The pipeline ingests raw patient inputs containing informal clinical complaints (e.g.,”drd
+ho rha hai”,”bkar aa rha hai”). Standard tokenizers fail by breaking these words into
+8
+===== PAGE 10 =====
+meaningless sub-word characters.
+To resolve this, 7 custom phonetic tokens were injected directly into the𝑋𝐿𝑀−
+𝑅𝑜𝐵𝐸𝑅𝑇𝑎dictionary lookup table:
+𝑉new =𝑉 base∪{“drd”,“bkar”,“shans”,“bhut”,“darad”,“tabiyat”,“shikayat”}(3.1)
+3.3 Warm-Start Semantic Anchoring
+Newly added tokens default to uninitialized random vector weights. To prevent loss spikes
+and accelerate convergence, PyTorch weight-cloning routines were developed to anchor new
+tokens to established pre-trained embeddings:
+ﬁ𝑣drd←ﬁ𝑣pain (3.2)
+ﬁ𝑣bkar←ﬁ𝑣fever (3.3)
+ﬁ𝑣shans←ﬁ𝑣breath (3.4)
+3.4 Dual-Head Multi-Task Neural Network
+The core network extracts contextual representations from𝑋𝐿𝑀−𝑅𝑜𝐵𝐸𝑅𝑇𝑎(𝑑 model =768)
+and routes them to two independent linear classification heads:
+1.Specialist Classification Head (ℎ spec):Predicts 10 medical departments (dim=10).
+2.Severity Classification Head (ℎ sev):Predicts 5 triage urgency levels (dim=5).
+The joint loss function balances both tasks using custom gradient scalar weights:
+Ltotal =1.0·L spec+1.2·L sev (3.5)
+9
+===== PAGE 11 =====
+Chapter 4
+Skills Learned
+4.1 Technical Competencies
+•Deep Learning Frameworks:Advanced PyTorch multi-task network construction,
+loss scaling, and tensor slicing.
+•NLP & Transformer Optimization:Vocabulary expansion, embedding warm-
+starting, and cross-lingual representation alignment in𝑋𝐿𝑀−𝑅𝑜𝐵𝐸𝑅𝑇𝑎.
+•Hardware-Conscious Deployment:Designing mock simulation profiles for CPU-
+constrained live deployment environments.
+4.2 Professional & Research Skills
+•Practical exposure to research paper workflows within the Machine Learning Research
+Group (MLRG).
+•Communicating architectural decisions, loss equations, and vector space dynamics
+clearly to technical review panels.
+10
+===== PAGE 12 =====
+Chapter 5
+Conclusion
+The internship at MLRG offered extensive practical experience in constructing, refining, and
+fine-tuning deep NLP models. By implementing custom vocabulary lookup modifications
+and warm-start semantic anchoring,MediTriageAIbridges the semantic gap between raw
+conversational Hinglish patient inputs and accurate dual-head triage classification.
+The multi-task optimization strategy achieved high validation performance (∼89.9%
+specialist accuracy and∼88.0% severity accuracy), establishing a robust baseline for low-
+latency emergency healthcare routing systems.
+11

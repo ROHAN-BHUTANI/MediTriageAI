@@ -1,0 +1,29 @@
+{
+  "device": "cpu",
+  "gpu": null,
+  "torch": "2.4.1+cpu",
+  "checks": {
+    "train": 292652,
+    "val": 62711,
+    "test": 62721,
+    "class_counts_train": [
+      16808,
+      97583,
+      157540,
+      19952,
+      769
+    ],
+    "patient_overlap": 0,
+    "post_triage_columns": []
+  },
+  "preflight": {
+    "steps": 12,
+    "samples_per_sec": 1.8682210424307726,
+    "loss_first": 1.8025041818618774,
+    "loss_last": 1.871970772743225,
+    "est_minutes_per_epoch_full_train": 2610.790277250649,
+    "est_hours_3_epochs": 130.53951386253246,
+    "peak_gpu_gb": null
+  },
+  "multilingual_forward_ok": true
+}

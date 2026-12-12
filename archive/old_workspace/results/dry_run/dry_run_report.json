@@ -1,0 +1,296 @@
+{
+  "stages": {
+    "stage1": {
+      "status": "\u2705 PASS",
+      "rows": 575,
+      "time": "0.04s"
+    },
+    "stage2": {
+      "status": "\u2705 PASS",
+      "rows": 573,
+      "time": "0.01s"
+    },
+    "stage3": {
+      "status": "\u2705 PASS",
+      "rows": 573,
+      "clusters": 14,
+      "time": "0.00s"
+    },
+    "stage4": {
+      "status": "\u2705 PASS",
+      "rows": 573,
+      "has_diversity_score": true,
+      "time": "0.93s"
+    },
+    "stage5": {
+      "status": "\u2705 PASS",
+      "rows_in": 573,
+      "rows_out": 375,
+      "time": "0.00s"
+    },
+    "stage6": {
+      "status": "\u2705 PASS",
+      "rows_in": 375,
+      "rows_out": 415,
+      "augmented": 40,
+      "time": "0.01s"
+    },
+    "stage7": {
+      "status": "\u2705 PASS",
+      "rows_in": 415,
+      "rows_out": 500,
+      "synthetic": 85,
+      "time": "0.01s"
+    },
+    "stage8": {
+      "status": "\u2705 PASS",
+      "rows": 500,
+      "time": "0.01s"
+    },
+    "stage9": {
+      "status": "\u2705 PASS",
+      "rows": 500,
+      "time": "0.00s"
+    },
+    "stage10": {
+      "status": "\u2705 PASS",
+      "rows": 471,
+      "time": "0.00s"
+    },
+    "report": {
+      "status": "\u2705 PASS",
+      "time": "0.02s"
+    }
+  },
+  "artifacts": [
+    {
+      "file": "diversity_report.json",
+      "size_bytes": 2662,
+      "format": ".json"
+    },
+    {
+      "file": "diversity_report.md",
+      "size_bytes": 1019,
+      "format": ".md"
+    },
+    {
+      "file": "diversity_report_classes.csv",
+      "size_bytes": 139,
+      "format": ".csv"
+    },
+    {
+      "file": "reconstruction_config.json",
+      "size_bytes": 1211,
+      "format": ".json"
+    },
+    {
+      "file": "stage10_final_dataset.parquet",
+      "size_bytes": 39992,
+      "format": ".parquet"
+    },
+    {
+      "file": "stage10_validation_results.json",
+      "size_bytes": 2310,
+      "format": ".json"
+    },
+    {
+      "file": "stage1_dataset_profile.json",
+      "size_bytes": 1073,
+      "format": ".json"
+    },
+    {
+      "file": "stage2_cleaning_report.json",
+      "size_bytes": 344,
+      "format": ".json"
+    },
+    {
+      "file": "stage3_cluster_statistics.json",
+      "size_bytes": 1924,
+      "format": ".json"
+    },
+    {
+      "file": "stage3_clusters.parquet",
+      "size_bytes": 18849,
+      "format": ".parquet"
+    },
+    {
+      "file": "stage4_diversity_scores.parquet",
+      "size_bytes": 35329,
+      "format": ".parquet"
+    },
+    {
+      "file": "stage5_majority_selected.parquet",
+      "size_bytes": 26544,
+      "format": ".parquet"
+    },
+    {
+      "file": "stage5_selection_report.json",
+      "size_bytes": 4077,
+      "format": ".json"
+    },
+    {
+      "file": "stage6_augmentation_report.json",
+      "size_bytes": 1564,
+      "format": ".json"
+    },
+    {
+      "file": "stage6_augmented.parquet",
+      "size_bytes": 31647,
+      "format": ".parquet"
+    },
+    {
+      "file": "stage7_generation_report.json",
+      "size_bytes": 654,
+      "format": ".json"
+    },
+    {
+      "file": "stage7_synthetic.parquet",
+      "size_bytes": 39184,
+      "format": ".parquet"
+    },
+    {
+      "file": "stage8_merge_report.json",
+      "size_bytes": 1505,
+      "format": ".json"
+    },
+    {
+      "file": "stage8_merged.parquet",
+      "size_bytes": 39184,
+      "format": ".parquet"
+    },
+    {
+      "file": "stage9_shuffle_report.json",
+      "size_bytes": 296,
+      "format": ".json"
+    },
+    {
+      "file": "stage9_shuffled.parquet",
+      "size_bytes": 41056,
+      "format": ".parquet"
+    }
+  ],
+  "warnings": [],
+  "failures": [],
+  "edge_cases": [],
+  "total_time": "1.04s",
+  "final_rows": 471,
+  "validation_results": {
+    "all_passed": false,
+    "validators": [
+      {
+        "validator": "duplicate",
+        "passed": false,
+        "duplicate_count": 29,
+        "duplicate_ids": [
+          "syn_OBGYN_da094d4f-034",
+          "syn_OBGYN_44d9facc-9d3",
+          "syn_OBGYN_678c8d5e-661",
+          "syn_OBGYN_722282a8-7fe",
+          "syn_OBGYN_3794555f-56b",
+          "syn_OBGYN_2edfc57f-bc0",
+          "syn_OBGYN_0ace73f2-3e7",
+          "syn_OBGYN_afde4797-757",
+          "syn_OBGYN_bc5bca4a-899",
+          "syn_OBGYN_d0ebc5cf-9ae",
+          "syn_OBGYN_7656eae9-e76",
+          "syn_OBGYN_5bab1412-ee9",
+          "syn_OBGYN_d80c3d2a-54b",
+          "syn_OBGYN_05c0f92d-379",
+          "syn_OBGYN_d021923e-46f",
+          "syn_OBGYN_abf66887-dcf",
+          "syn_OBGYN_021fa791-32b",
+          "syn_OBGYN_9117ab40-188",
+          "syn_OBGYN_20ec72bb-200",
+          "syn_OBGYN_72c7aab7-ff2"
+        ]
+      },
+      {
+        "validator": "contradiction",
+        "passed": true,
+        "contradiction_count": 0
+      },
+      {
+        "validator": "balance",
+        "passed": true,
+        "target_size": 100,
+        "department_counts": {
+          "ORTHO": 100,
+          "CARDIO_PULM": 100,
+          "NEURO": 100,
+          "PEDS": 100,
+          "OBGYN": 100
+        },
+        "imbalanced_departments": {}
+      },
+      {
+        "validator": "language",
+        "passed": true,
+        "language_counts": {
+          "en": 319,
+          "hi-en": 181
+        }
+      },
+      {
+        "validator": "phenotype",
+        "passed": true,
+        "clusters_per_department": {
+          "CARDIO_PULM": 8,
+          "NEURO": 14,
+          "OBGYN": 3,
+          "ORTHO": 14,
+          "PEDS": 8
+        }
+      },
+      {
+        "validator": "provenance",
+        "passed": true,
+        "augmented_samples": 40,
+        "synthetic_samples": 460,
+        "provenance_columns": [
+          "_provenance_original_id",
+          "_provenance_plugin",
+          "_provenance_seed",
+          "_provenance_timestamp",
+          "_provenance_source_id",
+          "_provenance_prompt_hash",
+          "_provenance_provider",
+          "_provenance_generation_id"
+        ]
+      },
+      {
+        "validator": "embedding_similarity",
+        "passed": false,
+        "threshold": 0.95,
+        "near_duplicates_found": 16,
+        "pairs_checked": 23275,
+        "sample_size": 500
+      }
+    ]
+  },
+  "resume_test": {
+    "status": "\u2705 PASS",
+    "time": "0.01s"
+  },
+  "provenance_check": {
+    "provenance_columns": [
+      "_provenance_original_id",
+      "_provenance_plugin",
+      "_provenance_seed",
+      "_provenance_timestamp",
+      "_provenance_source_id",
+      "_provenance_prompt_hash",
+      "_provenance_provider",
+      "_provenance_generation_id"
+    ],
+    "has_augmented_samples": true,
+    "has_synthetic_samples": true,
+    "passed": true
+  },
+  "department_balance": {
+    "ORTHO": 100,
+    "CARDIO_PULM": 100,
+    "NEURO": 100,
+    "PEDS": 100,
+    "OBGYN": 71
+  }
+}

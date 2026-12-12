@@ -1,0 +1,18 @@
+trained iters=470 (514s)
+mimic_valB {'accuracy': 0.684, 'macro_f1': 0.55, 'balanced_accuracy': 0.556, 'qwk': 0.654, 'critical_under_triage_rate': 0.27, 'ece': 0.016, 'critical_auroc': 0.868}
+mcmed {'accuracy': 0.569, 'macro_f1': 0.337, 'balanced_accuracy': 0.414, 'qwk': 0.416, 'critical_under_triage_rate': 0.356, 'ece': 0.075, 'critical_auroc': 0.765}
+alpha=0.05: lam=0.143 | MIMIC miss=0.049 flag=0.709 | MC-MED miss=0.062 flag=0.751
+alpha=0.1: lam=0.238 | MIMIC miss=0.100 flag=0.589 | MC-MED miss=0.125 flag=0.623
+{'alpha': 0.05, 'n_cal': 100, 'mean_n_crit': 24.035, 'mean_miss': 0.03591113265553236, 'p95_miss': 0.11198858042921833, 'frac_reps_above_alpha': 0.255, 'mean_flag': 0.8486631179431501}
+{'alpha': 0.05, 'n_cal': 250, 'mean_n_crit': 60.225, 'mean_miss': 0.04595469823425332, 'p95_miss': 0.11145832470161501, 'frac_reps_above_alpha': 0.365, 'mean_flag': 0.8055725055946584}
+{'alpha': 0.05, 'n_cal': 500, 'mean_n_crit': 120.01, 'mean_miss': 0.04437386769379973, 'p95_miss': 0.08468186728384844, 'frac_reps_above_alpha': 0.315, 'mean_flag': 0.8038970563330048}
+{'alpha': 0.05, 'n_cal': 1000, 'mean_n_crit': 241.03, 'mean_miss': 0.04854067098217062, 'p95_miss': 0.0705121317123052, 'frac_reps_above_alpha': 0.455, 'mean_flag': 0.7892758812533347}
+{'alpha': 0.05, 'n_cal': 2500, 'mean_n_crit': 601.585, 'mean_miss': 0.048116669294032056, 'p95_miss': 0.06420441594443334, 'frac_reps_above_alpha': 0.385, 'mean_flag': 0.7897596767639858}
+{'alpha': 0.05, 'n_cal': 5000, 'mean_n_crit': 1197.38, 'mean_miss': 0.04912951314074718, 'p95_miss': 0.05995149343552517, 'frac_reps_above_alpha': 0.42, 'mean_flag': 0.7865592543236599}
+{'alpha': 0.1, 'n_cal': 100, 'mean_n_crit': 24.02, 'mean_miss': 0.08284738710459492, 'p95_miss': 0.18808004824070362, 'frac_reps_above_alpha': 0.325, 'mean_flag': 0.72409155869128}
+{'alpha': 0.1, 'n_cal': 250, 'mean_n_crit': 59.875, 'mean_miss': 0.08821509468013243, 'p95_miss': 0.16302508668139015, 'frac_reps_above_alpha': 0.32, 'mean_flag': 0.7007274628843027}
+{'alpha': 0.1, 'n_cal': 500, 'mean_n_crit': 119.44, 'mean_miss': 0.09275347770277559, 'p95_miss': 0.14194216186380604, 'frac_reps_above_alpha': 0.38, 'mean_flag': 0.686271927448852}
+{'alpha': 0.1, 'n_cal': 1000, 'mean_n_crit': 239.51, 'mean_miss': 0.09553952140389713, 'p95_miss': 0.13408775759849337, 'frac_reps_above_alpha': 0.36, 'mean_flag': 0.6776377456214298}
+{'alpha': 0.1, 'n_cal': 2500, 'mean_n_crit': 601.31, 'mean_miss': 0.10059449366023447, 'p95_miss': 0.12610875777483083, 'frac_reps_above_alpha': 0.505, 'mean_flag': 0.6658903122659278}
+{'alpha': 0.1, 'n_cal': 5000, 'mean_n_crit': 1196.595, 'mean_miss': 0.09896889639204451, 'p95_miss': 0.11522762951334378, 'frac_reps_above_alpha': 0.425, 'mean_flag': 0.6682139863005407}
+wrote mcmed_shift.json (1104s)

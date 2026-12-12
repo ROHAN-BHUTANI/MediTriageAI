@@ -1,0 +1,35 @@
+{
+ "name": "gated_plain_mt",
+ "seed": 0,
+ "val_best": 0.4596219518303531,
+ "epochs_run": 14,
+ "conditions": {
+  "complete": {
+   "urg_macro_f1": 0.5710323399042132,
+   "critical_recall": 0.47058823529411764,
+   "under_triage_rate": 0.47709239825953415,
+   "spec_macro_f1": 0.37562282670888175
+  },
+  "txt30": {
+   "urg_macro_f1": 0.5192141330707079,
+   "critical_recall": 0.49264705882352944,
+   "under_triage_rate": 0.5172766828768876,
+   "spec_macro_f1": 0.3136046594466829
+  },
+  "txt50": {
+   "urg_macro_f1": 0.4806178325627184,
+   "critical_recall": 0.5073529411764706,
+   "under_triage_rate": 0.5431277194778603,
+   "spec_macro_f1": 0.2699688063860336
+  },
+  "both": {
+   "urg_macro_f1": 0.45087529492588685,
+   "critical_recall": 0.3272058823529412,
+   "under_triage_rate": 0.6442283081648323,
+   "spec_macro_f1": 0.2613789459821703
+  }
+ },
+ "repro_urg_macro_f1_diff_vs_original": 0.0,
+ "repro_spec_macro_f1_diff_vs_original": 0.0,
+ "train_seconds": 69.72458815574646
+}

@@ -1,0 +1,29 @@
+# MediTriageAI Forensic Audit - Complete File Manifest
+# Generated: 2026-08-14
+# filename                                                      size  sha256
+----------------------------------------------------------------------------------------------------------------------------------
+00_EXECUTIVE_FORENSIC_REPORT.md                              15685  ca910be3e9f7d3b1dcb80ad35604d51cae2286dcf31b30bbf5baf304d1dedd03
+01_pipeline_lineage.md                                        3227  de29975948147df2e15ca8f61b260ad41bec29db758c92c927be4bf8fb6c2fad
+02_language_forensic.md                                       3205  9074e2483156444ccb4f70f68d70bec4a853ea84585acdb876fa298539d0e599
+03_regex_forensic.md                                          5292  8475c3fb6e2c14ad408cf4587305701b1ecccede57953943e077a6eb8fd6f0a8
+04_checkpoint_architecture.md                                 3644  bc96dd8d29c8f03096eb0e23ea06f4ce6d3b1b9c66fc89b4da874c3f5fc82340
+05_training_lineage.md                                        4090  2da89b43fddf0d7727afa5387e7ed687bf632996e5ccc9419f8067f9e2c906c0
+06_architecture_drift.md                                      3456  bd1a7fc03a93dfd3b4cc4a262d658887f522c8ce356735c52651084d2529c3b8
+07_multilingual_gap_analysis.md                               5175  201709a47c54031d5b4f652f8ee7265fd1ad53e424b6e28d6efe9b737a244ee0
+08_minimal_rescue_plan.md                                     8523  775025b79df1870f0a78e089b63f0e8bee80374ee712530ba96da91fd0067c0c
+09_cross_report_consistency.md                                4959  765518c138ed09616bd322e872d2d6c05841164c3ee0b13533398b24eceb8092
+10_FINAL_FORENSIC_STATUS.md                                   6836  d54d941be19ccd34efa149bb7d16fbc99543f0e844865326b1735ac09e8a6490
+11_checkpoint_inventory.json                                  6745  881694bdaff7c00af5dfb99ba8f914eee6fe903113d001d27114f286bbed977f
+11_checkpoint_inventory.md                                    5312  a549e9146ff6e5941d3b6f1cdbd009bdad8af879049c957d88b2b3b5b8b3d3ee
+12_architecture_reconciliation.md                             6035  7e5b6bc0505ff9288df91f6032ca81a6f82449a8e73f01504b9a9bad5bce76f1
+13_dataset_identity_reconciliation.md                         3575  786cd176a12613f4d6531bcba568810cefdd0dc5969ebadc5babe0282eabd8df
+14_cjk_contamination_report.md                                4882  324c2ca2a194063de716a630687d830e31c765e8a352d81bcd5f0c7a3f347a8b
+15_multilingual_target_spec.md                                6928  0d367a09a9726afbd7c30b114657c4bc8bee6fd3fa4cd3817746cf663f7c8366
+16_RECONCILIATION_GATE.md                                     2907  a8fddf04da970f87fe58109e0615b747a56e12a18d33b879b3a2364c086f95fb
+FINAL_MANIFEST.txt                                            2569  35f6b4de0201e6a1a30fce2f510f9edc5a392598ed408fa86df1cdf986680dea
+checkpoint_identity_report.md                                 4458  875c9a3ade16f602615856cd8f06b0da054fc20941c89903c49b61780fdb5245
+cjk_contamination_data.json                                   2076  ac94dac999ce2b2d22d382632c1f2fbe90d54fb9502b0e626e3491143dfd435f
+dataset_language_forensic_complete.json                       7795  ebf46505a248869f80d1b35821b2869579143675bba9cee876517b397c102f2b
+dataset_language_forensics.csv                                 167  86b51edb3564ed0782590c6934421e3275b40b8d040c0ed87314fec9dbc8fefb
+dataset_language_forensics.md                                 2143  726bc736c2355a7067c10a4b8501bb5f49847990793244dbb436e910237dd944
+forensic_summary.json                                         2414  1a2ca70867071f527f03d9c265be19b999b01f977bf403602171236ff28cd46e

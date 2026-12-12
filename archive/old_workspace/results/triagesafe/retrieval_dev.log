@@ -1,0 +1,26 @@
+C:\Users\bhuta\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+embedded 132747 strings in 1088s
+universe=158208 unique-train=44002 (1170s)
+OOF train retrieval features done (1192s)
+A_tfidf {'iters': 610, 'macro_f1': 0.5372852591874314, 'qwk': 0.6543885003549414, 'critical_auroc': 0.8684753058076677} (1711s)
+B_retrieval {'iters': 527, 'macro_f1': 0.5322024417035858, 'qwk': 0.64651576333967, 'critical_auroc': 0.8628269462875555} (1830s)
+C_tfidf+retrieval {'iters': 484, 'macro_f1': 0.5605511060023772, 'qwk': 0.6612739248569104, 'critical_auroc': 0.8714183573765977} (2012s)
+lang english {'A_tfidf|index_en': 0.537, 'B_retrieval|index_en': 0.532, 'B_retrieval|index_aug': 0.524, 'C_tfidf+retrieval|index_en': 0.561, 'C_tfidf+retrieval|index_aug': 0.547}
+lang hinglish {'A_tfidf|index_en': 0.444, 'B_retrieval|index_en': 0.432, 'B_retrieval|index_aug': 0.473, 'C_tfidf+retrieval|index_en': 0.461, 'C_tfidf+retrieval|index_aug': 0.496}
+lang hindi {'A_tfidf|index_en': 0.442, 'B_retrieval|index_en': 0.47, 'B_retrieval|index_aug': 0.492, 'C_tfidf+retrieval|index_en': 0.503, 'C_tfidf+retrieval|index_aug': 0.521}
+lang heldout_hinglish {'A_tfidf|index_en': 0.488, 'B_retrieval|index_en': 0.487, 'B_retrieval|index_aug': 0.475, 'C_tfidf+retrieval|index_en': 0.517, 'C_tfidf+retrieval|index_aug': 0.502}
+lang heldout_hindi {'A_tfidf|index_en': 0.488, 'B_retrieval|index_en': 0.495, 'B_retrieval|index_aug': 0.489, 'C_tfidf+retrieval|index_en': 0.535, 'C_tfidf+retrieval|index_aug': 0.521}
+mcmed zero-shot A_tfidf {'macro_f1': 0.33797678163038575, 'qwk': 0.41628024910190686, 'critical_auroc': 0.7649200468386331, 'mimic_lam_miss': 0.058531980174651874, 'mimic_lam_flag': 0.7582723888353459}
+mcmed zero-shot B_retrieval {'macro_f1': 0.33979084973453644, 'qwk': 0.42923667725435144, 'critical_auroc': 0.7844549220812634, 'mimic_lam_miss': 0.049720714341908584, 'mimic_lam_flag': 0.7778029744694521}
+mcmed zero-shot C_tfidf+retrieval {'macro_f1': 0.3492919964420743, 'qwk': 0.44455609734913193, 'critical_auroc': 0.7818663557272917, 'mimic_lam_miss': 0.060026748485563684, 'mimic_lam_flag': 0.739781166732808}
+mcmed adapt 0 A_tfidf {'macro_f1': 0.338, 'qwk': 0.416, 'critical_auroc': 0.765, 'miss': 0.044, 'flag': 0.802}
+mcmed adapt 0 B_retrieval {'macro_f1': 0.34, 'qwk': 0.429, 'critical_auroc': 0.784, 'miss': 0.048, 'flag': 0.785}
+mcmed adapt 0 C_tfidf+retrieval {'macro_f1': 0.349, 'qwk': 0.445, 'critical_auroc': 0.782, 'miss': 0.047, 'flag': 0.779}
+mcmed adapt 1000 A_tfidf {'macro_f1': 0.338, 'qwk': 0.416, 'critical_auroc': 0.765, 'miss': 0.049, 'flag': 0.788}
+mcmed adapt 1000 B_retrieval {'macro_f1': 0.351, 'qwk': 0.447, 'critical_auroc': 0.787, 'miss': 0.045, 'flag': 0.788}
+mcmed adapt 1000 C_tfidf+retrieval {'macro_f1': 0.356, 'qwk': 0.457, 'critical_auroc': 0.784, 'miss': 0.047, 'flag': 0.778}
+mcmed adapt 5000 A_tfidf {'macro_f1': 0.338, 'qwk': 0.416, 'critical_auroc': 0.765, 'miss': 0.051, 'flag': 0.785}
+mcmed adapt 5000 B_retrieval {'macro_f1': 0.36, 'qwk': 0.464, 'critical_auroc': 0.791, 'miss': 0.048, 'flag': 0.779}
+mcmed adapt 5000 C_tfidf+retrieval {'macro_f1': 0.364, 'qwk': 0.465, 'critical_auroc': 0.785, 'miss': 0.049, 'flag': 0.773}
+wrote retrieval_dev.json (3707s)

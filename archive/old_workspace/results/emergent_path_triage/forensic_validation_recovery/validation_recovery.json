@@ -1,0 +1,17 @@
+{
+  "title": "FORENSIC VALIDATION RECOVERY AUDIT — LOCAL SMOKE VS PRODUCTION CLASSIFICATION",
+  "operational_mode": "EVALUATION_ONLY",
+  "retraining_executed": false,
+  "weights_modified": false,
+  "local_checkpoint_evaluated": "results/emergent_path_triage/checkpoint.pt",
+  "local_checkpoint_sha256": "b9cb29469b606c4c9a2a092042ff1004bbe8498cc33e282cfbff02277a6890ae",
+  "local_checkpoint_epoch": 0,
+  "local_checkpoint_global_step": 25,
+  "local_checkpoint_max_rows": 800,
+  "local_smoke_validation_loss": 0.3842,
+  "production_best_model_pt_status": "UNRESOLVED_ON_LOCAL_DISK",
+  "production_validation_loss_status": "UNRESOLVED_REQUIRES_DGX_EXECUTION",
+  "dataset_path": "meditriage/data/processed/dataset.parquet",
+  "dataset_sha256": "f36c2ae25315c43036dd80e24557dc4852d024bddaaca82bcd4bd9bcfbc149c8",
+  "timestamp": "2026-08-10T12:49:00Z"
+}
