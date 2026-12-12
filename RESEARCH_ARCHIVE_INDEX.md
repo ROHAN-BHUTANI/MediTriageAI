@@ -66,3 +66,6 @@ These files remain on disk at the same paths but are not in the public tree. Ful
 Sanitized in place (embedded sample text removed): `docs/dataset_schemas.json`, `archive/commit_208e2b3/svm_analysis.json`, `archive/old_workspace/scratch/adapter_audit_results.json`.
 
 Old public commits, forks and cached copies may still contain earlier versions (history was not rewritten).
+
+## Final release (2026-12-13)
+`reports/final_submission/final_package/final_viva_release/`: `MediTriageAI_Complete_Research_Report.docx` / `.pdf` (all four streams, literature by verification level, appendices from the three index files), `MediTriageAI_Final_Research_Viva.pptx` (22 slides with speaker notes), `MediTriageAI_Viva_Demo_Guide.md`, `figures/` and `build/` (scripts that regenerate the charts from result files). Separate from the official internship report, certificate and earlier papers, which were not edited.
