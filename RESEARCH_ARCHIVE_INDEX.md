@@ -54,3 +54,15 @@ Where a file existed in two sources with different content, both are kept (for e
 
 ## Excluded from GitHub (kept locally)
 See `FINAL_RESEARCH_HANDOVER.md`, section "Excluded from GitHub".
+
+### Third-party dataset copies no longer tracked (2026-12-13)
+These files remain on disk at the same paths but are not in the public tree. Full path, SHA-256, source, reason and backup location are in `FINAL_RESEARCH_HANDOVER.md` section 5a. Some links in older archive documents may point to them.
+- `meditriage/data/canonical/v1.0.0/dataset.parquet`, `meditriage/data/canonical/pilot/dataset.parquet`, `meditriage/data/raw/mtsamples.csv`
+- `data/clinical_triage_clean.csv`, `data/clinical_triage_hinglish.csv`, `data/ood_queries.csv`
+- `archive/origin_main/meditriage/data/processed/clinician_{annotation_sheet_178,annotation_template,test_set_v2}.csv`
+- `archive/origin_main/analysis/results/experiment_2026_07_20_071544/tables/failure_cases.csv`
+- `archive/old_workspace/results/multilingual_cache/translation_cache.json`
+
+Sanitized in place (embedded sample text removed): `docs/dataset_schemas.json`, `archive/commit_208e2b3/svm_analysis.json`, `archive/old_workspace/scratch/adapter_audit_results.json`.
+
+Old public commits, forks and cached copies may still contain earlier versions (history was not rewritten).

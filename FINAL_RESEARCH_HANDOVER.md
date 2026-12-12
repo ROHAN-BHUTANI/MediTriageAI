@@ -42,6 +42,40 @@ Nothing was overwritten. Byte-identical duplicates are listed in `archive/RESTOR
 - Large raw datasets: `datasets/raw` (about 5.7 GB) in the old workspace.
 - Binary build files, decks and Word build intermediates (still in Git history), `graphify-out/`, `pod_upload/`, `.venv`.
 
+### 5a. Third-party dataset copies removed from the public branch tip (2026-12-13)
+Removed from the tracked tree with `git rm --cached` (the files are still on disk at the same paths) and added to `.gitignore` by exact path. Reason for all rows: redistribution terms of the underlying source were not verified for this repository, and some rows hold verbatim third-party text. No legal conclusion is drawn here. Before any public redistribution: confirm the source's current licence or terms, confirm the derived copy is allowed under them, and keep attribution; otherwise publish only a download-and-rebuild script and checksums.
+
+Private backup of exact original bytes (outside the repo, not on GitHub): `C:\Users\bhuta\Desktop\MediTriageAI_PRIVATE_BACKUP_2026-12-13\files\<original path>`. Hashes: `SHA256_MANIFEST.csv` in that folder.
+
+| Original local path | Bytes | SHA-256 | Source dataset (where known) | Why excluded |
+|---|---|---|---|---|
+| `meditriage/data/canonical/v1.0.0/dataset.parquet` | 21,574,426 | `f64ed360b246416cf3b117a27f9c09843f1ad53430a3fd2575358587c1902513` | merge of nhamcs_ed, neiss, mtsamples, kaggle_medical_triage, symptom2disease (53,067 rows) | contains source records and text from several third-party sets; per-source terms not verified |
+| `meditriage/data/canonical/pilot/dataset.parquet` | 436,509 | `31cbff85c863b79dc842e767f49b9dd7f9e162de60c3276d5b1591d4a6d0d39a` | same merge, pilot subset (1,398 rows) | as above |
+| `meditriage/data/raw/mtsamples.csv` | 17,012,236 | `83a65fd7ca071930264e27e6fb011bc5303a21294ff734d7a8198cfbb1db7a2a` | MTSamples (HF NickyNicky/medical_mtsamples per `datasets/metadata`) | verbatim transcription text; the "CC0" label in our metadata was not verified against the original publisher |
+| `data/clinical_triage_clean.csv` | 14,190,029 | `894bccbcf3e4eb61a1490e32d4d6729ae1eefba8f1dfc6eae1305ccee909e9fd` | MTSamples-derived; 398 of 400 sampled rows matched MTSamples text verbatim | verbatim third-party text |
+| `data/clinical_triage_hinglish.csv` | 1,744,984 | `26c1d95fd5bcca50bb6ed4420c99fef7f596050a8f769c5c3814c0acc68bd84f` | derivative of the above (0 of 400 sampled rows verbatim) | derived from unverified-terms text |
+| `data/ood_queries.csv` | 1,195,553 | `48f941a73c37f7c7a1d27290d2c6a7f410897b494f90b8a90fc1c18fc7af31f0` | mixed; about 99 of 400 sampled rows matched MTSamples, remainder not traced | origin of part of the rows unknown |
+| `archive/origin_main/meditriage/data/processed/clinician_annotation_sheet_178.csv` | 581,109 | `78695a203db489c241be28a881aa3cf0ec93042f1480195dbb0f87b6acb72ddb` | MTSamples-derived text | contains source text |
+| `archive/origin_main/meditriage/data/processed/clinician_annotation_template.csv` | 590,942 | `39fa496afba6bd69e3b90b5660f3245a3dbbe266ad85c4fce016adfb25a93bc9` | MTSamples-derived text | contains source text |
+| `archive/origin_main/meditriage/data/processed/clinician_test_set_v2.csv` | 608,213 | `39b43392d29f5ae558fed67455ef3d6a60058cdac5626574c3b45ff5b9fdfd0b` | MTSamples-derived text | contains source text |
+| `archive/origin_main/analysis/results/experiment_2026_07_20_071544/tables/failure_cases.csv` | 7,566,698 | `a6463e40125e9a84af7a15d8337013de23018fd9ea3754f9f67405c67f9fc1f1` | model failure table with input text (7,848 rows) | contains source text |
+| `archive/old_workspace/results/multilingual_cache/translation_cache.json` | 648,228 | `c8c169242ba98c85ba5afec56402e2614c95fda3d0a065c305a863ef6cccafc1` | machine translations of 1,266 source passages (304 with Devanagari) | passages derived from source text |
+
+Sanitized in place (structure kept, embedded third-party records replaced by a "REMOVED" note; exact originals in the backup):
+
+| Path (unchanged) | Original bytes | Original SHA-256 | What was removed |
+|---|---|---|---|
+| `docs/dataset_schemas.json` | 11,600,361 | `9d856476dfe0a787b94690acaed35c66f56662b4b8d74d1117041b46a09603b8` | `sample` records for 11 datasets; the 10,178-row index map under `medical_meadow_medqa.schema` was collapsed to one structure |
+| `archive/commit_208e2b3/svm_analysis.json` | 45,444 | `05d38e2885ab097a6acdcee1602b4ab1254f321b73b91670940bccb69777403f` | `examples` (15 MTSamples transcriptions); labels, confusion matrix and top pairs kept |
+| `archive/old_workspace/scratch/adapter_audit_results.json` | 43,535 | `ba0bf83e08dc4bf874dd15edf73f9fd567878f2e8b842b2e1b091f0b14358bbc` | `sample_records` (ChatDoctor, MedDialog, etc. text); counts and flags kept |
+
+Historical copies that exist only in Git history (not at the tip, so not changed): `1_raw_seeds/mtsamples_raw_copy.csv`, `2_expanded_raw/raw_dataset_snapshot.csv`, `mtsamples_raw.csv`, `meditriage/data/processed/dataset.csv`. They were not rewritten.
+
+Kept public on purpose (checked, no row-level third-party text or identifiers): the seven `results/v62*/*.npz` arrays, aggregate results, the synthetic MEDiTRIAGEAI-HX data and predictions, prediction tables with `sample_id` only, index CSVs, manifests, embedding evidence, papers.
+
+### 5b. Public-history exposure (not fixed by this change)
+No history was rewritten. Earlier public commits, forks, pull-request refs and any cached or cloned copies may still contain earlier versions of the files in 5a. This change only removes them from the current `training-pipeline` tip. Cleaning history would need a separate, explicitly authorised step.
+
 ## 6. Cleanup log
 | Item | Action | Reason |
 |---|---|---|
@@ -51,7 +85,7 @@ Nothing was overwritten. Byte-identical duplicates are listed in `archive/RESTOR
 | Historical reports, predictions, scripts, checkpoints | none deleted | policy: preserve anything uncertain |
 | Byte-identical tracked duplicates | none removed | not found worth the risk; see manifest for archive duplicates |
 
-Pre-existing note: `results/v62/*.npz` and `results/v62_corrected/*.npz` (score arrays) are already tracked from earlier commits. They were not changed here. Check them before any public release if you want per-visit arrays off GitHub.
+Pre-existing note: `results/v62/*.npz` and `results/v62_corrected/*.npz` are replicate-level simulation outputs (one value per replicate, no row identity, text or IDs), built from NHAMCS public-use data. They are tracked from earlier commits and were not changed; their SHA-256 was recorded before and after the 2026-12-13 remediation and is identical.
 
 ## 7. Checks run in this phase
 - `pytest -p no:cacheprovider` on `tests/test_app_ui.py`, `test_prototype_demo.py`, `test_prototype_safety.py`, `test_hx_gate4b.py`, `test_hx_pilot.py`, `test_alc_fs.py`, `test_alc_fs_v61.py`, `test_amco.py`: 94 passed, 7 skipped (checkpoint-dependent legacy tests).

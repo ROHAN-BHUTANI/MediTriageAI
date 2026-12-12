@@ -61,32 +61,7 @@
       "en": 112156
     },
     "intra_duplicates": 154,
-    "sample_records": [
-      {
-        "dataset_source": "chatdoctor_healthcaremagic",
-        "raw_text": "I woke up this morning feeling the whole room is spinning when i was sitting down. I went to the bathroom walking unsteadily, as i tried to focus i fe... [TRUNCATED]",
-        "department": "NEURO",
-        "triage_level": null,
-        "language": "en",
-        "id": "chatdoctor_healthcaremagic::train-00000-of-00001-5e7cb295b9cff0bf.parquet::0"
-      },
-      {
-        "dataset_source": "chatdoctor_healthcaremagic",
-        "raw_text": "My baby has been pooing 5-6 times a day for a week. In the last few days it has increased to 7 and they are very watery with green stringy bits in the... [TRUNCATED]",
-        "department": "PEDS",
-        "triage_level": null,
-        "language": "en",
-        "id": "chatdoctor_healthcaremagic::train-00000-of-00001-5e7cb295b9cff0bf.parquet::1"
-      },
-      {
-        "dataset_source": "chatdoctor_healthcaremagic",
-        "raw_text": "Hello, My husband is taking Oxycodone due to a broken leg/surgery. He has been taking this pain medication for one month. We are trying to conceive ou... [TRUNCATED]",
-        "department": "PEDS",
-        "triage_level": null,
-        "language": "en",
-        "id": "chatdoctor_healthcaremagic::train-00000-of-00001-5e7cb295b9cff0bf.parquet::2"
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "data/*.parquet",
@@ -185,65 +160,7 @@
       "en": 7321
     },
     "intra_duplicates": 0,
-    "sample_records": [
-      {
-        "tracking_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::0::0",
-        "seed_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::0",
-        "dataset_source": "chatdoctor_icliniq",
-        "raw_text": "Hello doctor,I had mumps five months ago and after that, I started to have an infection in my left testes. It was swollen and now it has shrunk to alm... [TRUNCATED]",
-        "raw_medical_specialty": null,
-        "raw_severity": null,
-        "language": "en",
-        "text": "Hello doctor,I had mumps five months ago and after that, I started to have an infection in my left testes. It was swollen and now it has shrunk to alm... [TRUNCATED]",
-        "department": "RENAL_URO",
-        "routing_confidence": "high",
-        "triage_level": null,
-        "severity_label_source": "native",
-        "is_perturbed": "False",
-        "variant_index": "0",
-        "split": null,
-        "extraction_timestamp": "2026-08-11T12:26:51.447764+00:00",
-        "original_schema_version": "1.0.0"
-      },
-      {
-        "tracking_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::1::0",
-        "seed_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::1",
-        "dataset_source": "chatdoctor_icliniq",
-        "raw_text": "Hello doctor,I am trying to conceive but my husband and I did cocaine a week ago. How long should my husband and I wait to safely continue to try to g... [TRUNCATED]",
-        "raw_medical_specialty": null,
-        "raw_severity": null,
-        "language": "en",
-        "text": "Hello doctor,I am trying to conceive but my husband and I did cocaine a week ago. How long should my husband and I wait to safely continue to try to g... [TRUNCATED]",
-        "department": "OBGYN",
-        "routing_confidence": "high",
-        "triage_level": null,
-        "severity_label_source": "native",
-        "is_perturbed": "False",
-        "variant_index": "0",
-        "split": null,
-        "extraction_timestamp": "2026-08-11T12:26:51.447764+00:00",
-        "original_schema_version": "1.0.0"
-      },
-      {
-        "tracking_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::2::0",
-        "seed_id": "chatdoctor_icliniq::train-00000-of-00001-7f15f39e4c3a7ee9.parquet::2",
-        "dataset_source": "chatdoctor_icliniq",
-        "raw_text": "Hello doctor,I am currently on the Yaz contraceptive pill. I skipped my sugar pills for around four months and had a breakthrough period this month. I... [TRUNCATED]",
-        "raw_medical_specialty": null,
-        "raw_severity": null,
-        "language": "en",
-        "text": "Hello doctor,I am currently on the Yaz contraceptive pill. I skipped my sugar pills for around four months and had a breakthrough period this month. I... [TRUNCATED]",
-        "department": "OBGYN",
-        "routing_confidence": "high",
-        "triage_level": null,
-        "severity_label_source": "native",
-        "is_perturbed": "False",
-        "variant_index": "0",
-        "split": null,
-        "extraction_timestamp": "2026-08-11T12:26:51.447764+00:00",
-        "original_schema_version": "1.0.0"
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "data/*.parquet",
@@ -311,29 +228,7 @@
       "en": 87234
     },
     "intra_duplicates": 3057,
-    "sample_records": [
-      {
-        "dataset_source": "fedmml_ed_triage",
-        "raw_text": "Chief Complaint: Back pain\nPatient: 59 year old F\nVitals: BP: 122.0/88.0, HR: 80.0, RR: 16.0, Temp: 38.2, SpO2: 97.2, Pain: 6.0",
-        "department": "ED",
-        "triage_level": "3",
-        "language": "en"
-      },
-      {
-        "dataset_source": "fedmml_ed_triage",
-        "raw_text": "Chief Complaint: Medication question\nClinical Notes: 67yo M requesting Medication question. Patient ambulatory, no acute distress. Non-urgent visit.\nP... [TRUNCATED]",
-        "department": "ED",
-        "triage_level": "5",
-        "language": "en"
-      },
-      {
-        "dataset_source": "fedmml_ed_triage",
-        "raw_text": "Chief Complaint: Cold symptoms\nClinical Notes: 58yo F here for Cold symptoms. Patient stable, minimal distress. Routine evaluation indicated.\nPatient:... [TRUNCATED]",
-        "department": "ED",
-        "triage_level": "4",
-        "language": "en"
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "fedmml_ed_triage_dataset.csv",
@@ -415,32 +310,7 @@
       "en": 1112
     },
     "intra_duplicates": 0,
-    "sample_records": [
-      {
-        "dataset_source": "kaggle_medical_triage",
-        "raw_text": "Chief Complaint: I've been having crushing chest pain in the center of my chest for the last hour. It feels like an elephant is sitting on my chest. T... [TRUNCATED]",
-        "department": "Cardiology",
-        "triage_level": "Emergency",
-        "language": "en",
-        "raw_severity": null
-      },
-      {
-        "dataset_source": "kaggle_medical_triage",
-        "raw_text": "Chief Complaint: I've been having crushing chest pain in the center of my chest for the last hour. It feels like an elephant is sitting on my chest. T... [TRUNCATED]",
-        "department": "Cardiology",
-        "triage_level": "Emergency",
-        "language": "en",
-        "raw_severity": null
-      },
-      {
-        "dataset_source": "kaggle_medical_triage",
-        "raw_text": "Chief Complaint: I'm having really bad chest pain that feels like an elephant sitting on my chest. The pain is radiating down my left arm and into my ... [TRUNCATED]",
-        "department": "Cardiology",
-        "triage_level": "Emergency",
-        "language": "en",
-        "raw_severity": null
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [
       "Adapter found 2 parquet files but only reads parquet_files[0]!"
     ],
@@ -537,29 +407,7 @@
       "en": 2725990
     },
     "intra_duplicates": 109096,
-    "sample_records": [
-      {
-        "dataset_source": "meddialog_en",
-        "raw_text": "\u5f3a\u5236\u6027\u810a\u67f1\u708e\uff0c\u665a\u4e0a\u7761\u89c9\u7ffb\u8eab\u65f6\u8170\u9ab6\u9aa8\u533a\u57df\u75bc\u75db\uff0c\u5176\u4ed6\u8eab\u4f53\u4efb\u4f55\u90e8\u4f4d\u5747\u4e0d\u75bc\u75db\u3002\n\u75c5\u4eba\uff1a\u5f3a\u5236\u6027\u810a\u67f1\u708e\uff0c\u665a\u4e0a\u7761\u89c9\u7ffb\u8eab\u65f6\u8170\u9ab6\u9aa8\u533a\u57df\u75bc\u75db\uff0c\u5176\u4ed6\u8eab\u4f53\u4efb\u4f55\u90e8\u4f4d\u5747\u4e0d\u75bc\u75db\u3002",
-        "department": "GEN_MED",
-        "triage_level": null,
-        "language": "en"
-      },
-      {
-        "dataset_source": "meddialog_en",
-        "raw_text": "\u5148\u5929\u6027\u9acb\u5173\u8282\u53d1\u80b2\u4e0d\u826f\uff0c\u534a\u8131\u4f4d.\uff0c\u53f3\u4fa7\u9acb\u548c\u819d\u75bc\u75db\u4e0d\u80fd\u968f\u610f\u884c\u8d70.\u62cd\u8fc7x\u7247,\u4e3a\u5148\u5929\u6027\u9acb\u5173\u8282\u53d1\u80b2\u4e0d\u826f\uff0c\u534a\u8131\u4f4d.\n\u75c5\u4eba\uff1a\u5148\u5929\u6027\u9acb\u5173\u8282\u53d1\u80b2\u4e0d\u826f\uff0c\u534a\u8131\u4f4d.\uff0c\u53f3\u4fa7\u9acb\u548c\u819d\u75bc\u75db\u4e0d\u80fd\u968f\u610f\u884c\u8d70.\u62cd\u8fc7x\u7247,\u4e3a\u5148\u5929\u6027\u9acb\u5173\u8282\u53d1\u80b2\u4e0d\u826f\uff0c\u534a\u8131\u4f4d.",
-        "department": "GEN_MED",
-        "triage_level": null,
-        "language": "en"
-      },
-      {
-        "dataset_source": "meddialog_en",
-        "raw_text": "\u65e0\uff0c5\u670811\u53f7\u5728\u8d35\u533b\u9662\u505a\u4e86\u522e\u7247\u68c0\u67e5\uff0c\u6807\u672c\u6ee1\u610f\uff0c\u7ec6\u80de\u91cf>40%\uff0c\u6709\u9888\u7ba1\u7ec6\u80de\uff0c\u65e0\u5316\u751f\u7ec6\u80de\uff0c\u708e\u7ec6\u80de\u4e24\u4e2a\u52a0\uff0c\u9886\u62a5\u544a\u7684\u65f6\u5019\u533b\u751f\u4e0d\u5728\uff0c\u6240\u4ee5\u4e0d\u6e05\u695a\u708e\u7ec6\u80de++\u4ec0\u4e48\u610f\u601d\uff0c\u4e2d\u5ea6\u708e\u75c7\u5417\uff1f\n\u75c5\u4eba\uff1a\u65e0\uff0c5\u670811\u53f7\u5728\u8d35\u533b\u9662\u505a\u4e86\u522e\u7247\u68c0\u67e5\uff0c\u6807\u672c\u6ee1\u610f\uff0c\u7ec6\u80de\u91cf>40%\uff0c\u6709\u9888\u7ba1\u7ec6\u80de\uff0c\u65e0\u5316\u751f\u7ec6\u80de\uff0c\u708e\u7ec6\u80de\u4e24\u4e2a\u52a0\uff0c\u9886\u62a5\u544a\u7684\u65f6\u5019\u533b\u751f\u4e0d\u5728\uff0c\u6240\u4ee5\u4e0d... [TRUNCATED]",
-        "department": "GEN_MED",
-        "triage_level": null,
-        "language": "en"
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "wangrongsheng/MedDialog-1.1M json OR jsonl OR parquet",
@@ -664,59 +512,7 @@
       "en": 4999
     },
     "intra_duplicates": 2628,
-    "sample_records": [
-      {
-        "tracking_id": "mtsamples::0::0",
-        "seed_id": "mtsamples::0",
-        "dataset_source": "mtsamples",
-        "raw_text": "SUBJECTIVE:,  This 23-year-old white female presents with complaint of allergies.  She used to have allergies when she lived in Seattle but she thinks... [TRUNCATED]",
-        "department": "ENT_OPHTHALMO",
-        "triage_level": null,
-        "language": "en",
-        "text": "SUBJECTIVE:,  This 23-year-old white female presents with complaint of allergies.  She used to have allergies when she lived in Seattle but she thinks... [TRUNCATED]",
-        "routing_confidence": "low",
-        "severity_label_source": "native",
-        "is_perturbed": "False",
-        "variant_index": "0",
-        "split": null,
-        "extraction_timestamp": "2026-08-11T12:28:33.498243+00:00",
-        "original_schema_version": "1.1.0"
-      },
-      {
-        "tracking_id": "mtsamples::1::0",
-        "seed_id": "mtsamples::1",
-        "dataset_source": "mtsamples",
-        "raw_text": "PAST MEDICAL HISTORY:, He has difficulty climbing stairs, difficulty with airline seats, tying shoes, used to public seating, and lifting objects off ... [TRUNCATED]",
-        "department": "GI",
-        "triage_level": null,
-        "language": "en",
-        "text": "PAST MEDICAL HISTORY:, He has difficulty climbing stairs, difficulty with airline seats, tying shoes, used to public seating, and lifting objects off ... [TRUNCATED]",
-        "routing_confidence": "low",
-        "severity_label_source": "native",
-        "is_perturbed": "False",
-        "variant_index": "0",
-        "split": null,
-        "extraction_timestamp": "2026-08-11T12:28:33.498243+00:00",
-        "original_schema_version": "1.1.0"
-      },
-      {
-        "tracking_id": "mtsamples::2::0",
-        "seed_id": "mtsamples::2",
-        "dataset_source": "mtsamples",
-        "raw_text": "HISTORY OF PRESENT ILLNESS: , I have seen ABC today.  He is a very pleasant gentleman who is 42 years old, 344 pounds.  He is 5'9\".  He has a BMI of 5... [TRUNCATED]",
-        "department": "GI",
-        "triage_level": null,
-        "language": "en",
-        "text": "HISTORY OF PRESENT ILLNESS: , I have seen ABC today.  He is a very pleasant gentleman who is 42 years old, 344 pounds.  He is 5'9\".  He has a BMI of 5... [TRUNCATED]",
-        "routing_confidence": "low",
-        "severity_label_source": "native",
-        "is_perturbed": "False",
-        "variant_index": "0",
-        "split": null,
-        "extraction_timestamp": "2026-08-11T12:28:33.498243+00:00",
-        "original_schema_version": "1.1.0"
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "mtsamples (1).csv OR mtsamples.csv OR train.jsonl",
@@ -788,29 +584,7 @@
       "en": 7326429
     },
     "intra_duplicates": 189089,
-    "sample_records": [
-      {
-        "dataset_source": "neiss",
-        "raw_text": "GOT FINGER CAUGHT IN WHEELCHAIRDX LAC FINGER",
-        "department": "ENT_OPHTHALMO",
-        "triage_level": null,
-        "language": "en"
-      },
-      {
-        "dataset_source": "neiss",
-        "raw_text": "HURT ANJKLE PLAYING BASKETBALLDX SPRAINED ANKLE",
-        "department": "ORTHO",
-        "triage_level": null,
-        "language": "en"
-      },
-      {
-        "dataset_source": "neiss",
-        "raw_text": "STEPPED ON NAILDX PUNCTURE WOUND FOOT",
-        "department": "PEDS",
-        "triage_level": null,
-        "language": "en"
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "neiss_all.parquet",
@@ -885,29 +659,7 @@
       "en": 50548
     },
     "intra_duplicates": 9039,
-    "sample_records": [
-      {
-        "dataset_source": "nhamcs_ed",
-        "raw_text": "Age: 053, Sex: Male\nReason for Visit 1 (Code): 57550\n",
-        "department": "ED",
-        "triage_level": "4",
-        "language": "en"
-      },
-      {
-        "dataset_source": "nhamcs_ed",
-        "raw_text": "Age: 002, Sex: Male\nReason for Visit 1 (Code): 15801\n",
-        "department": "ED",
-        "triage_level": "3",
-        "language": "en"
-      },
-      {
-        "dataset_source": "nhamcs_ed",
-        "raw_text": "Age: 002, Sex: Male\nReason for Visit 1 (Code): 10100\nReason for Visit 2 (Code): 15300\nReason for Visit 3 (Code): 14400\n",
-        "department": "ED",
-        "triage_level": "3",
-        "language": "en"
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "ed2019/ed2019, ed2020/ed2020, ed2021/ed2021",
@@ -993,32 +745,7 @@
       "en": 167034
     },
     "intra_duplicates": 0,
-    "sample_records": [
-      {
-        "dataset_source": "pmc_patients",
-        "raw_text": "This 60-year-old male was hospitalized due to moderate ARDS from COVID-19 with symptoms of fever, dry cough, and dyspnea. We encountered several diffi... [TRUNCATED]",
-        "department": "CARDIO_PULM",
-        "triage_level": null,
-        "language": "en",
-        "id": "pmc_patients::0::0"
-      },
-      {
-        "dataset_source": "pmc_patients",
-        "raw_text": "A 39-year-old man was hospitalized due to an increasingly reduced general health condition, after persistent fever and dry cough for 2 weeks. The pati... [TRUNCATED]",
-        "department": "GEN_MED",
-        "triage_level": null,
-        "language": "en",
-        "id": "pmc_patients::0::1"
-      },
-      {
-        "dataset_source": "pmc_patients",
-        "raw_text": "One week after a positive COVID-19 result this 57-year-old male was admitted to the ICU because of oxygen desaturation (70%) with worsening tachypnea ... [TRUNCATED]",
-        "department": "GEN_MED",
-        "triage_level": null,
-        "language": "en",
-        "id": "pmc_patients::0::2"
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "PMC-Patients.csv",
@@ -1094,35 +821,7 @@
       "en": 1200
     },
     "intra_duplicates": 47,
-    "sample_records": [
-      {
-        "tracking_id": "symptom2disease::0::0",
-        "seed_id": "symptom2disease::0",
-        "dataset_source": "symptom2disease",
-        "raw_text": "I have been experiencing a skin rash on my arms, legs, and torso for the past few weeks. It is red, itchy, and covered in dry, scaly patches.",
-        "language": "en",
-        "department": "ENT_OPHTHALMO",
-        "triage_level": null
-      },
-      {
-        "tracking_id": "symptom2disease::1::0",
-        "seed_id": "symptom2disease::1",
-        "dataset_source": "symptom2disease",
-        "raw_text": "My skin has been peeling, especially on my knees, elbows, and scalp. This peeling is often accompanied by a burning or stinging sensation.",
-        "language": "en",
-        "department": "ENT_OPHTHALMO",
-        "triage_level": null
-      },
-      {
-        "tracking_id": "symptom2disease::2::0",
-        "seed_id": "symptom2disease::2",
-        "dataset_source": "symptom2disease",
-        "raw_text": "I have been experiencing joint pain in my fingers, wrists, and knees. The pain is often achy and throbbing, and it gets worse when I move my joints.",
-        "language": "en",
-        "department": "ENT_OPHTHALMO",
-        "triage_level": null
-      }
-    ],
+    "sample_records": "REMOVED: third-party sample text withheld from public release (unverified redistribution terms). Original kept in private local backup.",
     "suspicious_behaviors": [],
     "raw_vs_adapter": {
       "expected": "Symptom2Disease.csv",

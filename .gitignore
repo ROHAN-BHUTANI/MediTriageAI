@@ -162,3 +162,17 @@ frontend/dist/
 
 # NHAMCS documentation PDFs (public domain, local copies)
 data/nhamcs_docs/
+
+# --- Restricted third-party dataset copies (unverified redistribution terms) ---
+# Kept locally only; see FINAL_RESEARCH_HANDOVER.md "Excluded from GitHub". Narrow rules: do NOT widen to *.csv / *.json / *.npz.
+meditriage/data/canonical/v1.0.0/dataset.parquet
+meditriage/data/canonical/pilot/dataset.parquet
+meditriage/data/raw/mtsamples.csv
+data/clinical_triage_clean.csv
+data/clinical_triage_hinglish.csv
+data/ood_queries.csv
+archive/origin_main/meditriage/data/processed/clinician_annotation_sheet_178.csv
+archive/origin_main/meditriage/data/processed/clinician_annotation_template.csv
+archive/origin_main/meditriage/data/processed/clinician_test_set_v2.csv
+archive/origin_main/analysis/results/experiment_2026_07_20_071544/tables/failure_cases.csv
+archive/old_workspace/results/multilingual_cache/translation_cache.json
