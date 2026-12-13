@@ -68,7 +68,7 @@ Scores are raw model outputs, not calibrated probabilities. Also try: `dard` (to
 10. **Section I, Evidence library.** Show that every number comes from a stored artifact.
 11. Close: the value is the audited evaluation and honest limits, not the model.
 
-Do not enable the optional "AI restatement" or "second opinion" boxes. They need an API key and consent and have never been tested with a live key.
+Do not enable the optional "AI restatement" or "second opinion" boxes. They need an API key and consent. The second opinion worked once on 13 Dec 2026 with synthetic text; its accuracy has not been evaluated. Use it only if the key is set and the network is up.
 
 ## 5. Where the original experimental evidence is located
 
@@ -91,7 +91,7 @@ Model weights are local files, not in Git. The credentialed MIMIC-IV-ED and MC-M
 - **Stream D:** on external MIMIC-IV-ED, critical recall is only 0.05 to 0.09 and under-triage 0.65 to 0.77. The gated fusion is not shown to beat plain concatenation. Not clinically safe; no deployment claim.
 - **Stream A:** early runs used random stand-ins and a slicing bug; severity labels are regex-derived; the large dataset was 99.63% English.
 - **Stream B:** implemented but only smoke-trained; DWA and GRADNORM are not implemented; the DGX result is claimed-only and not reported.
-- **Prototype:** the red-flag screen is hand-written and unvalidated. The optional AI step was never tested with a live key.
+- **Prototype:** the red-flag screen is hand-written and unvalidated. The optional Gemini second opinion was run once (13 Dec 2026, synthetic text); its accuracy has not been evaluated.
 - **Repository:** third-party dataset copies were removed from the public tree on 13 Dec 2026; older commits may still contain earlier versions.
 
 ## 7. Tests (optional, before the viva)

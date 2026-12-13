@@ -260,7 +260,7 @@ table(s, 0.5, 1.3, 6.9, [["Workbench section", "Show"], ["G  Live research demo"
     ["C  Baseline experiments", "TF-IDF results"], ["E  Embedding laboratory", "legacy step-0 rows"], ["H  Error analysis and safety", "confusion matrix, under-triage"], ["I  Evidence library", "artifact catalogue"]], [3.2, 3.7], size=14, row_h=0.52)
 bullets(s, 7.7, 1.3, 5.3, 4.2, [("Synthetic inputs only.", ""), ("Emergency-style:", "red-flag banner (rules, not ML)."), ("Hindi chest pain:", "red flag fires; models say U3."),
     ("Message:", "follow the warning, not the model.")], size=16, gap=8)
-callout(s, 0.5, 5.2, 12.5, 1.3, "Live checkpoint:", "results/xlmr_base_hx_urgency/best_checkpoint.pt, loaded only if its SHA-256 matches manifest.json. Optional AI step: never tested with a live key; not enabled.", fill=RGBColor(0xE8, 0xF4, 0xF2), edge=TEAL, size=15)
+callout(s, 0.5, 5.2, 12.5, 1.3, "Live checkpoint:", "results/xlmr_base_hx_urgency/best_checkpoint.pt, loaded only if its SHA-256 matches manifest.json. Optional AI step: Gemini second opinion run once on 13 Dec (synthetic text), accuracy not evaluated.", fill=RGBColor(0xE8, 0xF4, 0xF2), edge=TEAL, size=15)
 
 # =========================================================== 15 D design
 s = new("Stream D: multimodal research design", "D", notes=(
@@ -306,11 +306,11 @@ table(s, 0.5, 1.35, 12.3, [["Theme", "Evidence", "Stream"],
 # =========================================================== 19 limitations
 s = new("Limitations and scientific integrity", "All", notes=(
     "Say: I want to be explicit. HX is synthetic and AI-authored with no clinician or native-speaker review and all partitions exposed. XLM-R is a single seed. Stream A lacks stored seeds and most checkpoints. "
-    "Stream B has no converged training evidence. Stream D external recall is far too low for safety use. The red-flag screen is not validated, and the AI step was never tested live. "
+    "Stream B has no converged training evidence. Stream D external recall is far too low for safety use. The red-flag screen is not validated, and the AI second opinion ran once (13 Dec, synthetic text) with no accuracy test. "
     "On integrity: I removed third-party dataset copies from the public repository; older commits may still contain them because I did not rewrite history."))
 bullets(s, 0.6, 1.35, 6.2, 5.6, [("C:", "synthetic, AI-authored; no clinician or native-speaker review; exposed partitions; 1 seed."), ("A:", "no stored seeds or paired statistics; most checkpoints missing."),
     ("B:", "no converged training evidence; DWA, GRADNORM not implemented."), ("D:", "external critical recall 0.05-0.09; ESI labels partly circular.")], size=21, gap=16)
-bullets(s, 7.0, 1.35, 6.0, 5.6, [("Prototype:", "red-flag screen not validated; optional AI step never tested live."), ("Data safety:", "third-party dataset copies removed from the public tree (13 Dec); older commits may still hold them."),
+bullets(s, 7.0, 1.35, 6.0, 5.6, [("Prototype:", "red-flag screen not validated; optional AI second opinion run once (13 Dec), accuracy not evaluated."), ("Data safety:", "third-party dataset copies removed from the public tree (13 Dec); older commits may still hold them."),
     ("No claims of:", "clinical validity, safety, generalisability or deployment readiness."), ("Credentialed data:", "stays local; aggregates only.")], size=21, gap=16)
 
 # =========================================================== 20 conclusion

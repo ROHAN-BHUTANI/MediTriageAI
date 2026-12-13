@@ -41,7 +41,7 @@ The contribution is not a good triage model. It is an audited evaluation that sh
 
 - "accurate", "clinically validated", "ready for deployment", "triages patients"
 - "native-speaker reviewed" or "clinician reviewed"
-- That the live AI second-opinion step was tested (it was not)
+- That the AI second opinion is accurate or evaluated (it ran once on a synthetic sentence; no accuracy test)
 - That the E-PATH DGX result exists (it is claimed-only)
 
 ## 5. Demo order (6 minutes)

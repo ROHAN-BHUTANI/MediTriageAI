@@ -75,7 +75,7 @@ D.table(["ID", "Question", "Stream", "Answered by"], [
 D.h2("2.4 Scope and what this report does not claim")
 D.bullets(["No clinical validity, clinical safety, generalisability or deployment readiness is claimed for any model.",
            "The four streams are separate. Metrics from one stream are never used for another, and the streams do not form one trained model.",
-           "The optional external AI-assistant step in the prototype was never tested with a live API key.",
+           "The optional external AI-assistant step (Gemini second opinion) was run once on 13 Dec 2026 with a synthetic sentence and returned an answer (reported by the author); its accuracy has not been evaluated.",
            "No native-speaker or clinician review of the synthetic Hindi, Romanized Hindi or Hinglish text was done.",
            "Restricted patient-level data (MIMIC-IV-ED, MC-MED) and third-party dataset text are not included in this report or the public repository."])
 
@@ -308,7 +308,7 @@ D.bullets(["Synthetic, AI-authored HX data; no clinician or native-speaker revie
            "Stream A transformer runs lack stored epochs, seeds and paired statistics, and most checkpoints are missing.",
            "Stream B lacks any converged training evidence; DWA and GRADNORM are unimplemented.",
            "Stream D external recall is very low; credentialed data prevents public replication; ESI labels are partly circular.",
-           "The prototype's red-flag screen is not validated. The optional AI step is untested with a live key.",
+           "The prototype's red-flag screen is not validated. The optional AI step ran once with a live key (13 Dec 2026, synthetic text) and has not been evaluated.",
            "Some earlier public commits may still contain third-party dataset samples removed from the current tree."])
 D.h2("9.3 Conclusion")
 D.p("MediTriageAI delivers a documented, audited research programme with a working multilingual demonstration, a rigorous multimodal evaluation, and a clear record of what failed. The strongest results are methodological: valid comparisons require stored artifacts, family-level and patient-level splitting, independent recomputation and visible under-triage reporting. The models themselves are not safe for clinical use.")

@@ -25,5 +25,5 @@ def pitch():
     st.markdown("**Contribution.** An audited, leakage-aware evaluation that measures where such models fail, including external under-triage on real data.")
     st.subheader("What is not claimed")
     st.markdown("- No clinical validity, accuracy or deployment readiness.\n- Synthetic, AI-authored data: no clinician or native-speaker review.\n"
-                "- One XLM-R seed; partitions inspected, so no sealed test set.\n- The red-flag screen is hand-written and unvalidated; the optional AI step was never tested with a live key.")
+                "- One XLM-R seed; partitions inspected, so no sealed test set.\n- The red-flag screen is hand-written and unvalidated; the optional Gemini second opinion was run once (13 Dec 2026, synthetic text) and has not been evaluated for accuracy.")
     st.caption("Full defence notes: PITCH_AND_DEFENCE_SHEET.md. Research workbench, not a medical device.")

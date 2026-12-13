@@ -256,7 +256,7 @@ def live_demo():
         elif short:
             st.caption("The text is too short to send.")
         else:
-            st.caption("Sends only this complaint text to Google's Gemini service and may cost money. Use synthetic text only. The live call has not been tested in this repository.")
+            st.caption("Sends only this complaint text to Google's Gemini service and may cost money. Use synthetic text only. The live call worked once on 13 Dec 2026 (synthetic text); its accuracy has not been evaluated.")
             if st.checkbox("I agree to send this synthetic text to the external service", key="so_consent"):
                 opinion = ai_assist.second_opinion(text, True)
                 if opinion["ok"]:

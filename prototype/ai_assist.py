@@ -11,7 +11,7 @@ Two parts, kept separate from the trained models and from the red-flag screen:
    that does not parse is thrown away. It is a second opinion shown beside the models. It is never used to
    lower a warning: cautious_reading() can only move towards MORE urgent.
 
-Not clinically validated. The live Gemini call has not been tested in this repository (tests use a fake provider).
+Not clinically validated. The live Gemini call was run once on 13 Dec 2026 with a synthetic sentence and returned an answer (reported by the author); it has not been evaluated for accuracy, and automated tests use a fake provider.
 Only synthetic text should ever be sent.
 """
 from __future__ import annotations
@@ -19,11 +19,12 @@ from __future__ import annotations
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 
 URG = ["U1", "U2", "U3", "U4", "U5"]
 LABELS = URG + ["INSUFF", "OOS"]
-DEFAULT_MODEL = "gemini-2.5-flash"  # configurable with MEDITRIAGE_GEMINI_MODEL; name not verified against the live API
+DEFAULT_MODEL = "gemini-3.5-flash-lite"  # named by the API itself when gemini-2.5-flash was refused (13 Dec 2026); override with MEDITRIAGE_GEMINI_MODEL
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 PROMPT = (
@@ -118,7 +119,13 @@ def second_opinion(text: str, consent: bool, call=None) -> dict:
     call = call or _call_provider
     try:
         op = parse_opinion(call(text))
-    except Exception as ex:  # network, quota, bad key, malformed response: fall back to nothing, never guess
+    except urllib.error.HTTPError as ex:  # show Google's status and message (never the key) so a wrong model name, quota or key problem is visible
+        try:
+            msg = json.load(ex)["error"]["message"][:200]
+        except Exception:
+            msg = ""
+        return {"ok": False, "error": f"HTTPError {ex.code}" + (f": {msg}" if msg else "")}
+    except Exception as ex:  # network, malformed response: fall back to nothing, never guess
         return {"ok": False, "error": f"{type(ex).__name__}"}
     if op is None:
         return {"ok": False, "error": "the external answer was not a valid label and was discarded"}
