@@ -11,7 +11,9 @@ from docx.shared import Pt, Cm
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), *[".."] * 5))
 REL = os.path.join(ROOT, "reports", "final_submission", "final_package", "final_viva_release")
 FIG = os.path.join(REL, "figures")
-def F(n): return os.path.join(FIG, n)
+def F(n):
+    p = os.path.join(FIG, n)
+    return p if os.path.exists(p) else os.path.join(REL, "diagrams", n)   # draw.io-derived PNGs
 def J(p):
     with open(os.path.join(ROOT, p), encoding="utf-8") as f: return json.load(f)
 
@@ -79,8 +81,8 @@ D.bullets(["No clinical validity, clinical safety, generalisability or deploymen
 
 # ------------------------------------------------------------------ 3 methodology overview
 D.h1("3. Programme overview and evidence method")
-D.fig(F("diag_roadmap.png"), "Dated milestones of the six-month programme (only dated events recorded in the evidence index are shown).", 16, "EXPERIMENT_INDEX.csv, CHECKPOINT_MANIFEST.csv")
-D.fig(F("diag_four_streams.png"), "The four research streams and their evidence status.", 16)
+D.fig(F("RESEARCH_ROADMAP.png"), "Dated milestones of the six-month programme (only dated events recorded in the evidence index are shown).", 16, "EXPERIMENT_INDEX.csv, CHECKPOINT_MANIFEST.csv")
+D.fig(F("FOUR_STREAMS_OVERVIEW.png"), "The four research streams and their evidence status (draw.io source: diagrams/FOUR_STREAMS_OVERVIEW.drawio).", 13)
 D.h2("3.1 How every number in this report was verified")
 D.bullets([("Experiment index.", "Each metric is taken from EXPERIMENT_INDEX.csv, which records the experiment, configuration, result, checkpoint, evaluation status, evidence path and caveat (45 rows)."),
            ("Result files.", "Stream C and D tables and all charts are read directly from the original result files (metrics_dev.json, metrics_eval.json, train_log.json, summary.json, summary_agefree.json, ablation_results.csv). The figure script asserts that the plotted values equal the indexed values."),
@@ -139,7 +141,7 @@ D.bullets(["The valid evidence is modest: transformer specialist macro-F1 of 0.1
 D.h1("6. Stream B: E-PATH-CO-REASON and AMCO")
 D.h2("6.1 Proposed architecture")
 D.p("E-PATH-CO-REASON (Emergent Path Co-Reasoning) wraps an XLM-R base encoder with modules that mimic a staged clinical reading of a complaint. Module names and roles below are taken from the source docstrings in models/emergent_path_triage/.")
-D.fig(F("diag_epath.png"), "E-PATH-CO-REASON architecture (Stream B). Implemented in code; trained only at smoke scale.", 16, "models/emergent_path_triage/")
+D.fig(F("EPATH_CO_REASON_ARCHITECTURE.png"), "E-PATH-CO-REASON architecture (Stream B). Implemented in code; trained only at smoke scale. (draw.io source: diagrams/EPATH_CO_REASON_ARCHITECTURE.drawio)", 13, "models/emergent_path_triage/")
 D.table(["Module", "Role (from the code)"], [
     ["DCES, Dynamic Clinical Evidence Synthesizer", "Decomposes the complaint into four latent aspects (Symptom, Anatomical, Temporal, Systemic) using masked-mean pooling, per-aspect projection blocks and an attention-based fusion (ACES); a static fusion exists as the legacy option."],
     ["DCRR, Dynamic Clinical Reasoning Router", "Turns the four aspect projections into a differentiable, Gumbel-softmax-guided reasoning path."],
@@ -201,6 +203,7 @@ D.table(["Setting", "Value"], [
     ["Time", "about 36 minutes (train_log.json: 597 s, 1,383 s, 2,184 s cumulative)"],
     ["Checkpoint", "results/xlmr_base_hx_urgency/best_checkpoint.pt, 1,112,263,112 bytes, SHA-256 be8086677b83c02a35fe0f7b649bef3ee81e39bc68892d2bfe851c5308246372 (git-ignored; present in both local workspaces and hash-verified)"]],
     widths=[3.2, 12.8], caption="XLM-R fine-tuning configuration (config.json, manifest.json).", font=9)
+D.fig(F("HX_DATASET_AND_SPLIT_PIPELINE.png"), "Stream C dataset and split pipeline (draw.io source: diagrams/HX_DATASET_AND_SPLIT_PIPELINE.drawio).", 13)
 D.fig(F("c_training_curve.png"), "Dev macro-F1 and accuracy over the three epochs.", 10.5, "results/xlmr_base_hx_urgency/train_log.json")
 D.h2("7.5 Results")
 X, T = hxe["xlmr_base_finetuned"], hxe["tfidf_word"]; Xd, Td = hxd["xlmr_base_finetuned"], hxd["tfidf_word"]
@@ -246,7 +249,8 @@ D.table(["Check", "Result"], [
 D.fig(F("d1_alcfs.png"), "Attainment against the 0.90 target in MC-MED and under NHAMCS clustering (values from the index).", 10, "EXPERIMENT_INDEX D02")
 D.h2("8.3 The eight-architecture multimodal study (D2)")
 D.p("D2 compared eight architectures on MC-MED (patient-grouped train, validation and test splits) and then transferred them to MIMIC-IV-ED with age removed. Each architecture ran with three seeds (AdamW 2e-3, 30 epochs, patience 5), giving 24 original and 24 age-free checkpoints: 48 in total.")
-D.fig(F("diag_triagesafe_d2.png"), "D2 fusion architecture family.", 16)
+D.fig(F("TRIAGESAFE_D2_FUSION_ARCHITECTURE.png"), "D2 fusion architecture family (draw.io source: diagrams/TRIAGESAFE_D2_FUSION_ARCHITECTURE.drawio).", 13)
+D.fig(F("TRIAGESAFE_EVALUATION_AND_AUDIT_PIPELINE.png"), "TriageSafe evaluation and audit pipeline (draw.io source: diagrams/TRIAGESAFE_EVALUATION_AND_AUDIT_PIPELINE.drawio).", 13)
 rows = []
 for k in ARCH:
     m = mm["models"][k]
@@ -346,6 +350,11 @@ D.bullets(["The Script Gap arXiv identifier conflicts between 2512.10780 and 260
            "Eight references used in TriageSafe (Devlin, Lin, Loshchilov, Caruana, Pedregosa, Menon, Reimers, Ke) have no recorded check; the CRS-Triage full text has not been read.",
            "No source-paper PDFs are stored locally."])
 
+D.h2("10.6 Additional record-matched references")
+import csv as _csv
+_ref = [x for x in _csv.DictReader(open(os.path.join(REL, "REFERENCE_VERIFICATION.csv"), encoding="utf-8")) if x["status"] == "MATCHED"]
+D.p(f"{len(_ref)} further works were checked against Crossref or arXiv metadata (title, first author, year; titles and DOIs only were sent). They are used in the separate review paper (MediTriageAI_IEEE_Review_Paper_v2) with in-text citations. Full texts were not read.", size=10)
+D.table(["No.", "First authors", "Title (record)", "Year", "Venue / DOI"], [[f"R{j+1}", x["record_first_authors"], x["expected_title"], x["record_year"], (x["record_venue"] + " " + x["doi"]).strip()] for j, x in enumerate(_ref)], widths=[1.0, 3.2, 7.0, 1.0, 3.8], caption="Record-matched additional references.", font=7)
 # ------------------------------------------------------------------ 11 references
 D.h1("11. References")
 D.p("Numbers refer to Section 10.2. All other entries are in Sections 10.3 and 10.4 with their verification status.", size=10)
@@ -367,7 +376,7 @@ D.bullets(["Release figure script: reports/final_submission/final_package/final_
            "Tests run before this release: pytest on test_app_ui, test_prototype_demo, test_prototype_safety, test_hx_gate4b, test_hx_pilot, test_alc_fs, test_alc_fs_v61, test_amco: 94 passed, 7 skipped. The full legacy suite was not run (it writes about 6 GB of checkpoints).",
            "Document checks: check_links.py over the final package (0 broken links at the previous check); the release checks are listed in the release notes.",
            "Data safety: on 2026-12-13 eleven third-party dataset copies were untracked from the public tree and three JSON files were sanitised; the seven v62 .npz arrays were verified unchanged (FINAL_RESEARCH_HANDOVER.md, section 5a).",
-           "Companion documents (unchanged): the official internship report, the internship certificate, the IEEE review paper and the earlier research paper are separate files and were not edited."])
+           "Companion documents (unchanged): the official internship report, the internship certificate, the original IEEE review paper and the earlier research paper are separate files and were not edited (the expanded MediTriageAI_IEEE_Review_Paper_v2 is a new file)."])
 
 out = os.path.join(REL, "MediTriageAI_Complete_Research_Report.docx")
 D.save(out); print("saved", out, "figures", D.fig_n, "tables", D.tab_n)

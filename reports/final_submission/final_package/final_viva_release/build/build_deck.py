@@ -10,7 +10,9 @@ from pptx.enum.shapes import MSO_SHAPE
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), *[".."] * 5))
 REL = os.path.join(ROOT, "reports", "final_submission", "final_package", "final_viva_release")
-def F(n): return os.path.join(REL, "figures", n)
+def F(n):
+    p = os.path.join(REL, "figures", n)
+    return p if os.path.exists(p) else os.path.join(REL, "diagrams", n)   # draw.io-derived PNGs live in diagrams/
 def J(p):
     with open(os.path.join(ROOT, p), encoding="utf-8") as f: return json.load(f)
 hxe, hxd = J("results/xlmr_base_hx_urgency/metrics_eval.json"), J("results/xlmr_base_hx_urgency/metrics_dev.json")
@@ -126,15 +128,15 @@ s = new("Six-month research roadmap", "All", notes=(
     "Say: These are the dated milestones I can document. July: model zoo and the E-PATH architecture. August: a forensic audit found the big dataset was 99.63 percent English, which reset the multilingual work. "
     "September: a transformer on real ED data collapsed. Late November to December: the real-data TriageSafe studies, the Yale replication with a frozen protocol, then the controlled multilingual HX dataset and its XLM-R run. "
     "On 13 December I removed third-party dataset copies from the public repository."))
-pic(s, "diag_roadmap.png", 0.5, 1.3, w=12.3)
-tb(s, 0.7, 5.5, 12, 0.9, "Each failure changed the plan: the forensic audit (14 Aug) is why the controlled multilingual set (Stream C) exists.", size=20, color=NAVY, bold=True)
+pic(s, "RESEARCH_ROADMAP.png", 1.4, 1.25, w=10.5)
+tb(s, 0.7, 5.95, 12, 0.9, "Each failure changed the plan: the forensic audit (14 Aug) is why the controlled multilingual set (Stream C) exists.", size=20, color=NAVY, bold=True)
 
 # =========================================================== 4 streams
 s = new("Four research streams", "All", notes=(
     "Say: There are four separate streams. A is the original model zoo. B is a new architecture that was implemented but only smoke-trained. C is a synthetic multilingual dataset with a trained XLM-R and the live demo. "
     "D is the real-data study with 48 checkpoints. They are not one model. I never combine their metrics, and the app only shows stream C."))
-pic(s, "diag_four_streams.png", 1.1, 1.15, w=11.1)
-tb(s, 0.6, 6.2, 12.2, 0.7, "Viva order: C live demo  >  D main experimental contribution  >  A negative findings  >  B architecture research", size=20, bold=True, color=NAVY, align=PP_ALIGN.CENTER)
+pic(s, "FOUR_STREAMS_OVERVIEW.png", 2.1, 1.05, w=9.1)
+tb(s, 0.6, 6.45, 12.2, 0.6, "Viva order: C live demo  >  D main experimental contribution  >  A negative findings  >  B architecture research", size=17, bold=True, color=NAVY, align=PP_ALIGN.CENTER)
 
 # =========================================================== 5 A zoo
 s = new("Stream A: model zoo and baselines", "A", notes=(
@@ -168,8 +170,8 @@ s = new("Stream B: E-PATH-CO-REASON architecture", "B", notes=(
     "Say: E-PATH-CO-REASON wraps an XLM-R encoder with modules that imitate staged reading: a Clinical Evidence Synthesizer splitting the complaint into symptom, anatomical, temporal and systemic aspects; "
     "a Reasoning Router using Gumbel-softmax; Clinical Thought Blocks; dual heads for specialist and severity; a consistency projection and a confidence framework. "
     "AMCO balances the losses. All of this is implemented in code with unit tests. That is implementation, not successful training."))
-pic(s, "diag_epath.png", 0.4, 1.2, w=12.5)
-bullets(s, 0.7, 5.75, 12, 1.2, [("Code:", "models/emergent_path_triage/ (dces, dcrr, ctb, heads, dcp, dccf, amco). Unit tests exist; unit tests are not training evidence.")], size=17)
+pic(s, "EPATH_CO_REASON_ARCHITECTURE.png", 2.55, 1.1, w=8.2)
+bullets(s, 0.7, 5.95, 12, 1.0, [("Code:", "models/emergent_path_triage/ (dces, dcrr, ctb, heads, dcp, dccf, amco). Unit tests exist; unit tests are not training evidence.")], size=17)
 
 # =========================================================== 8 B status
 s = new("Stream B: AMCO and implementation status", "B", notes=(
@@ -265,10 +267,10 @@ s = new("Stream D: multimodal research design", "D", notes=(
     "Say: Stream D is my main experimental contribution, on real emergency data. D1 is an audited LightGBM on text embeddings plus vitals with a statistical rule, ALC-FS, to control critical under-triage. "
     "Critical AUROC was 0.873 on MIMIC test, 0.782 on MC-MED and 0.749 on NHAMCS. D2 is the multimodal study: eight architectures, three seeds, trained on MC-MED and tested externally on MIMIC-IV-ED with age removed. "
     "The credentialed data stays local; the repository holds only aggregate results."))
-pic(s, "diag_triagesafe_d2.png", 0.4, 1.2, w=8.3)
+pic(s, "TRIAGESAFE_D2_FUSION_ARCHITECTURE.png", 1.0, 1.15, w=6.7)
 table(s, 8.9, 1.3, 4.1, [["D1 critical AUROC", ""], ["MIMIC test", "0.873"], ["MC-MED", "0.782"], ["NHAMCS", "0.749"]], [2.4, 1.7], size=15, row_h=0.55)
 bullets(s, 8.9, 3.8, 4.1, 3.0, ["MIMIC-IV-ED, MC-MED, NHAMCS, Yale", "Credentialed data stays local", "ESI labels are nurse-assigned (partly circular)"], size=16, gap=8)
-bullets(s, 0.6, 4.6, 8.0, 2.2, [("D2:", "8 architectures x 3 seeds; train MC-MED, test external MIMIC-IV-ED (age removed)."), ("Inputs:", "MiniLM text embedding, 6 vitals, sex, arrival mode.")], size=19, gap=12)
+bullets(s, 0.6, 5.0, 8.0, 1.9, [("D2:", "8 architectures x 3 seeds; train MC-MED, test external MIMIC-IV-ED (age removed)."), ("Inputs:", "MiniLM text embedding, 6 vitals, sex, arrival mode.")], size=19, gap=12)
 
 # =========================================================== 16 D 48 ckpt
 s = new("Stream D: the 48-checkpoint experiments", "D", notes=(
