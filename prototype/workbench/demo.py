@@ -237,6 +237,17 @@ def live_demo():
                 c2.markdown("Pushed away from this class")
                 c2.code("\n".join(f"{t}  ({w:+.3f})" for t, w in ex["against"]) or "none")
             st.caption(ex["note"])
+    if xl and not short:
+        with st.container(border=True):
+            ex2 = ai_assist.explain_occlusion(mod.predict, text)
+            st.markdown(f"**Why the fine-tuned XLM-R leaned towards {html.escape(str(ex2['label']))}** (offline word-deletion test on the model itself, {ex2['n_calls']} model calls)")
+            if ex2["for"] or ex2["against"]:
+                c1, c2 = st.columns(2)
+                c1.markdown("Words that pushed towards this class")
+                c1.code("\n".join(f"{t}  (-{w:.3f} if removed)" for t, w in ex2["for"]) or "none")
+                c2.markdown("Words that pushed away from this class")
+                c2.code("\n".join(f"{t}  (+{abs(w):.3f} if removed)" for t, w in ex2["against"]) or "none")
+            st.caption(ex2["note"])
     opinion = None
     with st.container(border=True):
         st.markdown("**Second opinion (optional, external model)**")

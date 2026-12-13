@@ -55,6 +55,29 @@ def explain_tfidf(model: dict, text: str, label: str | None = None, k: int = 5) 
             "note": "Score = tf-idf weight x model coefficient for this class. It shows what the model reacted to, not what is medically important."}
 
 
+def explain_occlusion(predict, text: str, label: str | None = None, k: int = 5, max_words: int = 40) -> dict:
+    """Occlusion explanation for any model: delete one word at a time and see how much the score of `label` (default: the predicted
+    class) drops. predict(text) must return {'probs': {label: score}}. Offline; costs one model call per word. A word that lowers the
+    score when deleted pushed the model TOWARDS the class; one that raises it pushed AWAY. It describes the model, not medicine."""
+    words = text.split()
+    if len(words) < 2:
+        return {"label": label, "for": [], "against": [], "n_calls": 0, "note": "Too few words to explain."}
+    if len(words) > max_words:
+        return {"label": label, "for": [], "against": [], "n_calls": 0, "note": f"More than {max_words} words: explanation skipped to keep the demo fast."}
+    base = predict(text)["probs"]
+    if label is None:
+        label = max(base, key=base.get)
+    effects = []
+    for i, w in enumerate(words):
+        rest = " ".join(words[:i] + words[i + 1:])
+        effects.append((w, round(base[label] - predict(rest)["probs"][label], 3)))
+    return {"label": label, "base_score": round(base[label], 3),
+            "for": sorted([e for e in effects if e[1] > 0], key=lambda e: -e[1])[:k],
+            "against": sorted([e for e in effects if e[1] < 0], key=lambda e: e[1])[:k],
+            "n_calls": len(words) + 1,
+            "note": "Value = how much the score of this class falls when the word is deleted (occlusion). It shows what the model reacted to, not what is medically important."}
+
+
 def provider_available() -> bool:
     return bool(os.environ.get("GEMINI_API_KEY"))
 
